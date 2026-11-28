@@ -1,0 +1,83 @@
+{
+  "id": "T26",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-11-28T21:00:00+01:00",
+  "credit": "Hazard",
+  "category": "guide",
+  "media": "media/edits/T26.mp4",
+  "media_x": "media/edits/T26_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-28/T26.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-28/T26_x.mp4",
+  "hook": "How to find the hidden strawberry farm in GTA 6",
+  "captions": {
+    "x": "Hazard shows us where to find the flyer for this secret mission 🍓\n⚠️ Mission spoilers\n\n🎥 Hazard on YouTube",
+    "tiktok": "Hazard shows us where to find the flyer for this secret mission 🍓\n⚠️ Mission spoilers 🎥 Hazard on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "Hazard shows us where to find the flyer for this secret mission 🍓\n⚠️ Mission spoilers 🎥 Hazard on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "Hazard shows us where to find the flyer for this secret mission 🍓\n⚠️ Mission spoilers\n\n🎥 Hazard on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "Hazard explains how to find a flyer in a motel lobby to start a secret crop dusting mission for Kyle at McKittrick Farm.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 2,
+        "text": "You might see these flyers"
+      },
+      {
+        "start": 2,
+        "end": 4.5,
+        "text": "near the motel lobby"
+      },
+      {
+        "start": 4.5,
+        "end": 6.5,
+        "text": "Kyle needs a pilot"
+      },
+      {
+        "start": 6.5,
+        "end": 8.5,
+        "text": "someone to fly a crop duster"
+      },
+      {
+        "start": 8.5,
+        "end": 10.5,
+        "text": "since his arm is badly injured"
+      },
+      {
+        "start": 10.5,
+        "end": 12.5,
+        "text": "and he's spraying his crops"
+      },
+      {
+        "start": 12.5,
+        "end": 14.5,
+        "text": "to grow giant mutated strawberries"
+      }
+    ],
+    "file": "media/raw/T26_idWkj21Uos0.mp4",
+    "start": 0,
+    "end": 14.5,
+    "credit": "Hazard",
+    "caption": "Hidden farm mission",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=idWkj21Uos0&t=47s"
+  },
+  "notes": "quality 8/10. Hazard explains how to find a flyer in a motel lobby to start a secret crop dusting mission for Kyle at McKittrick Farm. From Hazard: https://youtu.be/idWkj21Uos0?t=47 (found by search). Change the on-screen hook with: hook T26: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCI1-J45WXprOQQ_m9pmfW9A",
+  "auto_approved": true
+}

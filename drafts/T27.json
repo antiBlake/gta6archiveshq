@@ -1,0 +1,93 @@
+{
+  "id": "T27",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-11-28T22:00:00+01:00",
+  "credit": "JorRaptor",
+  "category": "guide",
+  "media": "media/edits/T27.mp4",
+  "media_x": "media/edits/T27_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-28/T27.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-28/T27_x.mp4",
+  "hook": "This secret GTA 6 weapon stays in your loadout",
+  "captions": {
+    "x": "JorRaptor shows us how to find the secret Tallaloko Knife in this creepy cabin. 🔪\n⚠️ Mission spoilers\n\n🎥 JorRaptor on YouTube",
+    "tiktok": "JorRaptor shows us how to find the secret Tallaloko Knife in this creepy cabin. 🔪\n⚠️ Mission spoilers 🎥 JorRaptor on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "JorRaptor shows us how to find the secret Tallaloko Knife in this creepy cabin. 🔪\n⚠️ Mission spoilers 🎥 JorRaptor on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "JorRaptor shows us how to find the secret Tallaloko Knife in this creepy cabin. 🔪\n⚠️ Mission spoilers\n\n🎥 JorRaptor on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Lucia enters a secret code in a cabin to find a unique knife and a mysterious room.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 43.3,
+        "end": 44.2,
+        "text": "Now go upstairs"
+      },
+      {
+        "start": 44.3,
+        "end": 46.5,
+        "text": "and enter the code 7304"
+      },
+      {
+        "start": 46.6,
+        "end": 49.2,
+        "text": "to get access to a very scary room."
+      },
+      {
+        "start": 49.3,
+        "end": 51.2,
+        "text": "There's a whole mystery here"
+      },
+      {
+        "start": 51.3,
+        "end": 52.8,
+        "text": "that I don't want to go into,"
+      },
+      {
+        "start": 52.9,
+        "end": 54.6,
+        "text": "but in this room you will find"
+      },
+      {
+        "start": 54.7,
+        "end": 55.8,
+        "text": "a unique knife,"
+      },
+      {
+        "start": 55.9,
+        "end": 57.4,
+        "text": "and that's great because this is"
+      },
+      {
+        "start": 57.5,
+        "end": 58.5,
+        "text": "permanently saved to your loadout."
+      }
+    ],
+    "file": "media/raw/T27_HewVa-KveT4.mp4",
+    "start": 43.3,
+    "end": 58.5,
+    "credit": "JorRaptor",
+    "caption": "Secret weapon location",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=HewVa-KveT4&t=80s"
+  },
+  "notes": "quality 8/10. Lucia enters a secret code in a cabin to find a unique knife and a mysterious room. From JorRaptor: https://youtu.be/HewVa-KveT4?t=80 (found by search). Change the on-screen hook with: hook T27: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCzF5oxzeidHOZzy4KK5nxCQ",
+  "auto_approved": true
+}

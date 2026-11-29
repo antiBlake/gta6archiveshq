@@ -1,0 +1,80 @@
+{
+  "id": "S101",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-29T23:00:00+01:00",
+  "credit": "Vinesauce",
+  "category": "streamer",
+  "media": "media/edits/S101.mp4",
+  "media_x": "media/edits/S101_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S101.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S101_x.mp4",
+  "hook": "The projectile physics in GTA 6 are on another level",
+  "captions": {
+    "x": "Vinesauce couldn't believe he actually hit that seagull with a bottle. The physics in this game are incredible 🎯\n\n🎥 Vinesauce on Twitch",
+    "tiktok": "Vinesauce couldn't believe he actually hit that seagull with a bottle. The physics in this game are incredible 🎯 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Vinesauce couldn't believe he actually hit that seagull with a bottle. The physics in this game are incredible 🎯 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Vinesauce couldn't believe he actually hit that seagull with a bottle. The physics in this game are incredible 🎯\n\n🎥 Vinesauce on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Vinesauce throws a beer bottle at a flying seagull in GTA 6 and successfully hits it, expressing genuine surprise at the physics.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 4,
+        "end": 6,
+        "text": "Get in your car"
+      },
+      {
+        "start": 15.2,
+        "end": 16.5,
+        "text": "Wait, I didn't hit"
+      },
+      {
+        "start": 16.5,
+        "end": 17.5,
+        "text": "the seagull, did I?"
+      },
+      {
+        "start": 17.6,
+        "end": 19.5,
+        "text": "C'mon, quickly!"
+      },
+      {
+        "start": 19.6,
+        "end": 21,
+        "text": "No way."
+      }
+    ],
+    "file": "media/raw/tw_TolerantShortPartridgeUncleNox-0e5ebESLRMsftgzL.mp4",
+    "start": 4,
+    "end": 21,
+    "credit": "twitch.tv/vinesauce",
+    "caption": "He actually hit the bird",
+    "url": "https://www.twitch.tv/vinesauce/clip/TolerantShortPartridgeUncleNox-0e5ebESLRMsftgzL",
+    "twitch": "vinesauce",
+    "views": 369,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.24,
+        "w": 0.17,
+        "x": 0.01,
+        "y": 0.54
+      }
+    }
+  },
+  "notes": "quality 8/10. Vinesauce throws a beer bottle at a flying seagull in GTA 6 and successfully hits it, expressing genuine surprise at the physics. Source: https://www.twitch.tv/vinesauce/clip/TolerantShortPartridgeUncleNox-0e5ebESLRMsftgzL (369 views). Change the on-screen hook with: hook S101: NEW TEXT"
+}

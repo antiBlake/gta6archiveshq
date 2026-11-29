@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-11-29T17:00:00+00:00",
   "credit": "Zack (Asmongold)",
@@ -60,5 +60,17 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. Asmongold drives a motorcycle in GTA 6 and immediately crashes into the grass while trying to make a turn. Source: https://www.twitch.tv/zackrawrr/clip/GenerousColdJuiceBleedPurple-bN0pPegOvwyQce0N (355 views). Change the on-screen hook with: hook S93: NEW TEXT"
+  "notes": "quality 8/10. Asmongold drives a motorcycle in GTA 6 and immediately crashes into the grass while trying to make a turn. Source: https://www.twitch.tv/zackrawrr/clip/GenerousColdJuiceBleedPurple-bN0pPegOvwyQce0N (355 views). Change the on-screen hook with: hook S93: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0bee597efd61abd32269e7",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T17:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

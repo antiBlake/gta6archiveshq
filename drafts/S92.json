@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-11-29T16:00:00+00:00",
   "credit": "Swagg",
@@ -75,5 +75,17 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. Streamer Swagg talks about how he heard someone sleep-talking about smacking the game character Lucia, which leaves the chat and co-host baffled. Source: https://www.twitch.tv/swagg/clip/FlirtyBlazingRingTBTacoRight-l_OVvx9GmWOxgPvS (357 views). Change the on-screen hook with: hook S92: NEW TEXT"
+  "notes": "quality 8/10. Streamer Swagg talks about how he heard someone sleep-talking about smacking the game character Lucia, which leaves the chat and co-host baffled. Source: https://www.twitch.tv/swagg/clip/FlirtyBlazingRingTBTacoRight-l_OVvx9GmWOxgPvS (357 views). Change the on-screen hook with: hook S92: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0bdf7f26fc92a50f0c7173",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T16:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

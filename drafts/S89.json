@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-11-29T09:00:00+01:00",
+  "slot": "2026-11-29T15:00:00+00:00",
   "credit": "ohnePixel",
   "category": "streamer",
   "media": "media/edits/S89.mp4",
@@ -56,5 +56,17 @@
       }
     }
   },
-  "notes": "quality 8/10. ohnePixel loots a tiny amount of money from an influencer at the top of a tower and then throws her off. Source: https://www.twitch.tv/ohnepixel/clip/AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D (1635 views). Change the on-screen hook with: hook S89: NEW TEXT"
+  "notes": "quality 8/10. ohnePixel loots a tiny amount of money from an influencer at the top of a tower and then throws her off. Source: https://www.twitch.tv/ohnepixel/clip/AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D (1635 views). Change the on-screen hook with: hook S89: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0bd147c2c05b6cf4d80159",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T15:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

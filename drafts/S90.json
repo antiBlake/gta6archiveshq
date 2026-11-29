@@ -1,0 +1,80 @@
+{
+  "id": "S90",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-29T10:00:00+01:00",
+  "credit": "NickEh30",
+  "category": "streamer",
+  "media": "media/edits/S90.mp4",
+  "media_x": "media/edits/S90_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S90.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S90_x.mp4",
+  "hook": "Nick Eh 30 did not hesitate to throw this NPC off the bridge",
+  "captions": {
+    "x": "Nick Eh 30 couldn't resist dropping this NPC off the ledge 💀\n\n🎥 NickEh30 on Twitch",
+    "tiktok": "Nick Eh 30 couldn't resist dropping this NPC off the ledge 💀 🎥 NickEh30 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Nick Eh 30 couldn't resist dropping this NPC off the ledge 💀 🎥 NickEh30 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Nick Eh 30 couldn't resist dropping this NPC off the ledge 💀\n\n🎥 NickEh30 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Nick Eh 30 throws an NPC off a bridge in GTA 6 and reacts with hilarious excitement.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 14.8,
+        "end": 15.6,
+        "text": "Come here."
+      },
+      {
+        "start": 15.6,
+        "end": 17.5,
+        "text": "Try to run away."
+      },
+      {
+        "start": 17.5,
+        "end": 20.2,
+        "text": "This is the spot where we can throw you over."
+      },
+      {
+        "start": 20.2,
+        "end": 22.8,
+        "text": "Oh my god!"
+      },
+      {
+        "start": 22.8,
+        "end": 26.5,
+        "text": "That's crazy!"
+      }
+    ],
+    "file": "media/raw/tw_ConfidentInexpensiveLEDSaltBae-8di8KWrer70st_CI.mp4",
+    "start": 14.8,
+    "end": 26.5,
+    "credit": "twitch.tv/nickeh30",
+    "caption": "Bro chose violence",
+    "url": "https://www.twitch.tv/nickeh30/clip/ConfidentInexpensiveLEDSaltBae-8di8KWrer70st_CI",
+    "twitch": "nickeh30",
+    "views": 396,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.4444,
+        "w": 0.2333,
+        "x": 0.0167,
+        "y": 0.25
+      }
+    }
+  },
+  "notes": "quality 8/10. Nick Eh 30 throws an NPC off a bridge in GTA 6 and reacts with hilarious excitement. Source: https://www.twitch.tv/nickeh30/clip/ConfidentInexpensiveLEDSaltBae-8di8KWrer70st_CI (396 views). Change the on-screen hook with: hook S90: NEW TEXT"
+}

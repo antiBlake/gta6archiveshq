@@ -1,0 +1,60 @@
+{
+  "id": "S89",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-29T09:00:00+01:00",
+  "credit": "ohnePixel",
+  "category": "streamer",
+  "media": "media/edits/S89.mp4",
+  "media_x": "media/edits/S89_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S89.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S89_x.mp4",
+  "hook": "The loot you get from influencers in GTA 6 is crazy",
+  "captions": {
+    "x": "ohnePixel finds out exactly how much a Vice City influencer is worth. 💸\n\n🎥 ohnePixel on Twitch",
+    "tiktok": "ohnePixel finds out exactly how much a Vice City influencer is worth. 💸 🎥 ohnePixel on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "ohnePixel finds out exactly how much a Vice City influencer is worth. 💸 🎥 ohnePixel on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "ohnePixel finds out exactly how much a Vice City influencer is worth. 💸\n\n🎥 ohnePixel on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "ohnePixel loots a tiny amount of money from an influencer at the top of a tower and then throws her off.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 40.7,
+        "end": 42.5,
+        "text": "Thirteen bucks?"
+      }
+    ],
+    "file": "media/raw/tw_AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D.mp4",
+    "start": 40,
+    "end": 57.5,
+    "credit": "twitch.tv/ohnepixel",
+    "caption": "Thirteen dollars is crazy",
+    "url": "https://www.twitch.tv/ohnepixel/clip/AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D",
+    "twitch": "ohnepixel",
+    "views": 1635,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.35,
+        "w": 0.22,
+        "x": 0.078,
+        "y": 0.65
+      }
+    }
+  },
+  "notes": "quality 8/10. ohnePixel loots a tiny amount of money from an influencer at the top of a tower and then throws her off. Source: https://www.twitch.tv/ohnepixel/clip/AnimatedTriumphantMonkeyTwitchRPG-ChAhSNxiNA4_wa9D (1635 views). Change the on-screen hook with: hook S89: NEW TEXT"
+}

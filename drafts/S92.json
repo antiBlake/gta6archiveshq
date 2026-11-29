@@ -1,0 +1,79 @@
+{
+  "id": "S92",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-29T10:00:00+01:00",
+  "credit": "Swagg",
+  "category": "streamer",
+  "media": "media/edits/S92.mp4",
+  "media_x": "media/edits/S92_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S92.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S92_x.mp4",
+  "hook": "Swagg heard his friend sleep talking about Lucia",
+  "captions": {
+    "x": "Swagg found out what his friend was really dreaming about. 💀\n\n🎥 Swagg on Twitch",
+    "tiktok": "Swagg found out what his friend was really dreaming about. 💀 🎥 Swagg on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Swagg found out what his friend was really dreaming about. 💀 🎥 Swagg on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Swagg found out what his friend was really dreaming about. 💀\n\n🎥 Swagg on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Streamer Swagg talks about how he heard someone sleep-talking about smacking the game character Lucia, which leaves the chat and co-host baffled.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3.2,
+        "end": 4.5,
+        "text": "I go to turn like"
+      },
+      {
+        "start": 4.7,
+        "end": 6.8,
+        "text": "to cuddle and he talks in his sleep."
+      },
+      {
+        "start": 7,
+        "end": 10.1,
+        "text": "He usually says Call of Duty calls and stuff like that."
+      },
+      {
+        "start": 10.3,
+        "end": 13,
+        "text": "He did not say any Call of Duty calls this time."
+      },
+      {
+        "start": 13.1,
+        "end": 14.1,
+        "text": "You know what he said?"
+      },
+      {
+        "start": 14.8,
+        "end": 17.5,
+        "text": "He said that he was going to smack Lucia from the back."
+      }
+    ],
+    "file": "media/raw/tw_FlirtyBlazingRingTBTacoRight-l_OVvx9GmWOxgPvS.mp4",
+    "start": 3.2,
+    "end": 17.5,
+    "credit": "twitch.tv/swagg",
+    "caption": "He said what in his sleep?",
+    "url": "https://www.twitch.tv/swagg/clip/FlirtyBlazingRingTBTacoRight-l_OVvx9GmWOxgPvS",
+    "twitch": "swagg",
+    "views": 357,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. Streamer Swagg talks about how he heard someone sleep-talking about smacking the game character Lucia, which leaves the chat and co-host baffled. Source: https://www.twitch.tv/swagg/clip/FlirtyBlazingRingTBTacoRight-l_OVvx9GmWOxgPvS (357 views). Change the on-screen hook with: hook S92: NEW TEXT"
+}

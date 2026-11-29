@@ -1,0 +1,83 @@
+{
+  "id": "T29",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-11-29T10:00:00+01:00",
+  "credit": "Hazard",
+  "category": "guide",
+  "media": "media/edits/T29.mp4",
+  "media_x": "media/edits/T29_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T29.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T29_x.mp4",
+  "hook": "How advanced car trackers actually work in GTA 6",
+  "captions": {
+    "x": "Hazard shares a useful tip on avoiding police trackers in GTA 6 🚗\n⚠️ Mission spoilers\n\n🎥 Hazard on YouTube",
+    "tiktok": "Hazard shares a useful tip on avoiding police trackers in GTA 6 🚗\n⚠️ Mission spoilers 🎥 Hazard on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "Hazard shares a useful tip on avoiding police trackers in GTA 6 🚗\n⚠️ Mission spoilers 🎥 Hazard on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "Hazard shares a useful tip on avoiding police trackers in GTA 6 🚗\n⚠️ Mission spoilers\n\n🎥 Hazard on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Hazard explains how car tracking and police alerts work when stealing vehicles in GTA 6.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 105,
+        "end": 107,
+        "text": "We know that unless you maintain"
+      },
+      {
+        "start": 107,
+        "end": 109,
+        "text": "a certain level of speed,"
+      },
+      {
+        "start": 109,
+        "end": 111,
+        "text": "the advanced tracker will give away"
+      },
+      {
+        "start": 111,
+        "end": 113,
+        "text": "your location to the police."
+      },
+      {
+        "start": 113,
+        "end": 115,
+        "text": "And while this is easy to avoid"
+      },
+      {
+        "start": 115,
+        "end": 117,
+        "text": "if you're driving on highways,"
+      },
+      {
+        "start": 117,
+        "end": 118,
+        "text": "it's going to be"
+      }
+    ],
+    "file": "media/raw/T29_bJW9gZ2iyeQ.mp4",
+    "start": 84,
+    "end": 90,
+    "credit": "Hazard",
+    "caption": "Watch your speed",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=bJW9gZ2iyeQ&t=115s"
+  },
+  "notes": "quality 8/10. Hazard explains how car tracking and police alerts work when stealing vehicles in GTA 6. From Hazard: https://youtu.be/bJW9gZ2iyeQ?t=115 (found by search). Change the on-screen hook with: hook T29: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCI1-J45WXprOQQ_m9pmfW9A",
+  "auto_approved": true
+}

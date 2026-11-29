@@ -1,0 +1,83 @@
+{
+  "id": "T28",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-11-29T09:00:00+01:00",
+  "credit": "Astrosive",
+  "category": "guide",
+  "media": "media/edits/T28.mp4",
+  "media_x": "media/edits/T28_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T28.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T28_x.mp4",
+  "hook": "You don't even need to time dodges in GTA 6",
+  "captions": {
+    "x": "Melee combat just got a lot easier with this simple trick. Astrosive shows us how to be untouchable! 👊\n⚠️ Mission spoilers\n\n🎥 Astrosive on YouTube",
+    "tiktok": "Melee combat just got a lot easier with this simple trick. Astrosive shows us how to be untouchable! 👊\n⚠️ Mission spoilers 🎥 Astrosive on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "Melee combat just got a lot easier with this simple trick. Astrosive shows us how to be untouchable! 👊\n⚠️ Mission spoilers 🎥 Astrosive on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "Melee combat just got a lot easier with this simple trick. Astrosive shows us how to be untouchable! 👊\n⚠️ Mission spoilers\n\n🎥 Astrosive on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "Astrosive explains that melee dodging in GTA 6 doesn't require precise timing and can be mastered by simply spamming the dodge button.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 24,
+        "end": 25.8,
+        "text": "Because you actually don't have to"
+      },
+      {
+        "start": 25.8,
+        "end": 27.2,
+        "text": "time it. You can just spam"
+      },
+      {
+        "start": 27.2,
+        "end": 29,
+        "text": "X or A, whether you're holding"
+      },
+      {
+        "start": 29,
+        "end": 31,
+        "text": "L2 to enter your combat stance"
+      },
+      {
+        "start": 31,
+        "end": 32.5,
+        "text": "or not, it doesn't matter. Just"
+      },
+      {
+        "start": 32.5,
+        "end": 33.8,
+        "text": "spam the dodge button and"
+      },
+      {
+        "start": 33.8,
+        "end": 35,
+        "text": "you'll dodge every attack."
+      }
+    ],
+    "file": "media/raw/T28_0rl2BYMPp-4.mp4",
+    "start": 24,
+    "end": 35,
+    "credit": "Astrosive",
+    "caption": "How to dodge every attack",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=0rl2BYMPp-4&t=72s"
+  },
+  "notes": "quality 8/10. Astrosive explains that melee dodging in GTA 6 doesn't require precise timing and can be mastered by simply spamming the dodge button. From Astrosive: https://youtu.be/0rl2BYMPp-4?t=72 (found by search). Change the on-screen hook with: hook T28: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCSI7VFJtRhDbYuVXzC_wrvA",
+  "auto_approved": true
+}

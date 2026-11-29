@@ -1,0 +1,73 @@
+{
+  "id": "T30",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-11-29T11:00:00+01:00",
+  "credit": "BennyCentral",
+  "category": "guide",
+  "media": "media/edits/T30.mp4",
+  "media_x": "media/edits/T30_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T30.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T30_x.mp4",
+  "hook": "This is the fastest way to rob ATMs in GTA 6",
+  "captions": {
+    "x": "BennyCentral shares an advanced ATM robbery trick using the winch in GTA 6 💰\n⚠️ Mission spoilers\n\n🎥 BennyCentral on YouTube",
+    "tiktok": "BennyCentral shares an advanced ATM robbery trick using the winch in GTA 6 💰\n⚠️ Mission spoilers 🎥 BennyCentral on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "BennyCentral shares an advanced ATM robbery trick using the winch in GTA 6 💰\n⚠️ Mission spoilers 🎥 BennyCentral on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "BennyCentral shares an advanced ATM robbery trick using the winch in GTA 6 💰\n⚠️ Mission spoilers\n\n🎥 BennyCentral on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A tutorial video demonstrates how to use the winch attachment on a truck to quickly pull ATMs out of walls in GTA 6.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 116,
+        "end": 117.8,
+        "text": "Now, you can rip an ATM"
+      },
+      {
+        "start": 117.8,
+        "end": 119.5,
+        "text": "straight out of the wall,"
+      },
+      {
+        "start": 119.5,
+        "end": 121.3,
+        "text": "and there's a much faster way to do it."
+      },
+      {
+        "start": 121.3,
+        "end": 124.5,
+        "text": "In chapter 3, take a truck to a mod shop,"
+      },
+      {
+        "start": 124.5,
+        "end": 128.5,
+        "text": "go into bodywork, then towing, and fit the winch for $1,795."
+      }
+    ],
+    "file": "media/raw/T30_6gWq2SOqFBA.mp4",
+    "start": 84,
+    "end": 90,
+    "credit": "BennyCentral",
+    "caption": "Winch ATM robberies",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=6gWq2SOqFBA&t=199s"
+  },
+  "notes": "quality 8/10. A tutorial video demonstrates how to use the winch attachment on a truck to quickly pull ATMs out of walls in GTA 6. From BennyCentral: https://youtu.be/6gWq2SOqFBA?t=199 (found by search). Change the on-screen hook with: hook T30: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCAOvCl3N0lpjcrvfaVe4zhw",
+  "auto_approved": true
+}

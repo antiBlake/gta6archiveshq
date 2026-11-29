@@ -1,0 +1,70 @@
+{
+  "id": "S99",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-29T21:00:00+01:00",
+  "credit": "Anjelica_Asa",
+  "category": "streamer",
+  "media": "media/edits/S99.mp4",
+  "media_x": "media/edits/S99_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S99.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S99_x.mp4",
+  "hook": "The physics in GTA 6 are still as chaotic as ever",
+  "captions": {
+    "x": "Anjelica_Asa was not expecting that car to take flight like that 🏎️\n\n🎥 Anjelica_Asa on Twitch",
+    "tiktok": "Anjelica_Asa was not expecting that car to take flight like that 🏎️ 🎥 Anjelica_Asa on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Anjelica_Asa was not expecting that car to take flight like that 🏎️ 🎥 Anjelica_Asa on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Anjelica_Asa was not expecting that car to take flight like that 🏎️\n\n🎥 Anjelica_Asa on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A car flips over the player's vehicle during a high-speed race in GTA 6, leading to a surprised reaction from Anjelica_Asa.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1.5,
+        "end": 2.5,
+        "text": "The hell?"
+      },
+      {
+        "start": 5.5,
+        "end": 7.5,
+        "text": "How much weight this car"
+      },
+      {
+        "start": 10.5,
+        "end": 11.5,
+        "text": "Whoop"
+      }
+    ],
+    "file": "media/raw/tw_AnnoyingHelpfulIcecreamSmoocherZ-ZFxexrXg_Vtv4sbQ.mp4",
+    "start": 0,
+    "end": 12,
+    "credit": "twitch.tv/anjelica_asa",
+    "caption": "GTA 6 physics are wild",
+    "url": "https://www.twitch.tv/anjelica_asa/clip/AnnoyingHelpfulIcecreamSmoocherZ-ZFxexrXg_Vtv4sbQ",
+    "twitch": "anjelica_asa",
+    "views": 383,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.72,
+        "w": 0.32,
+        "x": 0.68,
+        "y": 0.28
+      }
+    }
+  },
+  "notes": "quality 8/10. A car flips over the player's vehicle during a high-speed race in GTA 6, leading to a surprised reaction from Anjelica_Asa. Source: https://www.twitch.tv/anjelica_asa/clip/AnnoyingHelpfulIcecreamSmoocherZ-ZFxexrXg_Vtv4sbQ (383 views). Change the on-screen hook with: hook S99: NEW TEXT"
+}

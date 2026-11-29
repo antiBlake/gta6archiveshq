@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "slot": "2026-11-29T12:00:00+00:00",
   "credit": "MrDalekJD",
   "category": "guide",
@@ -99,5 +99,17 @@
   },
   "notes": "quality 8/10. The player demonstrates a hidden control in GTA 6 that allows you to change the orientation of your character's cap using a button combination. From MrDalekJD: https://youtu.be/e7XJhrlnOEQ?t=79 (found by search). Change the on-screen hook with: hook T25: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCMUP9j-QidC_S0KLlO06uCg",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0bc9c0c2c05b6cf4d4b263",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T12:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

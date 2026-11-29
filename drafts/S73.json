@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-11-29T14:00:00+00:00",
   "credit": "NickEh30",
@@ -66,5 +66,17 @@
       }
     }
   },
-  "notes": "quality 8/10. NickEh30 throws an NPC into a spinning airplane propeller in GTA 6, laughing at the brutal physics interaction. Source: https://www.twitch.tv/nickeh30/clip/BlatantSmoggyEggPlanking-RSvYYu0d668x-gbE (303 views). Change the on-screen hook with: hook S73: NEW TEXT"
+  "notes": "quality 8/10. NickEh30 throws an NPC into a spinning airplane propeller in GTA 6, laughing at the brutal physics interaction. Source: https://www.twitch.tv/nickeh30/clip/BlatantSmoggyEggPlanking-RSvYYu0d668x-gbE (303 views). Change the on-screen hook with: hook S73: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0bc9c464285fb3376c7687",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T14:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-11-29T19:00:00+00:00",
   "credit": "NickEh30",
@@ -76,5 +76,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Nick Eh 30 throws an NPC off a bridge in GTA 6 and reacts with hilarious excitement. Source: https://www.twitch.tv/nickeh30/clip/ConfidentInexpensiveLEDSaltBae-8di8KWrer70st_CI (396 views). Change the on-screen hook with: hook S90: NEW TEXT"
+  "notes": "quality 8/10. Nick Eh 30 throws an NPC off a bridge in GTA 6 and reacts with hilarious excitement. Source: https://www.twitch.tv/nickeh30/clip/ConfidentInexpensiveLEDSaltBae-8di8KWrer70st_CI (396 views). Change the on-screen hook with: hook S90: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0c0e4e7efd61abd330dbb0",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T19:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

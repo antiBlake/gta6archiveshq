@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-11-29T21:00:00+00:00",
   "credit": "NickEh30",
@@ -76,5 +76,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Lucia punches an NPC who was insulting her and then escapes on a motorcycle with Jason. Source: https://www.twitch.tv/nickeh30/clip/BumblingSmallEggplantPartyTime-sR_mT-Coda6Hi3VC (301 views). Change the on-screen hook with: hook S96: NEW TEXT"
+  "notes": "quality 8/10. Lucia punches an NPC who was insulting her and then escapes on a motorcycle with Jason. Source: https://www.twitch.tv/nickeh30/clip/BumblingSmallEggplantPartyTime-sR_mT-Coda6Hi3VC (301 views). Change the on-screen hook with: hook S96: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0c52e53e3c740122c85358",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T21:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

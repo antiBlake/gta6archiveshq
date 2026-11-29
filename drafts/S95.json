@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-11-29T22:00:00+00:00",
   "credit": "everybodyh8zlee",
@@ -44,5 +44,17 @@
       "layout": "full"
     }
   },
-  "notes": "quality 7/10. A player weaves through a busy construction site on a sports motorcycle in GTA 6. Source: https://www.twitch.tv/everybodyh8zlee/clip/ImpartialVastGalagoPJSalt-sO7su7Nl1IkFC-St (326 views). Change the on-screen hook with: hook S95: NEW TEXT"
+  "notes": "quality 7/10. A player weaves through a busy construction site on a sports motorcycle in GTA 6. Source: https://www.twitch.tv/everybodyh8zlee/clip/ImpartialVastGalagoPJSalt-sO7su7Nl1IkFC-St (326 views). Change the on-screen hook with: hook S95: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0c52e6f3fb62025649ae7e",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T22:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

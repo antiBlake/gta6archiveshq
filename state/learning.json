@@ -1,28 +1,28 @@
 {
-  "updated": "2026-11-28T02:35:28.199Z",
-  "posts": 25,
+  "updated": "2026-11-29T01:11:30.811Z",
+  "posts": 28,
   "platforms": {
     "youtube": {
-      "median_engagement": 25,
-      "posts": 25
+      "median_engagement": 19,
+      "posts": 28
     }
   },
   "streamer": {
     "Ludwig": {
       "n": 1,
-      "score": 13.23
+      "score": 17.17
     },
     "Lacy": {
       "n": 1,
-      "score": 20.05
+      "score": 26.14
     },
     "CaseOh": {
       "n": 3,
-      "score": 0.52
+      "score": 0.53
     },
     "CohhCarnage": {
       "n": 1,
-      "score": 0.77
+      "score": 0.78
     },
     "ohnePixel": {
       "n": 1,
@@ -34,15 +34,15 @@
     },
     "HutchMF": {
       "n": 1,
-      "score": 0.94
+      "score": 1
     },
     "vanillamace": {
       "n": 1,
-      "score": 0.79
+      "score": 0.84
     },
     "NickEh30": {
       "n": 1,
-      "score": 0.83
+      "score": 0.96
     },
     "Tminnzy": {
       "n": 1,
@@ -50,75 +50,79 @@
     },
     "Maximilian_DOOD": {
       "n": 2,
-      "score": 1
+      "score": 1.13
     },
     "SypherPK": {
       "n": 1,
-      "score": 0.76
+      "score": 0.75
     },
     "Vinesauce": {
       "n": 1,
-      "score": 0.8
+      "score": 0.82
+    },
+    "Joe_Bartolozzi": {
+      "n": 1,
+      "score": 0.75
     }
   },
   "source": {
     "streamer": {
-      "n": 16,
-      "score": 0.29
+      "n": 17,
+      "score": 0.24
     },
     "guide": {
-      "n": 6,
-      "score": 49.08
+      "n": 8,
+      "score": 17.92
     },
     "viral": {
       "n": 3,
-      "score": 82.66
+      "score": 108.66
     }
   },
   "hookStyle": {
     "statement": {
-      "n": 20,
-      "score": 0.41
+      "n": 22,
+      "score": 0.44
     },
     "setup-payoff": {
       "n": 1,
-      "score": 20.05
+      "score": 26.14
     },
     "tip": {
-      "n": 3,
-      "score": 6.3
+      "n": 4,
+      "score": 9.18
     },
     "all-caps": {
       "n": 1,
-      "score": 5.36
+      "score": 6.82
     }
   },
   "length": {
     "21-35s": {
-      "n": 9,
-      "score": 14.08
+      "n": 11,
+      "score": 12.25
     },
     ">50s": {
       "n": 7,
-      "score": 0.41
+      "score": 0.56
     },
     "36-50s": {
       "n": 1,
-      "score": 5.93
+      "score": 7.57
     },
     "≤20s": {
-      "n": 8,
-      "score": 0.51
+      "n": 9,
+      "score": 0.45
     }
   },
   "hour": {
     "8": {
-      "n": 4,
-      "score": 0.52
+      "n": 5,
+      "score": 0.61
     },
     "9": {
-      "n": 2,
-      "score": 1
+      "n": 3,
+      "score": 0.92
     },
     "10": {
       "n": 3,
@@ -133,64 +137,64 @@
       "score": 0.76
     },
     "14": {
-      "n": 3,
-      "score": 42.06
+      "n": 4,
+      "score": 62.92
     },
     "15": {
       "n": 2,
-      "score": 66.33
+      "score": 87.13
     },
     "17": {
       "n": 2,
-      "score": 149.98
+      "score": 199.25
     },
     "18": {
       "n": 2,
-      "score": 8.89
+      "score": 11.51
     },
     "19": {
       "n": 2,
-      "score": 31.45
+      "score": 41.21
     },
     "20": {
       "n": 1,
-      "score": 19.03
+      "score": 24.8
     },
     "21": {
       "n": 1,
-      "score": 3.65
+      "score": 4.58
     }
   },
   "best_hooks": [
     {
       "hook": "Don't waste money on car upgrades in GTA 6 yet",
       "platform": "youtube",
-      "views": 8457,
-      "score": 418.3
+      "views": 8473,
+      "score": 551.2
     },
     {
       "hook": "GTA 6 horses have the exact same physics as RDR2",
       "platform": "youtube",
-      "views": 5556,
-      "score": 373.4
+      "views": 5616,
+      "score": 496.6
     },
     {
       "hook": "You can actually take your dog on a jet ski in GTA 6",
       "platform": "youtube",
-      "views": 2708,
-      "score": 164.3
+      "views": 2710,
+      "score": 216.3
     },
     {
       "hook": "The NPC density on Vice Beach is actually insane",
       "platform": "youtube",
       "views": 1458,
-      "score": 83.1
+      "score": 109.4
     },
     {
       "hook": "Lacy was bragging about his driving right before this",
       "platform": "youtube",
       "views": 1370,
-      "score": 77.2
+      "score": 101.6
     }
   ]
 }

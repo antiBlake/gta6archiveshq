@@ -1,0 +1,69 @@
+{
+  "id": "S104",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-29T22:00:00+01:00",
+  "credit": "Joe_Bartolozzi",
+  "category": "streamer",
+  "media": "media/edits/S104.mp4",
+  "media_x": "media/edits/S104_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S104.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S104_x.mp4",
+  "hook": "Joe Bartolozzi lost his mind during this GTA 6 mission",
+  "captions": {
+    "x": "Joe Bartolozzi had an absolute meltdown on stream after failing a mission. 💀\n\n🎥 Joe_Bartolozzi on Twitch",
+    "tiktok": "Joe Bartolozzi had an absolute meltdown on stream after failing a mission. 💀 🎥 Joe_Bartolozzi on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Joe Bartolozzi had an absolute meltdown on stream after failing a mission. 💀 🎥 Joe_Bartolozzi on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Joe Bartolozzi had an absolute meltdown on stream after failing a mission. 💀\n\n🎥 Joe_Bartolozzi on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Joe Bartolozzi has a massive rage meltdown on stream after failing a mission in GTA 6.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 4.19,
+        "end": 6.31,
+        "text": "GTA then leap!"
+      },
+      {
+        "start": 6.31,
+        "end": 12.23,
+        "text": "Leap! Leap! Leap!"
+      },
+      {
+        "start": 12.23,
+        "end": 14.81,
+        "text": "God you suck! Do you not see that?"
+      },
+      {
+        "start": 15.69,
+        "end": 21.61,
+        "text": "Oh my God! Joe Bart's so annoying I hate his gameplay. Don't watch it then, you idiot!"
+      }
+    ],
+    "file": "media/raw/tw_DrabUnusualLionMingLee-GEZyR5abc-JgmND0.mp4",
+    "start": 3.5,
+    "end": 22,
+    "credit": "twitch.tv/joe_bartolozzi",
+    "caption": "Bro lost his mind",
+    "url": "https://www.twitch.tv/joe_bartolozzi/clip/DrabUnusualLionMingLee-GEZyR5abc-JgmND0",
+    "twitch": "joe_bartolozzi",
+    "views": 304,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. Joe Bartolozzi has a massive rage meltdown on stream after failing a mission in GTA 6. Source: https://www.twitch.tv/joe_bartolozzi/clip/DrabUnusualLionMingLee-GEZyR5abc-JgmND0 (304 views). Change the on-screen hook with: hook S104: NEW TEXT"
+}

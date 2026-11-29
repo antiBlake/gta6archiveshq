@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-11-29T14:00:00+01:00",
+  "slot": "2026-11-29T20:00:00+00:00",
   "credit": "CohhCarnage",
   "category": "streamer",
   "media": "media/edits/S94.mp4",
@@ -76,5 +76,17 @@
       }
     }
   },
-  "notes": "quality 8/10. CohhCarnage attempts a tactical drop from a roof to ambush enemies but gets quickly overwhelmed and killed despite using a slow-motion ability. Source: https://www.twitch.tv/cohhcarnage/clip/SmokyBusyPartridgeFrankerZ-Klg3a7W4IQiSRnr5 (411 views). Change the on-screen hook with: hook S94: NEW TEXT"
+  "notes": "quality 8/10. CohhCarnage attempts a tactical drop from a roof to ambush enemies but gets quickly overwhelmed and killed despite using a slow-motion ability. Source: https://www.twitch.tv/cohhcarnage/clip/SmokyBusyPartridgeFrankerZ-Klg3a7W4IQiSRnr5 (411 views). Change the on-screen hook with: hook S94: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0c169d7efd61abd335549b",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T20:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

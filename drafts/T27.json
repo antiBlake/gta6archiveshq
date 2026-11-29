@@ -6,8 +6,8 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
-  "slot": "2026-11-29T07:00:00+00:00",
+  "status": "published_buffer",
+  "slot": "2026-11-29T08:00:00+00:00",
   "credit": "JorRaptor",
   "category": "guide",
   "media": "media/edits/T27.mp4",
@@ -89,5 +89,31 @@
   },
   "notes": "quality 8/10. Lucia enters a secret code in a cabin to find a unique knife and a mysterious room. From JorRaptor: https://youtu.be/HewVa-KveT4?t=80 (found by search). Change the on-screen hook with: hook T27: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCzF5oxzeidHOZzy4KK5nxCQ",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b0b98d66deb644351fe5337",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T08:00:00.000Z",
+      "mode": "at"
+    },
+    "youtube": {
+      "direct": true,
+      "videoId": "4SlV67eSNMk",
+      "url": "https://www.youtube.com/shorts/4SlV67eSNMk",
+      "dueAt": "2026-11-29T08:00:00.000Z"
+    },
+    "instagram": {
+      "id": "6b0b98d95d4376bde3fcb2f6",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T08:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

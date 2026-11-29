@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-11-29T09:00:00+00:00",
+  "slot": "2026-11-29T10:00:00+00:00",
   "credit": "Quin69",
   "category": "streamer",
   "media": "media/edits/S77.mp4",
@@ -65,5 +65,31 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. Quin69 tries to escape a police chase on a motorcycle in GTA 6 at night, crashing repeatedly before flying off a bridge into the river. Source: https://www.twitch.tv/quin69/clip/StormyThankfulHamburgerMoreCowbell-RREUCZR4iWXU7A0Q (341 views). Change the on-screen hook with: hook S77: NEW TEXT"
+  "notes": "quality 8/10. Quin69 tries to escape a police chase on a motorcycle in GTA 6 at night, crashing repeatedly before flying off a bridge into the river. Source: https://www.twitch.tv/quin69/clip/StormyThankfulHamburgerMoreCowbell-RREUCZR4iWXU7A0Q (341 views). Change the on-screen hook with: hook S77: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b0b98db5e276ead9ff65f1c",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T10:00:00.000Z",
+      "mode": "at"
+    },
+    "youtube": {
+      "direct": true,
+      "videoId": "twV7I7j2p1k",
+      "url": "https://www.youtube.com/shorts/twV7I7j2p1k",
+      "dueAt": "2026-11-29T10:00:00.000Z"
+    },
+    "instagram": {
+      "id": "6b0b98de1a50ad40508c46de",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T10:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-11-29T08:00:00+00:00",
+  "slot": "2026-11-29T09:00:00+00:00",
   "credit": "DarkViperAU",
   "category": "streamer",
   "media": "media/edits/S88.mp4",
@@ -81,5 +81,17 @@
       }
     }
   },
-  "notes": "quality 8/10. DarkViperAU crashes his truck into a car on the highway, causing it to flip over and land upright before he continues driving. Source: https://www.twitch.tv/darkviperau/clip/BlatantBlushingSwordHeyGirl-ZpgZ3V-f6TPc7zFv (445 views). Change the on-screen hook with: hook S88: NEW TEXT"
+  "notes": "quality 8/10. DarkViperAU crashes his truck into a car on the highway, causing it to flip over and land upright before he continues driving. Source: https://www.twitch.tv/darkviperau/clip/BlatantBlushingSwordHeyGirl-ZpgZ3V-f6TPc7zFv (445 views). Change the on-screen hook with: hook S88: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0b98e15d4376bde3fcb4d8",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T09:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

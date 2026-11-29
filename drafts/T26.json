@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "slot": "2026-11-29T07:00:00+00:00",
   "credit": "Hazard",
   "category": "guide",
@@ -79,5 +79,31 @@
   },
   "notes": "quality 8/10. Hazard explains how to find a flyer in a motel lobby to start a secret crop dusting mission for Kyle at McKittrick Farm. From Hazard: https://youtu.be/idWkj21Uos0?t=47 (found by search). Change the on-screen hook with: hook T26: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCI1-J45WXprOQQ_m9pmfW9A",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b0b98d25d4376bde3fcb0ba",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T07:00:00.000Z",
+      "mode": "at"
+    },
+    "youtube": {
+      "direct": true,
+      "videoId": "9twCwg4aR40",
+      "url": "https://www.youtube.com/shorts/9twCwg4aR40",
+      "dueAt": "2026-11-29T07:00:00.000Z"
+    },
+    "instagram": {
+      "id": "6b0b98d51a50ad40508c44b7",
+      "status": "scheduled",
+      "dueAt": "2026-11-29T07:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

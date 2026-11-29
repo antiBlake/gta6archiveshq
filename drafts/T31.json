@@ -1,0 +1,108 @@
+{
+  "id": "T31",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-11-29T19:00:00+01:00",
+  "credit": "Arekkz Gaming",
+  "category": "guide",
+  "media": "media/edits/T31.mp4",
+  "media_x": "media/edits/T31_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T31.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T31_x.mp4",
+  "hook": "This hidden GTA 6 location gives you free money",
+  "captions": {
+    "x": "Arekkz Gaming shows us where to find a stash of 'Coca-Cola' and some free gear. 🥤\n⚠️ Mission spoilers\n\n🎥 Arekkz Gaming on YouTube",
+    "tiktok": "Arekkz Gaming shows us where to find a stash of 'Coca-Cola' and some free gear. 🥤\n⚠️ Mission spoilers 🎥 Arekkz Gaming on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "Arekkz Gaming shows us where to find a stash of 'Coca-Cola' and some free gear. 🥤\n⚠️ Mission spoilers 🎥 Arekkz Gaming on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "Arekkz Gaming shows us where to find a stash of 'Coca-Cola' and some free gear. 🥤\n⚠️ Mission spoilers\n\n🎥 Arekkz Gaming on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "A player discovers a hidden warehouse in GTA 6 filled with free weapons, money, and illegal substances.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 52.2,
+        "end": 54,
+        "text": "And this little teddy bear truck"
+      },
+      {
+        "start": 54,
+        "end": 55.5,
+        "text": "at the front, if you just"
+      },
+      {
+        "start": 55.5,
+        "end": 57,
+        "text": "go up to it, look,"
+      },
+      {
+        "start": 57,
+        "end": 59,
+        "text": "has a bunch of, let's say,"
+      },
+      {
+        "start": 59,
+        "end": 60.5,
+        "text": "Coca-Cola inside."
+      },
+      {
+        "start": 60.5,
+        "end": 62.5,
+        "text": "So grab all that Coca-Cola"
+      },
+      {
+        "start": 62.5,
+        "end": 64.5,
+        "text": "and let's head on into"
+      },
+      {
+        "start": 64.5,
+        "end": 66,
+        "text": "the big red building."
+      },
+      {
+        "start": 66,
+        "end": 67.5,
+        "text": "Just break your way in"
+      },
+      {
+        "start": 67.5,
+        "end": 69.5,
+        "text": "and you will see the reason"
+      },
+      {
+        "start": 69.5,
+        "end": 71.5,
+        "text": "you don't have to fight anyone."
+      },
+      {
+        "start": 71.5,
+        "end": 73.5,
+        "text": "Someone already did it for you."
+      }
+    ],
+    "file": "media/raw/T31_5ap9-onXybw.mp4",
+    "start": 52.2,
+    "end": 73.5,
+    "credit": "Arekkz Gaming",
+    "caption": "Free money and weapons",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=5ap9-onXybw&t=656s"
+  },
+  "notes": "quality 8/10. A player discovers a hidden warehouse in GTA 6 filled with free weapons, money, and illegal substances. From Arekkz Gaming: https://youtu.be/5ap9-onXybw?t=656 (found by search). Change the on-screen hook with: hook T31: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UC-zjH-e5XBzMpy_VtwIGRxQ",
+  "auto_approved": true
+}

@@ -1,0 +1,74 @@
+{
+  "id": "S98",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-29T20:00:00+01:00",
+  "credit": "saber2080",
+  "category": "streamer",
+  "media": "media/edits/S98.mp4",
+  "media_x": "media/edits/S98_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S98.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S98_x.mp4",
+  "hook": "Driving like this in GTA 6 will get you instant karma",
+  "captions": {
+    "x": "saber2080 learned the hard way that the roads in Vice City don't play around. 🚗\n\n🎥 saber2080 on Twitch",
+    "tiktok": "saber2080 learned the hard way that the roads in Vice City don't play around. 🚗 🎥 saber2080 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "saber2080 learned the hard way that the roads in Vice City don't play around. 🚗 🎥 saber2080 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "saber2080 learned the hard way that the roads in Vice City don't play around. 🚗\n\n🎥 saber2080 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A player tries to ram another car off the highway but ends up flipping his own car and calls it instant karma.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 4,
+        "end": 5.2,
+        "text": "Like this guy? See him?"
+      },
+      {
+        "start": 5.2,
+        "end": 6,
+        "text": "Look at him"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "text": "Get off the f***"
+      },
+      {
+        "start": 7,
+        "end": 9.2,
+        "text": "Oh god that's my karma"
+      },
+      {
+        "start": 9.2,
+        "end": 10.5,
+        "text": "Oh god"
+      }
+    ],
+    "file": "media/raw/tw_SwissBrainyMagePraiseIt--wagbmYxyKsU1_2S.mp4",
+    "start": 0,
+    "end": 16,
+    "credit": "twitch.tv/saber2080",
+    "caption": "Instant karma in GTA 6",
+    "url": "https://www.twitch.tv/saber2080/clip/SwissBrainyMagePraiseIt--wagbmYxyKsU1_2S",
+    "twitch": "saber2080",
+    "views": 487,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. A player tries to ram another car off the highway but ends up flipping his own car and calls it instant karma. Source: https://www.twitch.tv/saber2080/clip/SwissBrainyMagePraiseIt--wagbmYxyKsU1_2S (487 views). Change the on-screen hook with: hook S98: NEW TEXT"
+}

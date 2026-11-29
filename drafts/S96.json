@@ -1,0 +1,80 @@
+{
+  "id": "S96",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-29T16:00:00+01:00",
+  "credit": "NickEh30",
+  "category": "streamer",
+  "media": "media/edits/S96.mp4",
+  "media_x": "media/edits/S96_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S96.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S96_x.mp4",
+  "hook": "Lucia really doesn't take any disrespect in GTA 6",
+  "captions": {
+    "x": "NickEh30 was not expecting Lucia to throw hands like that! 👊\n\n🎥 NickEh30 on Twitch",
+    "tiktok": "NickEh30 was not expecting Lucia to throw hands like that! 👊 🎥 NickEh30 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "NickEh30 was not expecting Lucia to throw hands like that! 👊 🎥 NickEh30 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "NickEh30 was not expecting Lucia to throw hands like that! 👊\n\n🎥 NickEh30 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Lucia punches an NPC who was insulting her and then escapes on a motorcycle with Jason.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "Go f*** yourself."
+      },
+      {
+        "start": 1.5,
+        "end": 2.5,
+        "text": "Twice."
+      },
+      {
+        "start": 2.5,
+        "end": 4,
+        "text": "No, three times."
+      },
+      {
+        "start": 11.5,
+        "end": 13,
+        "text": "Good boy Jason."
+      },
+      {
+        "start": 13,
+        "end": 14.5,
+        "text": "Good boy."
+      }
+    ],
+    "file": "media/raw/tw_BumblingSmallEggplantPartyTime-sR_mT-Coda6Hi3VC.mp4",
+    "start": 0,
+    "end": 16,
+    "credit": "twitch.tv/nickeh30",
+    "caption": "Lucia has no chill",
+    "url": "https://www.twitch.tv/nickeh30/clip/BumblingSmallEggplantPartyTime-sR_mT-Coda6Hi3VC",
+    "twitch": "nickeh30",
+    "views": 301,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.45,
+        "w": 0.19,
+        "x": 0,
+        "y": 0.18
+      }
+    }
+  },
+  "notes": "quality 8/10. Lucia punches an NPC who was insulting her and then escapes on a motorcycle with Jason. Source: https://www.twitch.tv/nickeh30/clip/BumblingSmallEggplantPartyTime-sR_mT-Coda6Hi3VC (301 views). Change the on-screen hook with: hook S96: NEW TEXT"
+}

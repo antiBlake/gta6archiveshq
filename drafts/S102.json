@@ -1,0 +1,70 @@
+{
+  "id": "S102",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-30T08:00:00+01:00",
+  "credit": "DansGaming",
+  "category": "streamer",
+  "media": "media/edits/S102.mp4",
+  "media_x": "media/edits/S102_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S102.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S102_x.mp4",
+  "hook": "DansGaming tried to save this NPC in GTA 6",
+  "captions": {
+    "x": "DansGaming shows us the proper way to check on NPCs after an accident. 😅\n\n🎥 DansGaming on Twitch",
+    "tiktok": "DansGaming shows us the proper way to check on NPCs after an accident. 😅 🎥 DansGaming on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "DansGaming shows us the proper way to check on NPCs after an accident. 😅 🎥 DansGaming on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "DansGaming shows us the proper way to check on NPCs after an accident. 😅\n\n🎥 DansGaming on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "DansGaming crashes a laundry van off a bridge, jumps down to check on the driver, and ends up looting her instead.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 42,
+        "end": 43.5,
+        "text": "Ma'am?"
+      },
+      {
+        "start": 50.5,
+        "end": 52,
+        "text": "Sorry, ma'am."
+      },
+      {
+        "start": 55.2,
+        "end": 56,
+        "text": "Oops."
+      }
+    ],
+    "file": "media/raw/tw_DelightfulSlipperyJellyfishPipeHype-TpUS1JQA7KI4H4R_.mp4",
+    "start": 42,
+    "end": 56,
+    "credit": "twitch.tv/dansgaming",
+    "caption": "He really tried his best",
+    "url": "https://www.twitch.tv/dansgaming/clip/DelightfulSlipperyJellyfishPipeHype-TpUS1JQA7KI4H4R_",
+    "twitch": "dansgaming",
+    "views": 352,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.26,
+        "w": 0.25,
+        "x": 0.73,
+        "y": 0.72
+      }
+    }
+  },
+  "notes": "quality 7/10. DansGaming crashes a laundry van off a bridge, jumps down to check on the driver, and ends up looting her instead. Source: https://www.twitch.tv/dansgaming/clip/DelightfulSlipperyJellyfishPipeHype-TpUS1JQA7KI4H4R_ (352 views). Change the on-screen hook with: hook S102: NEW TEXT"
+}

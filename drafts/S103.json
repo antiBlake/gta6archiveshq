@@ -1,0 +1,70 @@
+{
+  "id": "S103",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-29T21:00:00+01:00",
+  "credit": "Saiiren",
+  "category": "streamer",
+  "media": "media/edits/S103.mp4",
+  "media_x": "media/edits/S103_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S103.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S103_x.mp4",
+  "hook": "Saiiren might be the most dangerous driver in GTA 6",
+  "captions": {
+    "x": "Saiiren really showed no mercy to that poor motorcyclist 😂\n\n🎥 Saiiren on Twitch",
+    "tiktok": "Saiiren really showed no mercy to that poor motorcyclist 😂 🎥 Saiiren on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Saiiren really showed no mercy to that poor motorcyclist 😂 🎥 Saiiren on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Saiiren really showed no mercy to that poor motorcyclist 😂\n\n🎥 Saiiren on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Saiiren hits a motorcyclist off a bridge and laughs uncontrollably while driving through traffic cones.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 6.8,
+        "end": 8.5,
+        "text": "Don't you know how to act in public?"
+      },
+      {
+        "start": 10,
+        "end": 11.5,
+        "text": "Wooo!"
+      },
+      {
+        "start": 11.5,
+        "end": 13,
+        "text": "Sorry!"
+      }
+    ],
+    "file": "media/raw/tw_HealthyEnjoyableOwlSmoocherZ-_CEdBNMdJF-tuXNV.mp4",
+    "start": 6,
+    "end": 19,
+    "credit": "twitch.tv/saiiren",
+    "caption": "She is actually pure evil",
+    "url": "https://www.twitch.tv/saiiren/clip/HealthyEnjoyableOwlSmoocherZ-_CEdBNMdJF-tuXNV",
+    "twitch": "saiiren",
+    "views": 314,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.6,
+        "w": 0.27,
+        "x": 0.73,
+        "y": 0.4
+      }
+    }
+  },
+  "notes": "quality 8/10. Saiiren hits a motorcyclist off a bridge and laughs uncontrollably while driving through traffic cones. Source: https://www.twitch.tv/saiiren/clip/HealthyEnjoyableOwlSmoocherZ-_CEdBNMdJF-tuXNV (314 views). Change the on-screen hook with: hook S103: NEW TEXT"
+}

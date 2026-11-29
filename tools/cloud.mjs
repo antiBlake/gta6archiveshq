@@ -39,7 +39,7 @@ async function buffer(query, variables) {
 // ---------- publish approved drafts ----------
 function publishApproved() {
   if (existsSync(join(STATE, 'paused'))) return log('paused: not publishing');
-  const CAPS = { tiktok: 4, instagram: 16, youtube: 3 };   // per day (WAT). 2026-11-26: TikTok+YouTube cut after both stopped recommending us (16/day of reposted streamer clips read as spam)
+  const CAPS = { tiktok: 4, instagram: 16, youtube: Date.now() < Date.parse('2026-12-06T00:00:00+01:00') ? 0 : 1 };   // per day (WAT). 2026-11-29: YouTube paused a week (channel reach held back since Nov 25), then 1/day best tip
   const dayOf = (iso) => new Date(new Date(iso ?? Date.now()).getTime() + 3600_000).toISOString().slice(0, 10);
   const used = {};                                        // `${day}|${platform}` -> count already sent to Buffer
   for (const x of drafts()) for (const [p, b] of Object.entries(x.buffer ?? {})) if ((b.id || b.videoId) && !b.deleted && !['pulled', 'superseded'].includes(x.status)) { const k = `${dayOf(x.slot ?? b.dueAt)}|${p}`; used[k] = (used[k] ?? 0) + 1; }
@@ -62,7 +62,7 @@ function publishApproved() {
   function score(x) { return (x.judge?.quality ?? 6) * weight('source', x.category ?? '') * (x.category === 'streamer' ? weight('streamer', x.credit) : 1); }
   for (const d of due) {
     const day = dayOf(d.slot);
-    d.publish_platforms = d.platforms.filter((p) => p !== 'x' && (!CAPS[p] || (used[`${day}|${p}`] ?? 0) < CAPS[p]
+    d.publish_platforms = d.platforms.filter((p) => p !== 'x' && (CAPS[p] === undefined || (used[`${day}|${p}`] ?? 0) < CAPS[p]
       && !(p === 'youtube' && (d.judge?.quality ?? 7) < 7)));              // YouTube (best engagement, ~1-2/day via Buffer): only the strongest clips
     for (const p of d.publish_platforms) used[`${day}|${p}`] = (used[`${day}|${p}`] ?? 0) + 1;
     const buf = d.publish_platforms;

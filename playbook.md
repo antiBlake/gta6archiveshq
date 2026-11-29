@@ -75,3 +75,4 @@ Quality beats volume. Skip a slot rather than post something weak or unverified.
 - Streamer clips: English only, 300–3,000 Twitch/Kick views (skip clips already viral, which every fan page reposts).
 - Cuts: Gemini picks the best 6–20 s (tips up to 30 s).
 - Burned-in yellow subtitles of what's said (Gemini, swear words censored).
+- 2026-11-29: YouTube paused until 2026-12-06 (cap 0), then 1/day (best tip). Instagram 16/day stays the main channel; TikTok 4/day.

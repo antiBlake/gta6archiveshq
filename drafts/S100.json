@@ -1,0 +1,75 @@
+{
+  "id": "S100",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-29T22:00:00+01:00",
+  "credit": "QuarterJade",
+  "category": "streamer",
+  "media": "media/edits/S100.mp4",
+  "media_x": "media/edits/S100_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S100.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S100_x.mp4",
+  "hook": "QuarterJade tried to pet a cat in GTA 6",
+  "captions": {
+    "x": "QuarterJade accidentally kicked a cat while trying to crouch in GTA 6. 😭\n\n🎥 QuarterJade on Twitch",
+    "tiktok": "QuarterJade accidentally kicked a cat while trying to crouch in GTA 6. 😭 🎥 QuarterJade on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "QuarterJade accidentally kicked a cat while trying to crouch in GTA 6. 😭 🎥 QuarterJade on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "QuarterJade accidentally kicked a cat while trying to crouch in GTA 6. 😭\n\n🎥 QuarterJade on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "QuarterJade accidentally kicks a cat in a grocery store while trying to figure out how to crouch in GTA 6.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3.5,
+        "end": 5.5,
+        "text": "How do I crouch?"
+      },
+      {
+        "start": 9,
+        "end": 10.5,
+        "text": "What the f***?"
+      },
+      {
+        "start": 11,
+        "end": 13.5,
+        "text": "You like to feel big, is that it?"
+      },
+      {
+        "start": 14.5,
+        "end": 16.5,
+        "text": "No I'm gonna cry"
+      }
+    ],
+    "file": "media/raw/tw_WildTallBaboonPanicBasket-9y1Bc03XAd_v3c_H.mp4",
+    "start": 0,
+    "end": 17,
+    "credit": "twitch.tv/quarterjade",
+    "caption": "She just wanted to pet it",
+    "url": "https://www.twitch.tv/quarterjade/clip/WildTallBaboonPanicBasket-9y1Bc03XAd_v3c_H",
+    "twitch": "quarterjade",
+    "views": 380,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.35,
+        "w": 0.2,
+        "x": 0.02,
+        "y": 0.12
+      }
+    }
+  },
+  "notes": "quality 8/10. QuarterJade accidentally kicks a cat in a grocery store while trying to figure out how to crouch in GTA 6. Source: https://www.twitch.tv/quarterjade/clip/WildTallBaboonPanicBasket-9y1Bc03XAd_v3c_H (380 views). Change the on-screen hook with: hook S100: NEW TEXT"
+}

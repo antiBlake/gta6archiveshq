@@ -1,0 +1,64 @@
+{
+  "id": "S93",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-29T11:00:00+01:00",
+  "credit": "Zack (Asmongold)",
+  "category": "streamer",
+  "media": "media/edits/S93.mp4",
+  "media_x": "media/edits/S93_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S93.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S93_x.mp4",
+  "hook": "Asmongold trying to drive a bike in GTA 6",
+  "captions": {
+    "x": "Asmongold's driving skills did not last very long in GTA 6. 💀\n\n🎥 Zack (Asmongold) on Twitch",
+    "tiktok": "Asmongold's driving skills did not last very long in GTA 6. 💀 🎥 Zack (Asmongold) on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Asmongold's driving skills did not last very long in GTA 6. 💀 🎥 Zack (Asmongold) on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Asmongold's driving skills did not last very long in GTA 6. 💀\n\n🎥 Zack (Asmongold) on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Asmongold drives a motorcycle in GTA 6 and immediately crashes into the grass while trying to make a turn.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 0.5,
+        "text": "Go"
+      },
+      {
+        "start": 0.5,
+        "end": 2,
+        "text": "Go we gotta get this bit-"
+      },
+      {
+        "start": 2,
+        "end": 6.5,
+        "text": "UGH"
+      }
+    ],
+    "file": "media/raw/tw_GenerousColdJuiceBleedPurple-bN0pPegOvwyQce0N.mp4",
+    "start": 0,
+    "end": 8,
+    "credit": "twitch.tv/zackrawrr",
+    "caption": "Bro cannot drive",
+    "url": "https://www.twitch.tv/zackrawrr/clip/GenerousColdJuiceBleedPurple-bN0pPegOvwyQce0N",
+    "twitch": "zackrawrr",
+    "views": 355,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. Asmongold drives a motorcycle in GTA 6 and immediately crashes into the grass while trying to make a turn. Source: https://www.twitch.tv/zackrawrr/clip/GenerousColdJuiceBleedPurple-bN0pPegOvwyQce0N (355 views). Change the on-screen hook with: hook S93: NEW TEXT"
+}

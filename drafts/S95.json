@@ -1,0 +1,48 @@
+{
+  "id": "S95",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-29T15:00:00+01:00",
+  "credit": "everybodyh8zlee",
+  "category": "streamer",
+  "media": "media/edits/S95.mp4",
+  "media_x": "media/edits/S95_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S95.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S95_x.mp4",
+  "hook": "The level of detail in GTA 6 construction zones is insane",
+  "captions": {
+    "x": "The level of detail in the world building is just incredible. Shoutout to everybodyh8zlee for the clip 🏍️\n\n🎥 everybodyh8zlee on Twitch",
+    "tiktok": "The level of detail in the world building is just incredible. Shoutout to everybodyh8zlee for the clip 🏍️ 🎥 everybodyh8zlee on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "The level of detail in the world building is just incredible. Shoutout to everybodyh8zlee for the clip 🏍️ 🎥 everybodyh8zlee on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "The level of detail in the world building is just incredible. Shoutout to everybodyh8zlee for the clip 🏍️\n\n🎥 everybodyh8zlee on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 1,
+    "reasons": [],
+    "what": "A player weaves through a busy construction site on a sports motorcycle in GTA 6.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [],
+    "file": "media/raw/tw_ImpartialVastGalagoPJSalt-sO7su7Nl1IkFC-St.mp4",
+    "start": 18,
+    "end": 28,
+    "credit": "twitch.tv/everybodyh8zlee",
+    "caption": "GTA 6 construction zones",
+    "url": "https://www.twitch.tv/everybodyh8zlee/clip/ImpartialVastGalagoPJSalt-sO7su7Nl1IkFC-St",
+    "twitch": "everybodyh8zlee",
+    "views": 326,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 7/10. A player weaves through a busy construction site on a sports motorcycle in GTA 6. Source: https://www.twitch.tv/everybodyh8zlee/clip/ImpartialVastGalagoPJSalt-sO7su7Nl1IkFC-St (326 views). Change the on-screen hook with: hook S95: NEW TEXT"
+}

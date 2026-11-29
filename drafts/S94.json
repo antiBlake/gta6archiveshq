@@ -1,0 +1,80 @@
+{
+  "id": "S94",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-29T14:00:00+01:00",
+  "credit": "CohhCarnage",
+  "category": "streamer",
+  "media": "media/edits/S94.mp4",
+  "media_x": "media/edits/S94_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S94.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/S94_x.mp4",
+  "hook": "Dropping into a gang hideout in GTA 6 is a death wish",
+  "captions": {
+    "x": "CohhCarnage found out exactly what happens when you underestimate the NPCs in GTA 6. 💀\n\n🎥 CohhCarnage on Twitch",
+    "tiktok": "CohhCarnage found out exactly what happens when you underestimate the NPCs in GTA 6. 💀 🎥 CohhCarnage on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "CohhCarnage found out exactly what happens when you underestimate the NPCs in GTA 6. 💀 🎥 CohhCarnage on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "CohhCarnage found out exactly what happens when you underestimate the NPCs in GTA 6. 💀\n\n🎥 CohhCarnage on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "CohhCarnage attempts a tactical drop from a roof to ambush enemies but gets quickly overwhelmed and killed despite using a slow-motion ability.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 18,
+        "end": 20,
+        "text": "Taking fire! Taking fire!"
+      },
+      {
+        "start": 24.5,
+        "end": 26.5,
+        "text": "Man down! Watch yourselves!"
+      },
+      {
+        "start": 26.5,
+        "end": 28.5,
+        "text": "F***! Please God no!"
+      },
+      {
+        "start": 35.5,
+        "end": 37,
+        "text": "I was gonna say"
+      },
+      {
+        "start": 37,
+        "end": 38,
+        "text": "I'm so dead."
+      }
+    ],
+    "file": "media/raw/tw_SmokyBusyPartridgeFrankerZ-Klg3a7W4IQiSRnr5.mp4",
+    "start": 17.5,
+    "end": 38,
+    "credit": "twitch.tv/cohhcarnage",
+    "caption": "He really thought he had them",
+    "url": "https://www.twitch.tv/cohhcarnage/clip/SmokyBusyPartridgeFrankerZ-Klg3a7W4IQiSRnr5",
+    "twitch": "cohhcarnage",
+    "views": 411,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.26,
+        "w": 0.135,
+        "x": 0,
+        "y": 0.416
+      }
+    }
+  },
+  "notes": "quality 8/10. CohhCarnage attempts a tactical drop from a roof to ambush enemies but gets quickly overwhelmed and killed despite using a slow-motion ability. Source: https://www.twitch.tv/cohhcarnage/clip/SmokyBusyPartridgeFrankerZ-Klg3a7W4IQiSRnr5 (411 views). Change the on-screen hook with: hook S94: NEW TEXT"
+}

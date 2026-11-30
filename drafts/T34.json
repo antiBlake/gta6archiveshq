@@ -1,0 +1,108 @@
+{
+  "id": "T34",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-11-30T10:00:00+01:00",
+  "credit": "IGN",
+  "category": "guide",
+  "media": "media/edits/T34.mp4",
+  "media_x": "media/edits/T34_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/T34.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/T34_x.mp4",
+  "hook": "You can actually control the drawbridges in GTA 6",
+  "captions": {
+    "x": "This hidden mechanic makes escaping the police way more fun. Thanks IGN! 🌉\n⚠️ Mission spoilers\n\n🎥 IGN on YouTube",
+    "tiktok": "This hidden mechanic makes escaping the police way more fun. Thanks IGN! 🌉\n⚠️ Mission spoilers 🎥 IGN on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "This hidden mechanic makes escaping the police way more fun. Thanks IGN! 🌉\n⚠️ Mission spoilers 🎥 IGN on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "This hidden mechanic makes escaping the police way more fun. Thanks IGN! 🌉\n⚠️ Mission spoilers\n\n🎥 IGN on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "A player enters a bridge control room, takes out the guard, and operates the control panel to open a drawbridge during a police chase.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 55.5,
+        "end": 57,
+        "text": "If you head over"
+      },
+      {
+        "start": 57,
+        "end": 58.5,
+        "text": "to the closest bridge"
+      },
+      {
+        "start": 58.5,
+        "end": 60,
+        "text": "merk the local guard"
+      },
+      {
+        "start": 60,
+        "end": 61.5,
+        "text": "and force your way inside"
+      },
+      {
+        "start": 61.5,
+        "end": 63,
+        "text": "the control room"
+      },
+      {
+        "start": 63,
+        "end": 65,
+        "text": "you'll have the option to interact"
+      },
+      {
+        "start": 65,
+        "end": 67,
+        "text": "with the control panel."
+      },
+      {
+        "start": 67,
+        "end": 69,
+        "text": "From here, you can lift, drop,"
+      },
+      {
+        "start": 69,
+        "end": 71,
+        "text": "or completely split the drawbridge open,"
+      },
+      {
+        "start": 71,
+        "end": 73,
+        "text": "which just so happens to be"
+      },
+      {
+        "start": 73,
+        "end": 75,
+        "text": "a ridiculously fun way"
+      },
+      {
+        "start": 75,
+        "end": 77,
+        "text": "to avoid a police shootout"
+      }
+    ],
+    "file": "media/raw/T34_I7mNZv36mrQ.mp4",
+    "start": 55.5,
+    "end": 77,
+    "credit": "IGN",
+    "caption": "How to stop a police chase",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=I7mNZv36mrQ&t=80s"
+  },
+  "notes": "quality 8/10. A player enters a bridge control room, takes out the guard, and operates the control panel to open a drawbridge during a police chase. From IGN: https://youtu.be/I7mNZv36mrQ?t=80 (found by search). Change the on-screen hook with: hook T34: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCKy1dAqELo0zrOtPkf0eTMw",
+  "auto_approved": true
+}

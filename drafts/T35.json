@@ -1,0 +1,118 @@
+{
+  "id": "T35",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-11-30T13:00:00+01:00",
+  "credit": "SpeirsTheAmazingHD",
+  "category": "guide",
+  "media": "media/edits/T35.mp4",
+  "media_x": "media/edits/T35_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/T35.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/T35_x.mp4",
+  "hook": "This hidden garage in GTA 6 has a secret bike inside",
+  "captions": {
+    "x": "SpeirsTheAmazingHD shows us how to find this custom chopper in a random garage. 🏍️\n⚠️ Mission spoilers\n\n🎥 SpeirsTheAmazingHD on YouTube",
+    "tiktok": "SpeirsTheAmazingHD shows us how to find this custom chopper in a random garage. 🏍️\n⚠️ Mission spoilers 🎥 SpeirsTheAmazingHD on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "SpeirsTheAmazingHD shows us how to find this custom chopper in a random garage. 🏍️\n⚠️ Mission spoilers 🎥 SpeirsTheAmazingHD on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "SpeirsTheAmazingHD shows us how to find this custom chopper in a random garage. 🏍️\n⚠️ Mission spoilers\n\n🎥 SpeirsTheAmazingHD on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "SpeirsTheAmazingHD breaks into a residential garage and finds a rare custom chopper bike.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 58.8,
+        "end": 59.5,
+        "text": "Hey guys."
+      },
+      {
+        "start": 59.5,
+        "end": 61,
+        "text": "Yeah, alright, well, that's fine."
+      },
+      {
+        "start": 61,
+        "end": 62.5,
+        "text": "I'm just going to break into"
+      },
+      {
+        "start": 62.5,
+        "end": 64,
+        "text": "your garage real quick."
+      },
+      {
+        "start": 64,
+        "end": 65.5,
+        "text": "Let me see here."
+      },
+      {
+        "start": 65.5,
+        "end": 67,
+        "text": "I'm getting really good at"
+      },
+      {
+        "start": 67,
+        "end": 68,
+        "text": "doing that by the way."
+      },
+      {
+        "start": 68,
+        "end": 69.5,
+        "text": "Ooh reveal time!"
+      },
+      {
+        "start": 69.5,
+        "end": 71,
+        "text": "I can't see anything."
+      },
+      {
+        "start": 71,
+        "end": 72.5,
+        "text": "Hold on a minute."
+      },
+      {
+        "start": 72.5,
+        "end": 74,
+        "text": "Do I have a flashlight here?"
+      },
+      {
+        "start": 74,
+        "end": 75.5,
+        "text": "I have a flashlight, okay."
+      },
+      {
+        "start": 75.5,
+        "end": 77,
+        "text": "Oh there it is! Dude!"
+      },
+      {
+        "start": 77,
+        "end": 78.5,
+        "text": "Now that is something."
+      }
+    ],
+    "file": "media/raw/T35_sDiKez7e8a0.mp4",
+    "start": 58.8,
+    "end": 78.5,
+    "credit": "SpeirsTheAmazingHD",
+    "caption": "Secret chopper location",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=sDiKez7e8a0&t=140s"
+  },
+  "notes": "quality 8/10. SpeirsTheAmazingHD breaks into a residential garage and finds a rare custom chopper bike. From SpeirsTheAmazingHD: https://youtu.be/sDiKez7e8a0?t=140 (found by search). Change the on-screen hook with: hook T35: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCAbdeLiTPdjk1X2TY_ZdLDw",
+  "auto_approved": true
+}

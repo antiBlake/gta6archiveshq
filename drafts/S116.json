@@ -1,0 +1,80 @@
+{
+  "id": "S116",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-30T18:00:00+01:00",
+  "credit": "ironmouse",
+  "category": "streamer",
+  "media": "media/edits/S116.mp4",
+  "media_x": "media/edits/S116_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S116.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S116_x.mp4",
+  "hook": "GTA 6 random events are getting way too spooky",
+  "captions": {
+    "x": "Ironmouse found one of the creepiest random events in GTA 6 👻\n\n🎥 ironmouse on Twitch",
+    "tiktok": "Ironmouse found one of the creepiest random events in GTA 6 👻 🎥 ironmouse on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Ironmouse found one of the creepiest random events in GTA 6 👻 🎥 ironmouse on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Ironmouse found one of the creepiest random events in GTA 6 👻\n\n🎥 ironmouse on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Ironmouse encounters a terrifying ghost jump scare while driving at night in a foggy area of GTA 6.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 29.2,
+        "end": 30.7,
+        "text": "C'mon! Start!"
+      },
+      {
+        "start": 31,
+        "end": 33.5,
+        "text": "Oh s***, what the f***?"
+      },
+      {
+        "start": 35,
+        "end": 37.5,
+        "text": "Ahh! What the f***?"
+      },
+      {
+        "start": 38.5,
+        "end": 41,
+        "text": "What the f***?"
+      },
+      {
+        "start": 44,
+        "end": 45,
+        "text": "F***!"
+      }
+    ],
+    "file": "media/raw/tw_NurturingNastyOilUncleNox-lQuORqwPuYP08MN3.mp4",
+    "start": 29,
+    "end": 45,
+    "credit": "twitch.tv/ironmouse",
+    "caption": "GTA 6 ghost encounter",
+    "url": "https://www.twitch.tv/ironmouse/clip/NurturingNastyOilUncleNox-lQuORqwPuYP08MN3",
+    "twitch": "ironmouse",
+    "views": 942,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.4,
+        "w": 0.25,
+        "x": 0.75,
+        "y": 0.6
+      }
+    }
+  },
+  "notes": "quality 8/10. Ironmouse encounters a terrifying ghost jump scare while driving at night in a foggy area of GTA 6. Source: https://www.twitch.tv/ironmouse/clip/NurturingNastyOilUncleNox-lQuORqwPuYP08MN3 (942 views). Change the on-screen hook with: hook S116: NEW TEXT"
+}

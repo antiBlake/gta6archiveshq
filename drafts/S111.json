@@ -1,0 +1,70 @@
+{
+  "id": "S111",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-30T10:00:00+01:00",
+  "credit": "ohnePixel",
+  "category": "streamer",
+  "media": "media/edits/S111.mp4",
+  "media_x": "media/edits/S111_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S111.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S111_x.mp4",
+  "hook": "ohnePixel has to carry his asset to the truck",
+  "captions": {
+    "x": "ohnePixel's GTA 6 delivery service leaves a lot to be desired. 💀\n\n🎥 ohnePixel on Twitch",
+    "tiktok": "ohnePixel's GTA 6 delivery service leaves a lot to be desired. 💀 🎥 ohnePixel on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "ohnePixel's GTA 6 delivery service leaves a lot to be desired. 💀 🎥 ohnePixel on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "ohnePixel's GTA 6 delivery service leaves a lot to be desired. 💀\n\n🎥 ohnePixel on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "ohnePixel finds an NPC in a funny position in GTA 6 and carries him to his truck.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 12.5,
+        "end": 15.5,
+        "text": "Lucia! Come! Carry me."
+      },
+      {
+        "start": 17.5,
+        "end": 22,
+        "text": "My asset is unsecured! Get me into the truck! It's over there!"
+      },
+      {
+        "start": 22,
+        "end": 24.5,
+        "text": "You owe me so much f***in' DacityCoin for this, bro."
+      }
+    ],
+    "file": "media/raw/tw_BrainyInventivePancakeBlargNaut-1vzg0cTEQah8H1y_.mp4",
+    "start": 12,
+    "end": 24.5,
+    "credit": "twitch.tv/ohnepixel",
+    "caption": "My asset is unsecured",
+    "url": "https://www.twitch.tv/ohnepixel/clip/BrainyInventivePancakeBlargNaut-1vzg0cTEQah8H1y_",
+    "twitch": "ohnepixel",
+    "views": 308,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.228,
+        "w": 0.165,
+        "x": 0.088,
+        "y": 0.772
+      }
+    }
+  },
+  "notes": "quality 8/10. ohnePixel finds an NPC in a funny position in GTA 6 and carries him to his truck. Source: https://www.twitch.tv/ohnepixel/clip/BrainyInventivePancakeBlargNaut-1vzg0cTEQah8H1y_ (308 views). Change the on-screen hook with: hook S111: NEW TEXT"
+}

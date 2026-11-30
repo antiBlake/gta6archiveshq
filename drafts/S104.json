@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-11-30T08:00:00+00:00",
   "credit": "Joe_Bartolozzi",
@@ -65,5 +65,24 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. Joe Bartolozzi has a massive rage meltdown on stream after failing a mission in GTA 6. Source: https://www.twitch.tv/joe_bartolozzi/clip/DrabUnusualLionMingLee-GEZyR5abc-JgmND0 (304 views). Change the on-screen hook with: hook S104: NEW TEXT"
+  "notes": "quality 8/10. Joe Bartolozzi has a massive rage meltdown on stream after failing a mission in GTA 6. Source: https://www.twitch.tv/joe_bartolozzi/clip/DrabUnusualLionMingLee-GEZyR5abc-JgmND0 (304 views). Change the on-screen hook with: hook S104: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b0cc7daccd8867028464098",
+      "status": "scheduled",
+      "dueAt": "2026-11-30T08:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b0cc7dbf3fb62025681b372",
+      "status": "scheduled",
+      "dueAt": "2026-11-30T08:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

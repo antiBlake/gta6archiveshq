@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-11-30T07:00:00+00:00",
   "credit": "Saiiren",
@@ -66,5 +66,24 @@
       }
     }
   },
-  "notes": "quality 8/10. Saiiren hits a motorcyclist off a bridge and laughs uncontrollably while driving through traffic cones. Source: https://www.twitch.tv/saiiren/clip/HealthyEnjoyableOwlSmoocherZ-_CEdBNMdJF-tuXNV (314 views). Change the on-screen hook with: hook S103: NEW TEXT"
+  "notes": "quality 8/10. Saiiren hits a motorcyclist off a bridge and laughs uncontrollably while driving through traffic cones. Source: https://www.twitch.tv/saiiren/clip/HealthyEnjoyableOwlSmoocherZ-_CEdBNMdJF-tuXNV (314 views). Change the on-screen hook with: hook S103: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b0cc7d929c771e720f23180",
+      "status": "scheduled",
+      "dueAt": "2026-11-30T07:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b0cc7d9f3fb62025681b307",
+      "status": "scheduled",
+      "dueAt": "2026-11-30T07:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

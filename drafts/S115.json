@@ -1,0 +1,75 @@
+{
+  "id": "S115",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-30T17:00:00+01:00",
+  "credit": "ZoReee",
+  "category": "streamer",
+  "media": "media/edits/S115.mp4",
+  "media_x": "media/edits/S115_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S115.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S115_x.mp4",
+  "hook": "GTA 6 fall damage is actually no joke",
+  "captions": {
+    "x": "ZoReee found out the hard way that billboards are high up 😂\n\n🎥 ZoReee on Twitch",
+    "tiktok": "ZoReee found out the hard way that billboards are high up 😂 🎥 ZoReee on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "ZoReee found out the hard way that billboards are high up 😂 🎥 ZoReee on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "ZoReee found out the hard way that billboards are high up 😂\n\n🎥 ZoReee on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "A player character falls off a high billboard walkway in GTA 6 and hits the ground hard.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1,
+        "text": "Bro how am I"
+      },
+      {
+        "start": 1,
+        "end": 2,
+        "text": "gonna get down"
+      },
+      {
+        "start": 2,
+        "end": 3.2,
+        "text": "from this thing quick?"
+      },
+      {
+        "start": 6.8,
+        "end": 7.8,
+        "text": "Ah!"
+      }
+    ],
+    "file": "media/raw/tw_SuccessfulCautiousBeanLitty-hAxxx4q0_07rraVq.mp4",
+    "start": 0,
+    "end": 8,
+    "credit": "twitch.tv/zoreee",
+    "caption": "That fall looked painful",
+    "url": "https://www.twitch.tv/zoreee/clip/SuccessfulCautiousBeanLitty-hAxxx4q0_07rraVq",
+    "twitch": "zoreee",
+    "views": 1724,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.26,
+        "w": 0.17,
+        "x": 0.82,
+        "y": 0.72
+      }
+    }
+  },
+  "notes": "quality 7/10. A player character falls off a high billboard walkway in GTA 6 and hits the ground hard. Source: https://www.twitch.tv/zoreee/clip/SuccessfulCautiousBeanLitty-hAxxx4q0_07rraVq (1724 views). Change the on-screen hook with: hook S115: NEW TEXT"
+}

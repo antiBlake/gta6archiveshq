@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-11-30T22:00:00+00:00",
   "credit": "Duske1",
@@ -85,5 +85,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Lucia argues with her partner about wanting to join him on criminal jobs in GTA 6. Source: https://kick.com/duske1?clip=clip_01M8MN00CAMWATGT6NNS439N4Z (375 views). Change the on-screen hook with: hook S108: NEW TEXT"
+  "notes": "quality 8/10. Lucia argues with her partner about wanting to join him on criminal jobs in GTA 6. Source: https://kick.com/duske1?clip=clip_01M8MN00CAMWATGT6NNS439N4Z (375 views). Change the on-screen hook with: hook S108: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0d89a9f36df5fff1d61fbd",
+      "status": "scheduled",
+      "dueAt": "2026-11-30T22:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

@@ -1,0 +1,69 @@
+{
+  "id": "S110",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "draft",
+  "auto_approved": false,
+  "slot": "2026-11-30T09:00:00+01:00",
+  "credit": "Bigpuffer",
+  "category": "streamer",
+  "media": "media/edits/S110.mp4",
+  "media_x": "media/edits/S110_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S110.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S110_x.mp4",
+  "hook": "Bigpuffer caught this NPC doing the most wild glitch",
+  "captions": {
+    "x": "Bigpuffer could not believe what this NPC was doing after a minor crash 💀\n\n🎥 Bigpuffer on Twitch",
+    "tiktok": "Bigpuffer could not believe what this NPC was doing after a minor crash 💀 🎥 Bigpuffer on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Bigpuffer could not believe what this NPC was doing after a minor crash 💀 🎥 Bigpuffer on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Bigpuffer could not believe what this NPC was doing after a minor crash 💀\n\n🎥 Bigpuffer on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Streamer Bigpuffer crashes his car into a pole, and the male NPC gets out and starts wildly dancing against the car door, leading to a hilarious reaction from Bigpuffer.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 2,
+        "end": 3,
+        "text": "Hey, that was my first car."
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "text": "Uh, what was I saying?"
+      },
+      {
+        "start": 9.9,
+        "end": 10.9,
+        "text": "No s***? A Japanese pickup?"
+      },
+      {
+        "start": 13,
+        "end": 16,
+        "text": "Huh, I figured you'd be driving some all-American muscle bulls***."
+      }
+    ],
+    "file": "media/raw/tw_SwissBlushingJellyfishPunchTrees-CLrCcD--jmXV5Gjn.mp4",
+    "start": 2,
+    "end": 18,
+    "credit": "twitch.tv/bigpuffer",
+    "caption": "What is this NPC doing",
+    "url": "https://www.twitch.tv/bigpuffer/clip/SwissBlushingJellyfishPunchTrees-CLrCcD--jmXV5Gjn",
+    "twitch": "bigpuffer",
+    "views": 449,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10; text flags: glitch, exploit, mod or cheat. Streamer Bigpuffer crashes his car into a pole, and the male NPC gets out and starts wildly dancing against the car door, leading to a hilarious reaction from Bigpuffer. Source: https://www.twitch.tv/bigpuffer/clip/SwissBlushingJellyfishPunchTrees-CLrCcD--jmXV5Gjn (449 views). Change the on-screen hook with: hook S110: NEW TEXT"
+}

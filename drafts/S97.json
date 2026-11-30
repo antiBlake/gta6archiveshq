@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-11-30T19:00:00+00:00",
+  "slot": "2026-11-30T21:00:00+00:00",
   "credit": "sashagrey",
   "category": "streamer",
   "media": "media/edits/S97.mp4",
@@ -81,5 +81,17 @@
       }
     }
   },
-  "notes": "quality 6/10. Lucia and Jason search a room for a statue while Sasha Grey reacts to their dialogue. Source: https://www.twitch.tv/sashagrey/clip/AgitatedResourcefulClipzMau5-KGsyZ3kuzMwMqzm7 (492 views). Change the on-screen hook with: hook S97: NEW TEXT"
+  "notes": "quality 6/10. Lucia and Jason search a room for a statue while Sasha Grey reacts to their dialogue. Source: https://www.twitch.tv/sashagrey/clip/AgitatedResourcefulClipzMau5-KGsyZ3kuzMwMqzm7 (492 views). Change the on-screen hook with: hook S97: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0d78db4560d8c5baafbfa9",
+      "status": "scheduled",
+      "dueAt": "2026-11-30T21:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

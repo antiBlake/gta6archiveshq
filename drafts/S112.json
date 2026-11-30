@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-11-30T18:00:00+00:00",
+  "slot": "2026-11-30T20:00:00+00:00",
   "credit": "Aryssa614",
   "category": "streamer",
   "media": "media/edits/S112.mp4",
@@ -111,5 +111,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Aryssa614 throws an apple at an NPC walking down the street in GTA 6, then gets in her pink car and drives away laughing. Source: https://www.twitch.tv/aryssa614/clip/FitStupidMosquitoPeanutButterJellyTime-gG6Vlr8v-UbtvPlP (301 views). Change the on-screen hook with: hook S112: NEW TEXT"
+  "notes": "quality 8/10. Aryssa614 throws an apple at an NPC walking down the street in GTA 6, then gets in her pink car and drives away laughing. Source: https://www.twitch.tv/aryssa614/clip/FitStupidMosquitoPeanutButterJellyTime-gG6Vlr8v-UbtvPlP (301 views). Change the on-screen hook with: hook S112: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0d78d6ea8d93e800d94ba0",
+      "status": "scheduled",
+      "dueAt": "2026-11-30T20:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

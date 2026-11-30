@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-11-30T13:00:00+01:00",
+  "slot": "2026-11-30T18:00:00+00:00",
   "credit": "Jill",
   "category": "streamer",
   "media": "media/edits/S113.mp4",
@@ -76,5 +76,17 @@
       }
     }
   },
-  "notes": "quality 7/10. Lucia and her crew engage in a high-intensity shootout with a rival gang while attempting to escape in a getaway car. Source: https://www.twitch.tv/jill/clip/PlausibleSparklyMarjoramDxCat-DOia22N7_Gm0riMj (322 views). Change the on-screen hook with: hook S113: NEW TEXT"
+  "notes": "quality 7/10. Lucia and her crew engage in a high-intensity shootout with a rival gang while attempting to escape in a getaway car. Source: https://www.twitch.tv/jill/clip/PlausibleSparklyMarjoramDxCat-DOia22N7_Gm0riMj (322 views). Change the on-screen hook with: hook S113: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0d78d94b32df8baf165d8b",
+      "status": "scheduled",
+      "dueAt": "2026-11-30T18:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

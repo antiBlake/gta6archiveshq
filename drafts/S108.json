@@ -1,0 +1,89 @@
+{
+  "id": "S108",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-30T11:00:00+01:00",
+  "credit": "Duske1",
+  "category": "streamer",
+  "media": "media/edits/S108.mp4",
+  "media_x": "media/edits/S108_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S108.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S108_x.mp4",
+  "hook": "Lucia really wants in on the criminal action",
+  "captions": {
+    "x": "Duske1 reacting to Lucia's intense cutscene in GTA 6. 🎮\n\n🎥 Duske1 on Kick",
+    "tiktok": "Duske1 reacting to Lucia's intense cutscene in GTA 6. 🎮 🎥 Duske1 on Kick #GTA6 #GTAVI #ViceCity",
+    "youtube": "Duske1 reacting to Lucia's intense cutscene in GTA 6. 🎮 🎥 Duske1 on Kick #GTA6 #GTAVI #ViceCity",
+    "instagram": "Duske1 reacting to Lucia's intense cutscene in GTA 6. 🎮\n\n🎥 Duske1 on Kick\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Lucia argues with her partner about wanting to join him on criminal jobs in GTA 6.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 4.5,
+        "end": 6.2,
+        "text": "I know what you get up to with those guys."
+      },
+      {
+        "start": 7,
+        "end": 7.7,
+        "text": "What guys?"
+      },
+      {
+        "start": 8.5,
+        "end": 10.3,
+        "text": "The guys that picked you up the other day."
+      },
+      {
+        "start": 10.5,
+        "end": 12.3,
+        "text": "You come back all keyed up, with a roll of bills."
+      },
+      {
+        "start": 13,
+        "end": 14.1,
+        "text": "That's just easy money."
+      },
+      {
+        "start": 16.5,
+        "end": 18.3,
+        "text": "I need money. Why don't you take me?"
+      },
+      {
+        "start": 19.5,
+        "end": 20.3,
+        "text": "I can handle a gun."
+      }
+    ],
+    "file": "media/raw/tw_clip_01M8MN00CAMWATGT6NNS439N4Z.mp4",
+    "start": 4.5,
+    "end": 21,
+    "credit": "kick.com/duske1",
+    "caption": "Lucia wants to handle a gun",
+    "url": "https://kick.com/duske1?clip=clip_01M8MN00CAMWATGT6NNS439N4Z",
+    "views": 375,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.1694,
+        "w": 0.0898,
+        "x": 0.8953,
+        "y": 0.825
+      }
+    }
+  },
+  "notes": "quality 8/10. Lucia argues with her partner about wanting to join him on criminal jobs in GTA 6. Source: https://kick.com/duske1?clip=clip_01M8MN00CAMWATGT6NNS439N4Z (375 views). Change the on-screen hook with: hook S108: NEW TEXT"
+}

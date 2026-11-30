@@ -1,0 +1,73 @@
+{
+  "id": "C7",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-11-30T20:00:00+01:00",
+  "credit": "Red Arcade",
+  "category": "creator",
+  "media": "media/edits/C7.mp4",
+  "media_x": "media/edits/C7_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/C7.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/C7_x.mp4",
+  "hook": "NPCs in GTA 6 have zero survival instinct",
+  "captions": {
+    "x": "This clip by Red Arcade proves GTA 6 chaos is unmatched. 🚂\n\n🎥 Red Arcade on YouTube",
+    "tiktok": "This clip by Red Arcade proves GTA 6 chaos is unmatched. 🚂 🎥 Red Arcade on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "This clip by Red Arcade proves GTA 6 chaos is unmatched. 🚂 🎥 Red Arcade on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "This clip by Red Arcade proves GTA 6 chaos is unmatched. 🚂\n\n🎥 Red Arcade on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A GTA 6 player gets run over by a train while trying to get into a car.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 58.1,
+        "end": 59.5,
+        "text": "Get in!"
+      },
+      {
+        "start": 60.1,
+        "end": 61.2,
+        "text": "Lucia!"
+      },
+      {
+        "start": 62,
+        "end": 63.8,
+        "text": "Lucia watch out, there's a train coming!"
+      },
+      {
+        "start": 64.9,
+        "end": 65.6,
+        "text": "Lucia!"
+      },
+      {
+        "start": 65.8,
+        "end": 66.8,
+        "text": "Watch out!"
+      }
+    ],
+    "file": "media/raw/C7_mewsIHj4xmw.mp4",
+    "start": 57,
+    "end": 69,
+    "credit": "Red Arcade",
+    "caption": "Watch out for the train",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=mewsIHj4xmw&t=614s"
+  },
+  "notes": "quality 8/10. A GTA 6 player gets run over by a train while trying to get into a car. From Red Arcade: https://youtu.be/mewsIHj4xmw?t=614 (found by search). Change the on-screen hook with: hook C7: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCHZZo1h1cI1vg4I9g2RqOUQ",
+  "auto_approved": true
+}

@@ -1,0 +1,63 @@
+{
+  "id": "C8",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-11-30T21:00:00+01:00",
+  "credit": "Zynxize",
+  "category": "creator",
+  "media": "media/edits/C8.mp4",
+  "media_x": "media/edits/C8_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/C8.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/C8_x.mp4",
+  "hook": "Helping this npc in gta 6 was a massive mistake",
+  "captions": {
+    "x": "Zynxize found the most dramatic NPC in the entire game. 💀\n\n🎥 Zynxize on YouTube",
+    "tiktok": "Zynxize found the most dramatic NPC in the entire game. 💀 🎥 Zynxize on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "Zynxize found the most dramatic NPC in the entire game. 💀 🎥 Zynxize on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "Zynxize found the most dramatic NPC in the entire game. 💀\n\n🎥 Zynxize on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A player helps an NPC out of a burning car only for the NPC to complain about the pain and curse.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "Dude, just get back in there."
+      },
+      {
+        "start": 1.5,
+        "end": 6,
+        "text": "Burn my d*** a little, get out, get paid."
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "text": "Come on."
+      }
+    ],
+    "file": "media/raw/C8_3YETsdE8p1M.mp4",
+    "start": 0,
+    "end": 7,
+    "credit": "Zynxize",
+    "caption": "Worst rescue ever",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=3YETsdE8p1M&t=949s"
+  },
+  "notes": "quality 8/10. A player helps an NPC out of a burning car only for the NPC to complain about the pain and curse. From Zynxize: https://youtu.be/3YETsdE8p1M?t=949 (found by search). Change the on-screen hook with: hook C8: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCIciwR-CmXsaunrGw2DBjhA",
+  "auto_approved": true
+}

@@ -1,0 +1,80 @@
+{
+  "id": "S114",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-30T14:00:00+01:00",
+  "credit": "NickEh30",
+  "category": "streamer",
+  "media": "media/edits/S114.mp4",
+  "media_x": "media/edits/S114_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S114.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S114_x.mp4",
+  "hook": "NickEh30 found a new way to cause chaos in GTA 6",
+  "captions": {
+    "x": "NickEh30 really knows how to make an entrance in Vice City. 💀\n\n🎥 NickEh30 on Twitch",
+    "tiktok": "NickEh30 really knows how to make an entrance in Vice City. 💀 🎥 NickEh30 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "NickEh30 really knows how to make an entrance in Vice City. 💀 🎥 NickEh30 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "NickEh30 really knows how to make an entrance in Vice City. 💀\n\n🎥 NickEh30 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "NickEh30 uses a leaking fuel trail to trap an NPC in a circle of fire before driving his flaming buggy into a crowd on the sidewalk.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 22,
+        "end": 24,
+        "text": "Get inside the circle, brother."
+      },
+      {
+        "start": 27,
+        "end": 29,
+        "text": "Lucia likes that."
+      },
+      {
+        "start": 30,
+        "end": 31.5,
+        "text": "Oh my god!"
+      },
+      {
+        "start": 31.5,
+        "end": 33,
+        "text": "Oh my god!"
+      },
+      {
+        "start": 33,
+        "end": 34,
+        "text": "We're going to die!"
+      }
+    ],
+    "file": "media/raw/tw_EnticingSmoggyFlamingoDoggo-UHrRDMEc9ljYiQiE.mp4",
+    "start": 22,
+    "end": 34,
+    "credit": "twitch.tv/nickeh30",
+    "caption": "GTA 6 fire physics are wild",
+    "url": "https://www.twitch.tv/nickeh30/clip/EnticingSmoggyFlamingoDoggo-UHrRDMEc9ljYiQiE",
+    "twitch": "nickeh30",
+    "views": 311,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.36,
+        "w": 0.21,
+        "x": 0,
+        "y": 0.28
+      }
+    }
+  },
+  "notes": "quality 8/10. NickEh30 uses a leaking fuel trail to trap an NPC in a circle of fire before driving his flaming buggy into a crowd on the sidewalk. Source: https://www.twitch.tv/nickeh30/clip/EnticingSmoggyFlamingoDoggo-UHrRDMEc9ljYiQiE (311 views). Change the on-screen hook with: hook S114: NEW TEXT"
+}

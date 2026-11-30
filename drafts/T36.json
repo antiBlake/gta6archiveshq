@@ -1,0 +1,88 @@
+{
+  "id": "T36",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-11-30T17:00:00+01:00",
+  "credit": "MKP Studios",
+  "category": "guide",
+  "media": "media/edits/T36.mp4",
+  "media_x": "media/edits/T36_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/T36.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/T36_x.mp4",
+  "hook": "This creepy GTA 6 bridge has a hidden ghost",
+  "captions": {
+    "x": "MKP Studios investigates a spooky hidden ghost bridge in GTA 6 👻\n⚠️ Mission spoilers\n\n🎥 MKP Studios on YouTube",
+    "tiktok": "MKP Studios investigates a spooky hidden ghost bridge in GTA 6 👻\n⚠️ Mission spoilers 🎥 MKP Studios on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "MKP Studios investigates a spooky hidden ghost bridge in GTA 6 👻\n⚠️ Mission spoilers 🎥 MKP Studios on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "MKP Studios investigates a spooky hidden ghost bridge in GTA 6 👻\n⚠️ Mission spoilers\n\n🎥 MKP Studios on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "The creator guides players to a spooky hidden bridge in GTA 6 where players claim a ghost can be found at night.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 12,
+        "end": 14.5,
+        "text": "And I had to do a little bit of digging"
+      },
+      {
+        "start": 14.5,
+        "end": 18,
+        "text": "just to confirm if this is an actual haunted location"
+      },
+      {
+        "start": 18,
+        "end": 21,
+        "text": "and surprisingly a lot of people online"
+      },
+      {
+        "start": 21,
+        "end": 22,
+        "text": "are talking about this."
+      },
+      {
+        "start": 22.5,
+        "end": 25.5,
+        "text": "So a viewer reached out with this strange photo"
+      },
+      {
+        "start": 25.5,
+        "end": 30.5,
+        "text": "and it was taken at this suspicious bridge that's nearby the motel"
+      },
+      {
+        "start": 30.5,
+        "end": 34,
+        "text": "that you stay at in the beginning of chapter two."
+      },
+      {
+        "start": 34,
+        "end": 37,
+        "text": "So people on Reddit say that if you visit this creepy bridge"
+      }
+    ],
+    "file": "media/raw/T36_B7qAs3zquDA.mp4",
+    "start": 12,
+    "end": 37,
+    "credit": "MKP Studios",
+    "caption": "GTA 6 haunted bridge location",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=B7qAs3zquDA&t=41s"
+  },
+  "notes": "quality 8/10. The creator guides players to a spooky hidden bridge in GTA 6 where players claim a ghost can be found at night. From MKP Studios: https://youtu.be/B7qAs3zquDA?t=41 (found by search). Change the on-screen hook with: hook T36: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCdDLjPgXkYM8cAf5eDSwvyA",
+  "auto_approved": true
+}

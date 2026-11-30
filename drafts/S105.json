@@ -1,0 +1,60 @@
+{
+  "id": "S105",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-30T08:00:00+01:00",
+  "credit": "ohnePixel",
+  "category": "streamer",
+  "media": "media/edits/S105.mp4",
+  "media_x": "media/edits/S105_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S105.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S105_x.mp4",
+  "hook": "The GTA 6 stealth missions are actually intense",
+  "captions": {
+    "x": "ohnePixel is taking the silent approach in this mission 🤫\n\n🎥 ohnePixel on Twitch",
+    "tiktok": "ohnePixel is taking the silent approach in this mission 🤫 🎥 ohnePixel on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "ohnePixel is taking the silent approach in this mission 🤫 🎥 ohnePixel on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "ohnePixel is taking the silent approach in this mission 🤫\n\n🎥 ohnePixel on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "ohnePixel gets startled by his phone and then proceeds to sneak through a residential house during a mission in GTA 6.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1,
+        "end": 2.5,
+        "text": "Ah!"
+      }
+    ],
+    "file": "media/raw/tw_MuddyHonorableStrawberryKeepo-NObjDCM7cyvb0cGu.mp4",
+    "start": 0,
+    "end": 8.5,
+    "credit": "twitch.tv/ohnepixel",
+    "caption": "Stealth is key",
+    "url": "https://www.twitch.tv/ohnepixel/clip/MuddyHonorableStrawberryKeepo-NObjDCM7cyvb0cGu",
+    "twitch": "ohnepixel",
+    "views": 416,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.22,
+        "w": 0.15,
+        "x": 0.03,
+        "y": 0.75
+      }
+    }
+  },
+  "notes": "quality 7/10. ohnePixel gets startled by his phone and then proceeds to sneak through a residential house during a mission in GTA 6. Source: https://www.twitch.tv/ohnepixel/clip/MuddyHonorableStrawberryKeepo-NObjDCM7cyvb0cGu (416 views). Change the on-screen hook with: hook S105: NEW TEXT"
+}

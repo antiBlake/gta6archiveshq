@@ -1,0 +1,80 @@
+{
+  "id": "S117",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-30T19:00:00+01:00",
+  "credit": "Aryssa614",
+  "category": "streamer",
+  "media": "media/edits/S117.mp4",
+  "media_x": "media/edits/S117_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S117.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S117_x.mp4",
+  "hook": "Aryssa614 finally got her first win in GTA 6",
+  "captions": {
+    "x": "Aryssa614 is already dominating the dirt bike tracks in GTA 6 🏁\n\n🎥 Aryssa614 on Twitch",
+    "tiktok": "Aryssa614 is already dominating the dirt bike tracks in GTA 6 🏁 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Aryssa614 is already dominating the dirt bike tracks in GTA 6 🏁 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Aryssa614 is already dominating the dirt bike tracks in GTA 6 🏁\n\n🎥 Aryssa614 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Aryssa614 wins a dirt bike race and celebrates her first-place finish.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1.5,
+        "end": 3,
+        "text": "Ha! Let's go!"
+      },
+      {
+        "start": 3,
+        "end": 4.5,
+        "text": "I got first place!"
+      },
+      {
+        "start": 4.5,
+        "end": 6.5,
+        "text": "I got first place! Ha!"
+      },
+      {
+        "start": 6.5,
+        "end": 8.5,
+        "text": "Oh my god!"
+      },
+      {
+        "start": 9.5,
+        "end": 11,
+        "text": "First place! We did it!"
+      }
+    ],
+    "file": "media/raw/tw_SoftSmellyGarlicNotLikeThis-krSLz8XEMd0zFVyt.mp4",
+    "start": 0,
+    "end": 11,
+    "credit": "twitch.tv/aryssa614",
+    "caption": "First place in GTA 6",
+    "url": "https://www.twitch.tv/aryssa614/clip/SoftSmellyGarlicNotLikeThis-krSLz8XEMd0zFVyt",
+    "twitch": "aryssa614",
+    "views": 364,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.578,
+        "w": 0.218,
+        "x": 0.005,
+        "y": 0.208
+      }
+    }
+  },
+  "notes": "quality 7/10. Aryssa614 wins a dirt bike race and celebrates her first-place finish. Source: https://www.twitch.tv/aryssa614/clip/SoftSmellyGarlicNotLikeThis-krSLz8XEMd0zFVyt (364 views). Change the on-screen hook with: hook S117: NEW TEXT"
+}

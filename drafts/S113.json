@@ -1,0 +1,80 @@
+{
+  "id": "S113",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-30T13:00:00+01:00",
+  "credit": "Jill",
+  "category": "streamer",
+  "media": "media/edits/S113.mp4",
+  "media_x": "media/edits/S113_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S113.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S113_x.mp4",
+  "hook": "The gang shootouts in GTA 6 are on another level",
+  "captions": {
+    "x": "Jill barely makes it out of this intense Vice City shootout alive. 🔫\n\n🎥 Jill on Twitch",
+    "tiktok": "Jill barely makes it out of this intense Vice City shootout alive. 🔫 🎥 Jill on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Jill barely makes it out of this intense Vice City shootout alive. 🔫 🎥 Jill on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Jill barely makes it out of this intense Vice City shootout alive. 🔫\n\n🎥 Jill on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "Lucia and her crew engage in a high-intensity shootout with a rival gang while attempting to escape in a getaway car.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 30,
+        "end": 32,
+        "text": "Let's get out of here."
+      },
+      {
+        "start": 33,
+        "end": 35,
+        "text": "Get in the car!"
+      },
+      {
+        "start": 36.5,
+        "end": 38.5,
+        "text": "Look out! Up on the roof!"
+      },
+      {
+        "start": 40.5,
+        "end": 41.5,
+        "text": "Lock it down!"
+      },
+      {
+        "start": 41.5,
+        "end": 43,
+        "text": "They're trying to escape, shoot them!"
+      }
+    ],
+    "file": "media/raw/tw_PlausibleSparklyMarjoramDxCat-DOia22N7_Gm0riMj.mp4",
+    "start": 30,
+    "end": 43,
+    "credit": "twitch.tv/jill",
+    "caption": "Lucia vs the cartel",
+    "url": "https://www.twitch.tv/jill/clip/PlausibleSparklyMarjoramDxCat-DOia22N7_Gm0riMj",
+    "twitch": "jill",
+    "views": 322,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.422,
+        "w": 0.238,
+        "x": 0.738,
+        "y": 0.115
+      }
+    }
+  },
+  "notes": "quality 7/10. Lucia and her crew engage in a high-intensity shootout with a rival gang while attempting to escape in a getaway car. Source: https://www.twitch.tv/jill/clip/PlausibleSparklyMarjoramDxCat-DOia22N7_Gm0riMj (322 views). Change the on-screen hook with: hook S113: NEW TEXT"
+}

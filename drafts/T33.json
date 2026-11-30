@@ -1,0 +1,103 @@
+{
+  "id": "T33",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-11-30T08:00:00+01:00",
+  "credit": "Soul Kings ",
+  "category": "guide",
+  "media": "media/edits/T33.mp4",
+  "media_x": "media/edits/T33_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T33.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T33_x.mp4",
+  "hook": "This GTA 6 trick lets you steal ATMs with no wanted level",
+  "captions": {
+    "x": "Soul Kings shows us how to use the AI partner to avoid police attention. This changes everything for heist setups 🤫\n⚠️ Mission spoilers\n\n🎥 Soul Kings  on YouTube",
+    "tiktok": "Soul Kings shows us how to use the AI partner to avoid police attention. This changes everything for heist setups 🤫\n⚠️ Mission spoilers 🎥 Soul Kings  on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "Soul Kings shows us how to use the AI partner to avoid police attention. This changes everything for heist setups 🤫\n⚠️ Mission spoilers 🎥 Soul Kings  on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "Soul Kings shows us how to use the AI partner to avoid police attention. This changes everything for heist setups 🤫\n⚠️ Mission spoilers\n\n🎥 Soul Kings  on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "The player demonstrates how to steal an ATM using a vehicle winch and an AI partner to avoid getting a wanted level.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 33,
+        "end": 34.5,
+        "text": "But if you hook up the ATM"
+      },
+      {
+        "start": 34.5,
+        "end": 36.5,
+        "text": "and then have your partner drive"
+      },
+      {
+        "start": 36.5,
+        "end": 38.5,
+        "text": "that vehicle, they'll rip it out"
+      },
+      {
+        "start": 38.5,
+        "end": 40.5,
+        "text": "and no cops will be called."
+      },
+      {
+        "start": 40.5,
+        "end": 42.5,
+        "text": "You won't receive a wanted level"
+      },
+      {
+        "start": 42.5,
+        "end": 44.5,
+        "text": "if your partner is driving"
+      },
+      {
+        "start": 44.5,
+        "end": 46.5,
+        "text": "that vehicle because technically"
+      },
+      {
+        "start": 46.5,
+        "end": 48.5,
+        "text": "you didn't commit the crime."
+      },
+      {
+        "start": 48.5,
+        "end": 50.5,
+        "text": "Cops won't be called specifically"
+      },
+      {
+        "start": 50.5,
+        "end": 51.5,
+        "text": "on your AI partner."
+      },
+      {
+        "start": 51.5,
+        "end": 52,
+        "text": "Not too shabby."
+      }
+    ],
+    "file": "media/raw/T33_MldVJ6ZG8pA.mp4",
+    "start": 33,
+    "end": 52,
+    "credit": "Soul Kings ",
+    "caption": "Steal ATMs with no wanted level",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=MldVJ6ZG8pA&t=82s"
+  },
+  "notes": "quality 8/10. The player demonstrates how to steal an ATM using a vehicle winch and an AI partner to avoid getting a wanted level. From Soul Kings : https://youtu.be/MldVJ6ZG8pA?t=82 (found by search). Change the on-screen hook with: hook T33: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCf7Q-es8-p9RXTLbxUumQYA",
+  "auto_approved": true
+}

@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-29T01:11:30.811Z",
-  "posts": 28,
+  "updated": "2026-11-30T01:53:28.055Z",
+  "posts": 31,
   "platforms": {
     "youtube": {
-      "median_engagement": 19,
-      "posts": 28
+      "median_engagement": 15,
+      "posts": 31
     }
   },
   "streamer": {
     "Ludwig": {
       "n": 1,
-      "score": 17.17
+      "score": 21.55
     },
     "Lacy": {
       "n": 1,
-      "score": 26.14
+      "score": 32.92
     },
     "CaseOh": {
       "n": 3,
@@ -26,23 +26,23 @@
     },
     "ohnePixel": {
       "n": 1,
-      "score": 0.75
+      "score": 0.78
     },
     "Kai Cenat": {
       "n": 1,
-      "score": 0.76
+      "score": 0.77
     },
     "HutchMF": {
       "n": 1,
-      "score": 1
+      "score": 1.07
     },
     "vanillamace": {
       "n": 1,
-      "score": 0.84
+      "score": 0.88
     },
     "NickEh30": {
       "n": 1,
-      "score": 0.96
+      "score": 1
     },
     "Tminnzy": {
       "n": 1,
@@ -50,7 +50,7 @@
     },
     "Maximilian_DOOD": {
       "n": 2,
-      "score": 1.13
+      "score": 1.27
     },
     "SypherPK": {
       "n": 1,
@@ -58,143 +58,147 @@
     },
     "Vinesauce": {
       "n": 1,
-      "score": 0.82
+      "score": 0.83
     },
     "Joe_Bartolozzi": {
+      "n": 1,
+      "score": 0.75
+    },
+    "Quin69": {
       "n": 1,
       "score": 0.75
     }
   },
   "source": {
     "streamer": {
-      "n": 17,
-      "score": 0.24
+      "n": 18,
+      "score": 0.26
     },
     "guide": {
-      "n": 8,
-      "score": 17.92
+      "n": 10,
+      "score": 15.15
     },
     "viral": {
       "n": 3,
-      "score": 108.66
+      "score": 137.5
     }
   },
   "hookStyle": {
     "statement": {
-      "n": 22,
-      "score": 0.44
+      "n": 23,
+      "score": 0.41
     },
     "setup-payoff": {
       "n": 1,
-      "score": 26.14
+      "score": 32.92
     },
     "tip": {
-      "n": 4,
-      "score": 9.18
+      "n": 6,
+      "score": 9.49
     },
     "all-caps": {
       "n": 1,
-      "score": 6.82
+      "score": 8.43
     }
   },
   "length": {
     "21-35s": {
-      "n": 11,
-      "score": 12.25
+      "n": 12,
+      "score": 15.72
     },
     ">50s": {
       "n": 7,
-      "score": 0.56
+      "score": 0.67
     },
     "36-50s": {
       "n": 1,
-      "score": 7.57
+      "score": 9.38
     },
     "≤20s": {
-      "n": 9,
-      "score": 0.45
+      "n": 11,
+      "score": 0.53
     }
   },
   "hour": {
     "8": {
-      "n": 5,
-      "score": 0.61
+      "n": 6,
+      "score": 0.91
     },
     "9": {
-      "n": 3,
-      "score": 0.92
+      "n": 4,
+      "score": 1
     },
     "10": {
       "n": 3,
-      "score": 0.5
+      "score": 0.57
     },
     "11": {
-      "n": 2,
-      "score": 0.6
+      "n": 3,
+      "score": 0.5
     },
     "12": {
       "n": 1,
-      "score": 0.76
+      "score": 0.77
     },
     "14": {
       "n": 4,
-      "score": 62.92
+      "score": 79.63
     },
     "15": {
       "n": 2,
-      "score": 87.13
+      "score": 110.2
     },
     "17": {
       "n": 2,
-      "score": 199.25
+      "score": 255.37
     },
     "18": {
       "n": 2,
-      "score": 11.51
+      "score": 14.41
     },
     "19": {
       "n": 2,
-      "score": 41.21
+      "score": 52.09
     },
     "20": {
       "n": 1,
-      "score": 24.8
+      "score": 31.22
     },
     "21": {
       "n": 1,
-      "score": 4.58
+      "score": 5.6
     }
   },
   "best_hooks": [
     {
       "hook": "Don't waste money on car upgrades in GTA 6 yet",
       "platform": "youtube",
-      "views": 8473,
-      "score": 551.2
+      "views": 8489,
+      "score": 699.3
     },
     {
       "hook": "GTA 6 horses have the exact same physics as RDR2",
       "platform": "youtube",
-      "views": 5616,
-      "score": 496.6
+      "views": 5714,
+      "score": 636.9
     },
     {
       "hook": "You can actually take your dog on a jet ski in GTA 6",
       "platform": "youtube",
       "views": 2710,
-      "score": 216.3
+      "score": 274
     },
     {
       "hook": "The NPC density on Vice Beach is actually insane",
       "platform": "youtube",
-      "views": 1458,
-      "score": 109.4
+      "views": 1459,
+      "score": 138.6
     },
     {
-      "hook": "Lacy was bragging about his driving right before this",
+      "hook": "This underwater stash in GTA 6 is free money",
       "platform": "youtube",
-      "views": 1370,
-      "score": 101.6
+      "views": 1631,
+      "score": 128.7
     }
   ]
 }

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-11-30T13:00:00+00:00",
   "credit": "Vinesauce",
@@ -76,5 +76,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Vinesauce throws a beer bottle at a flying seagull in GTA 6 and successfully hits it, expressing genuine surprise at the physics. Source: https://www.twitch.tv/vinesauce/clip/TolerantShortPartridgeUncleNox-0e5ebESLRMsftgzL (369 views). Change the on-screen hook with: hook S101: NEW TEXT"
+  "notes": "quality 8/10. Vinesauce throws a beer bottle at a flying seagull in GTA 6 and successfully hits it, expressing genuine surprise at the physics. Source: https://www.twitch.tv/vinesauce/clip/TolerantShortPartridgeUncleNox-0e5ebESLRMsftgzL (369 views). Change the on-screen hook with: hook S101: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0d119e29c771e72011a628",
+      "status": "scheduled",
+      "dueAt": "2026-11-30T13:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

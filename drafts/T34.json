@@ -6,8 +6,8 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
-  "slot": "2026-11-30T10:00:00+01:00",
+  "status": "published_buffer",
+  "slot": "2026-11-30T15:00:00+00:00",
   "credit": "IGN",
   "category": "guide",
   "media": "media/edits/T34.mp4",
@@ -104,5 +104,17 @@
   },
   "notes": "quality 8/10. A player enters a bridge control room, takes out the guard, and operates the control panel to open a drawbridge during a police chase. From IGN: https://youtu.be/I7mNZv36mrQ?t=80 (found by search). Change the on-screen hook with: hook T34: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCKy1dAqELo0zrOtPkf0eTMw",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0d241df3fb620256aa88ed",
+      "status": "scheduled",
+      "dueAt": "2026-11-30T15:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

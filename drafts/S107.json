@@ -1,0 +1,70 @@
+{
+  "id": "S107",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-30T10:00:00+01:00",
+  "credit": "kyootbot",
+  "category": "streamer",
+  "media": "media/edits/S107.mp4",
+  "media_x": "media/edits/S107_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S107.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S107_x.mp4",
+  "hook": "Kyootbot thought she was a safe driver",
+  "captions": {
+    "x": "Kyootbot did not see that coming. 💀\n\n🎥 kyootbot on Twitch",
+    "tiktok": "Kyootbot did not see that coming. 💀 🎥 kyootbot on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Kyootbot did not see that coming. 💀 🎥 kyootbot on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Kyootbot did not see that coming. 💀\n\n🎥 kyootbot on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Streamer kyootbot gets into a sudden car crash while driving in GTA 6.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 2,
+        "end": 2.9,
+        "text": "Yay!"
+      },
+      {
+        "start": 4.9,
+        "end": 5.9,
+        "text": "No shot, no shot."
+      },
+      {
+        "start": 9,
+        "end": 10.4,
+        "text": "Why are they hitting me?"
+      }
+    ],
+    "file": "media/raw/tw_EsteemedPoorSalsifyYouWHY-FCc4BAFFaXOtSbVp.mp4",
+    "start": 0,
+    "end": 11,
+    "credit": "twitch.tv/kyootbot",
+    "caption": "Why are they hitting me?",
+    "url": "https://www.twitch.tv/kyootbot/clip/EsteemedPoorSalsifyYouWHY-FCc4BAFFaXOtSbVp",
+    "twitch": "kyootbot",
+    "views": 384,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.449,
+        "w": 0.175,
+        "x": 0.778,
+        "y": 0.518
+      }
+    }
+  },
+  "notes": "quality 8/10. Streamer kyootbot gets into a sudden car crash while driving in GTA 6. Source: https://www.twitch.tv/kyootbot/clip/EsteemedPoorSalsifyYouWHY-FCc4BAFFaXOtSbVp (384 views). Change the on-screen hook with: hook S107: NEW TEXT"
+}

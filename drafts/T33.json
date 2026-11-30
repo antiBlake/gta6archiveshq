@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "slot": "2026-11-30T10:00:00+00:00",
   "credit": "Soul Kings ",
   "category": "guide",
@@ -99,5 +99,24 @@
   },
   "notes": "quality 8/10. The player demonstrates how to steal an ATM using a vehicle winch and an AI partner to avoid getting a wanted level. From Soul Kings : https://youtu.be/MldVJ6ZG8pA?t=82 (found by search). Change the on-screen hook with: hook T33: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCf7Q-es8-p9RXTLbxUumQYA",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b0ce1e4f861a56d874c3da8",
+      "status": "scheduled",
+      "dueAt": "2026-11-30T10:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b0ce1e5f861a56d874c3dd5",
+      "status": "scheduled",
+      "dueAt": "2026-11-30T10:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

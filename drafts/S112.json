@@ -1,0 +1,115 @@
+{
+  "id": "S112",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-30T11:00:00+01:00",
+  "credit": "Aryssa614",
+  "category": "streamer",
+  "media": "media/edits/S112.mp4",
+  "media_x": "media/edits/S112_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S112.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S112_x.mp4",
+  "hook": "When you see that one annoying neighbor in GTA 6",
+  "captions": {
+    "x": "Aryssa614 found the perfect way to greet her neighbor in GTA 6 🍎\n\n🎥 Aryssa614 on Twitch",
+    "tiktok": "Aryssa614 found the perfect way to greet her neighbor in GTA 6 🍎 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Aryssa614 found the perfect way to greet her neighbor in GTA 6 🍎 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Aryssa614 found the perfect way to greet her neighbor in GTA 6 🍎\n\n🎥 Aryssa614 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Aryssa614 throws an apple at an NPC walking down the street in GTA 6, then gets in her pink car and drives away laughing.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1.76,
+        "end": 3.44,
+        "text": "Can I hit somebody with an apple?"
+      },
+      {
+        "start": 3.44,
+        "end": 4.14,
+        "text": "No?"
+      },
+      {
+        "start": 4.62,
+        "end": 6.84,
+        "text": "Wait, I'm going to hit that person with an apple."
+      },
+      {
+        "start": 9.42,
+        "end": 10.96,
+        "text": "I hit that b**** with an apple!"
+      },
+      {
+        "start": 12.56,
+        "end": 15.1,
+        "text": "I hit that b**** with an apple!"
+      },
+      {
+        "start": 16.48,
+        "end": 18.06,
+        "text": "I hit that b**** with an apple!"
+      },
+      {
+        "start": 18.06,
+        "end": 19.34,
+        "text": "That's awesome!"
+      },
+      {
+        "start": 19.34,
+        "end": 20.36,
+        "text": "Yo, dude, he's getting out."
+      },
+      {
+        "start": 21,
+        "end": 22.36,
+        "text": "Boy, thank you, perfect shot."
+      },
+      {
+        "start": 22.36,
+        "end": 22.9,
+        "text": "Thank you."
+      },
+      {
+        "start": 22.9,
+        "end": 24.08,
+        "text": "Oh, she's just walking there."
+      },
+      {
+        "start": 24.3,
+        "end": 27.24,
+        "text": "She's just like, whatever, I hit that b**** with an apple, f*** her."
+      }
+    ],
+    "file": "media/raw/tw_FitStupidMosquitoPeanutButterJellyTime-gG6Vlr8v-UbtvPlP.mp4",
+    "start": 0,
+    "end": 22,
+    "credit": "twitch.tv/aryssa614",
+    "caption": "Target acquired",
+    "url": "https://www.twitch.tv/aryssa614/clip/FitStupidMosquitoPeanutButterJellyTime-gG6Vlr8v-UbtvPlP",
+    "twitch": "aryssa614",
+    "views": 301,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.885,
+        "w": 0.23,
+        "x": 0.012,
+        "y": 0.057
+      }
+    }
+  },
+  "notes": "quality 8/10. Aryssa614 throws an apple at an NPC walking down the street in GTA 6, then gets in her pink car and drives away laughing. Source: https://www.twitch.tv/aryssa614/clip/FitStupidMosquitoPeanutButterJellyTime-gG6Vlr8v-UbtvPlP (301 views). Change the on-screen hook with: hook S112: NEW TEXT"
+}

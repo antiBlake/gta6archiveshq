@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-11-30T16:00:00+00:00",
   "credit": "Yoon_Froggy",
@@ -85,5 +85,17 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. A streamer celebrates surviving a police chase in GTA 6 before crashing into a truck and getting busted. Source: https://www.twitch.tv/yoon_froggy/clip/DifficultWrongManateeKappaWealth-m6bBMiWrFdPSqI3f (482 views). Change the on-screen hook with: hook S109: NEW TEXT"
+  "notes": "quality 8/10. A streamer celebrates surviving a police chase in GTA 6 before crashing into a truck and getting busted. Source: https://www.twitch.tv/yoon_froggy/clip/DifficultWrongManateeKappaWealth-m6bBMiWrFdPSqI3f (482 views). Change the on-screen hook with: hook S109: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0d3251c1f25bc865332a80",
+      "status": "scheduled",
+      "dueAt": "2026-11-30T16:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

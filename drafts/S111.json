@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-11-30T17:00:00+00:00",
   "credit": "ohnePixel",
@@ -66,5 +66,17 @@
       }
     }
   },
-  "notes": "quality 8/10. ohnePixel finds an NPC in a funny position in GTA 6 and carries him to his truck. Source: https://www.twitch.tv/ohnepixel/clip/BrainyInventivePancakeBlargNaut-1vzg0cTEQah8H1y_ (308 views). Change the on-screen hook with: hook S111: NEW TEXT"
+  "notes": "quality 8/10. ohnePixel finds an NPC in a funny position in GTA 6 and carries him to his truck. Source: https://www.twitch.tv/ohnepixel/clip/BrainyInventivePancakeBlargNaut-1vzg0cTEQah8H1y_ (308 views). Change the on-screen hook with: hook S111: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b0d3fc115035160ec1c1c99",
+      "status": "scheduled",
+      "dueAt": "2026-11-30T17:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

@@ -1,0 +1,89 @@
+{
+  "id": "S109",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-11-30T08:00:00+01:00",
+  "credit": "Yoon_Froggy",
+  "category": "streamer",
+  "media": "media/edits/S109.mp4",
+  "media_x": "media/edits/S109_x.mp4",
+  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S109.mp4",
+  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/S109_x.mp4",
+  "hook": "Streamer thinks she survived the GTA 6 police chase",
+  "captions": {
+    "x": "Bro celebrated way too early. Credit: Yoon_Froggy 💀\n\n🎥 Yoon_Froggy on Twitch",
+    "tiktok": "Bro celebrated way too early. Credit: Yoon_Froggy 💀 🎥 Yoon_Froggy on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Bro celebrated way too early. Credit: Yoon_Froggy 💀 🎥 Yoon_Froggy on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Bro celebrated way too early. Credit: Yoon_Froggy 💀\n\n🎥 Yoon_Froggy on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A streamer celebrates surviving a police chase in GTA 6 before crashing into a truck and getting busted.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 27.67,
+        "end": 28.53,
+        "text": "Yeah!"
+      },
+      {
+        "start": 29.83,
+        "end": 30.69,
+        "text": "Yeah!"
+      },
+      {
+        "start": 30.93,
+        "end": 31.95,
+        "text": "I did it!"
+      },
+      {
+        "start": 32.55,
+        "end": 33.37,
+        "text": "Ah!"
+      },
+      {
+        "start": 33.37,
+        "end": 34.61,
+        "text": "Shiba!"
+      },
+      {
+        "start": 35.85,
+        "end": 37.07,
+        "text": "I'm dead!"
+      },
+      {
+        "start": 37.19,
+        "end": 38.65,
+        "text": "I'm dead! Really though?"
+      },
+      {
+        "start": 38.65,
+        "end": 40.57,
+        "text": "No!"
+      }
+    ],
+    "file": "media/raw/tw_DifficultWrongManateeKappaWealth-m6bBMiWrFdPSqI3f.mp4",
+    "start": 25,
+    "end": 42,
+    "credit": "twitch.tv/yoon_froggy",
+    "caption": "Famous last words",
+    "url": "https://www.twitch.tv/yoon_froggy/clip/DifficultWrongManateeKappaWealth-m6bBMiWrFdPSqI3f",
+    "twitch": "yoon_froggy",
+    "views": 482,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. A streamer celebrates surviving a police chase in GTA 6 before crashing into a truck and getting busted. Source: https://www.twitch.tv/yoon_froggy/clip/DifficultWrongManateeKappaWealth-m6bBMiWrFdPSqI3f (482 views). Change the on-screen hook with: hook S109: NEW TEXT"
+}

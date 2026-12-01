@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "auto_approved": true,
   "slot": "2026-12-01T11:00:00+00:00",
   "credit": "Aryssa614",
@@ -76,5 +76,18 @@
       }
     }
   },
-  "notes": "quality 7/10. Aryssa614 wins a dirt bike race and celebrates her first-place finish. Source: https://www.twitch.tv/aryssa614/clip/SoftSmellyGarlicNotLikeThis-krSLz8XEMd0zFVyt (364 views). Change the on-screen hook with: hook S117: NEW TEXT"
+  "notes": "quality 7/10. Aryssa614 wins a dirt bike race and celebrates her first-place finish. Source: https://www.twitch.tv/aryssa614/clip/SoftSmellyGarlicNotLikeThis-krSLz8XEMd0zFVyt (364 views). Change the on-screen hook with: hook S117: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

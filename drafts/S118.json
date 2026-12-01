@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "auto_approved": true,
   "slot": "2026-12-01T12:00:00+00:00",
   "credit": "Aryssa614",
@@ -76,5 +76,18 @@
       }
     }
   },
-  "notes": "quality 8/10. The player character runs directly into a spinning airplane propeller and gets knocked down while the streamer reacts in shock. Source: https://www.twitch.tv/aryssa614/clip/InnocentSwissHedgehogCharlietheUnicorn-CQr3_XYIuQLEYy91 (308 views). Change the on-screen hook with: hook S118: NEW TEXT"
+  "notes": "quality 8/10. The player character runs directly into a spinning airplane propeller and gets knocked down while the streamer reacts in shock. Source: https://www.twitch.tv/aryssa614/clip/InnocentSwissHedgehogCharlietheUnicorn-CQr3_XYIuQLEYy91 (308 views). Change the on-screen hook with: hook S118: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

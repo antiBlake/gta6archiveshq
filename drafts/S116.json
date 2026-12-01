@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "auto_approved": true,
   "slot": "2026-12-01T10:00:00+00:00",
   "credit": "ironmouse",
@@ -76,5 +76,18 @@
       }
     }
   },
-  "notes": "quality 8/10. Ironmouse encounters a terrifying ghost jump scare while driving at night in a foggy area of GTA 6. Source: https://www.twitch.tv/ironmouse/clip/NurturingNastyOilUncleNox-lQuORqwPuYP08MN3 (942 views). Change the on-screen hook with: hook S116: NEW TEXT"
+  "notes": "quality 8/10. Ironmouse encounters a terrifying ghost jump scare while driving at night in a foggy area of GTA 6. Source: https://www.twitch.tv/ironmouse/clip/NurturingNastyOilUncleNox-lQuORqwPuYP08MN3 (942 views). Change the on-screen hook with: hook S116: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "slot": "2026-12-01T17:00:00+00:00",
   "credit": "Arekkz Gaming",
   "category": "guide",
@@ -104,5 +104,18 @@
   },
   "notes": "quality 8/10. A player discovers a hidden warehouse in GTA 6 filled with free weapons, money, and illegal substances. From Arekkz Gaming: https://youtu.be/5ap9-onXybw?t=656 (found by search). Change the on-screen hook with: hook T31: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UC-zjH-e5XBzMpy_VtwIGRxQ",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

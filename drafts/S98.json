@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "auto_approved": true,
   "slot": "2026-12-01T15:00:00+00:00",
   "credit": "saber2080",
@@ -70,5 +70,14 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. A player tries to ram another car off the highway but ends up flipping his own car and calls it instant karma. Source: https://www.twitch.tv/saber2080/clip/SwissBrainyMagePraiseIt--wagbmYxyKsU1_2S (487 views). Change the on-screen hook with: hook S98: NEW TEXT"
+  "notes": "quality 8/10. A player tries to ram another car off the highway but ends up flipping his own car and calls it instant karma. Source: https://www.twitch.tv/saber2080/clip/SwissBrainyMagePraiseIt--wagbmYxyKsU1_2S (487 views). Change the on-screen hook with: hook S98: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

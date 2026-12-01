@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "auto_approved": true,
   "slot": "2026-12-01T18:00:00+00:00",
   "credit": "vei",
@@ -121,5 +121,18 @@
       }
     }
   },
-  "notes": "quality 8/10. Vei scrolls through the social media app on her phone while lying in bed in GTA 6, getting immersed in the brainrot. Source: https://www.twitch.tv/vei/clip/BashfulAgitatedBorkBleedPurple-BdZKHkslV8E3W5QK (331 views). Change the on-screen hook with: hook S91: NEW TEXT"
+  "notes": "quality 8/10. Vei scrolls through the social media app on her phone while lying in bed in GTA 6, getting immersed in the brainrot. Source: https://www.twitch.tv/vei/clip/BashfulAgitatedBorkBleedPurple-BdZKHkslV8E3W5QK (331 views). Change the on-screen hook with: hook S91: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

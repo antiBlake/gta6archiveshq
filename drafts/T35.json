@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "slot": "2026-12-01T13:00:00+00:00",
   "credit": "SpeirsTheAmazingHD",
   "category": "guide",
@@ -114,5 +114,18 @@
   },
   "notes": "quality 8/10. SpeirsTheAmazingHD breaks into a residential garage and finds a rare custom chopper bike. From SpeirsTheAmazingHD: https://youtu.be/sDiKez7e8a0?t=140 (found by search). Change the on-screen hook with: hook T35: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCAbdeLiTPdjk1X2TY_ZdLDw",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

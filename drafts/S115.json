@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "auto_approved": true,
   "slot": "2026-12-01T09:00:00+00:00",
   "credit": "ZoReee",
@@ -71,5 +71,18 @@
       }
     }
   },
-  "notes": "quality 7/10. A player character falls off a high billboard walkway in GTA 6 and hits the ground hard. Source: https://www.twitch.tv/zoreee/clip/SuccessfulCautiousBeanLitty-hAxxx4q0_07rraVq (1724 views). Change the on-screen hook with: hook S115: NEW TEXT"
+  "notes": "quality 7/10. A player character falls off a high billboard walkway in GTA 6 and hits the ground hard. Source: https://www.twitch.tv/zoreee/clip/SuccessfulCautiousBeanLitty-hAxxx4q0_07rraVq (1724 views). Change the on-screen hook with: hook S115: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

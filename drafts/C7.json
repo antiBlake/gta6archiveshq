@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "slot": "2026-12-01T07:00:00+00:00",
   "credit": "Red Arcade",
   "category": "creator",
@@ -69,5 +69,18 @@
   },
   "notes": "quality 8/10. A GTA 6 player gets run over by a train while trying to get into a car. From Red Arcade: https://youtu.be/mewsIHj4xmw?t=614 (found by search). Change the on-screen hook with: hook C7: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCHZZo1h1cI1vg4I9g2RqOUQ",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

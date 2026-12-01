@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "slot": "2026-12-01T08:00:00+00:00",
   "credit": "Zynxize",
   "category": "creator",
@@ -59,5 +59,18 @@
   },
   "notes": "quality 8/10. A player helps an NPC out of a burning car only for the NPC to complain about the pain and curse. From Zynxize: https://youtu.be/3YETsdE8p1M?t=949 (found by search). Change the on-screen hook with: hook C8: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCIciwR-CmXsaunrGw2DBjhA",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

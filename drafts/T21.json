@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "slot": "2026-12-02T07:00:00+00:00",
   "credit": "JorRaptor",
   "category": "guide",
@@ -99,5 +99,18 @@
   },
   "notes": "quality 8/10. A player breaks into an ambulance near a hospital to collect free adrenaline items for both characters. From JorRaptor: https://youtu.be/ZA-bFmyc9vw?t=89 (found by search). Change the on-screen hook with: hook T21: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCzF5oxzeidHOZzy4KK5nxCQ",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

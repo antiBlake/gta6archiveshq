@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "auto_approved": true,
   "slot": "2026-12-01T21:00:00+00:00",
   "credit": "DansGaming",
@@ -66,5 +66,18 @@
       }
     }
   },
-  "notes": "quality 7/10. DansGaming crashes a laundry van off a bridge, jumps down to check on the driver, and ends up looting her instead. Source: https://www.twitch.tv/dansgaming/clip/DelightfulSlipperyJellyfishPipeHype-TpUS1JQA7KI4H4R_ (352 views). Change the on-screen hook with: hook S102: NEW TEXT"
+  "notes": "quality 7/10. DansGaming crashes a laundry van off a bridge, jumps down to check on the driver, and ends up looting her instead. Source: https://www.twitch.tv/dansgaming/clip/DelightfulSlipperyJellyfishPipeHype-TpUS1JQA7KI4H4R_ (352 views). Change the on-screen hook with: hook S102: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

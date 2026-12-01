@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "slot": "2026-12-01T20:00:00+00:00",
   "credit": "ChizPlays",
   "category": "guide",
@@ -100,5 +100,18 @@
   },
   "notes": "quality 8/10. ChizPlays shows how to find the secret Fast and Furious Eclipse car in a hidden garage in Vice City. From ChizPlays: https://youtu.be/b2iIu_WEb4s?t=100 (found by search). Change the on-screen hook with: hook T32: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCvvpSbDd_iOkCf8PhQyE8jw",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

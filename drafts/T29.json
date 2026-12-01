@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "slot": "2026-12-01T19:00:00+00:00",
   "credit": "Hazard",
   "category": "guide",
@@ -79,5 +79,18 @@
   },
   "notes": "quality 8/10. Hazard explains how car tracking and police alerts work when stealing vehicles in GTA 6. From Hazard: https://youtu.be/bJW9gZ2iyeQ?t=115 (found by search). Change the on-screen hook with: hook T29: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCI1-J45WXprOQQ_m9pmfW9A",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "slot": "2026-12-02T10:00:00+00:00",
   "credit": "Arekkz Gaming",
   "category": "guide",
@@ -64,5 +64,18 @@
   },
   "notes": "quality 8/10. The narrator explains how to store cash under floorboards in Jason's house to avoid losing it when dying or getting arrested. From Arekkz Gaming: https://youtu.be/OFC1ZVSjB3o?t=120 (found by search). Change the on-screen hook with: hook T24: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UC-zjH-e5XBzMpy_VtwIGRxQ",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

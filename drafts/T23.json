@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "slot": "2026-12-02T09:00:00+00:00",
   "credit": "Hazard",
   "category": "guide",
@@ -69,5 +69,18 @@
   },
   "notes": "quality 8/10. Hazard explains how to permanently store weapons and cash in GTA 6 to avoid losing them when busted or wasted. From Hazard: https://youtu.be/FJmOtHevY5w?t=41 (found by search). Change the on-screen hook with: hook T23: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCI1-J45WXprOQQ_m9pmfW9A",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "publish_error",
   "slot": "2026-12-02T11:00:00+00:00",
   "credit": "BennyCentral",
   "category": "guide",
@@ -69,5 +69,18 @@
   },
   "notes": "quality 8/10. A tutorial video demonstrates how to use the winch attachment on a truck to quickly pull ATMs out of walls in GTA 6. From BennyCentral: https://youtu.be/6gWq2SOqFBA?t=199 (found by search). Change the on-screen hook with: hook T30: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCAOvCl3N0lpjcrvfaVe4zhw",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    },
+    "instagram": {
+      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
+    }
+  },
+  "x_status": "pending"
 }

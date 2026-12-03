@@ -39,7 +39,7 @@ async function buffer(query, variables) {
 // ---------- publish approved drafts ----------
 function publishApproved() {
   if (existsSync(join(STATE, 'paused'))) return log('paused: not publishing');
-  const CAPS = { tiktok: 4, instagram: 16, youtube: Date.now() < Date.parse('2026-12-06T00:00:00+01:00') ? 0 : 1 };   // per day (WAT). 2026-11-29: YouTube paused a week (channel reach held back since Nov 25), then 1/day best tip
+  const CAPS = { tiktok: 4, instagram: 16, youtube: 1 };   // per day (WAT). 2026-11-29: YouTube paused a week; 2026-12-03: owner resumed it early at 1/day (best clip)
   const dayOf = (iso) => new Date(new Date(iso ?? Date.now()).getTime() + 3600_000).toISOString().slice(0, 10);
   const used = {};                                        // `${day}|${platform}` -> count already sent to Buffer
   for (const x of drafts()) for (const [p, b] of Object.entries(x.buffer ?? {})) if ((b.id || b.videoId) && !b.deleted && !['pulled', 'superseded'].includes(x.status)) { const k = `${dayOf(x.slot ?? b.dueAt)}|${p}`; used[k] = (used[k] ?? 0) + 1; }

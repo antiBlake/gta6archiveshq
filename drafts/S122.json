@@ -1,0 +1,90 @@
+{
+  "id": "S122",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-05T09:00:00+01:00",
+  "credit": "Dahlia",
+  "category": "streamer",
+  "media": "media/edits/S122.mp4",
+  "media_x": "media/edits/S122_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-04_S122.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-04_S122_x.mp4",
+  "hook": "The physics in GTA 6 are actually terrifying",
+  "captions": {
+    "x": "Dahlia found out that bridge railings are just a suggestion in GTA 6 🏍️\n\n🎥 Dahlia on Twitch",
+    "tiktok": "Dahlia found out that bridge railings are just a suggestion in GTA 6 🏍️ 🎥 Dahlia on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Dahlia found out that bridge railings are just a suggestion in GTA 6 🏍️ 🎥 Dahlia on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Dahlia found out that bridge railings are just a suggestion in GTA 6 🏍️\n\n🎥 Dahlia on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Dahlia crashes her motorcycle into a highway barrier and falls off the bridge to her death.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 4.5,
+        "end": 6,
+        "text": "Should I focus in the"
+      },
+      {
+        "start": 6,
+        "end": 7.5,
+        "text": "Kumasi what the f***"
+      },
+      {
+        "start": 7.5,
+        "end": 9,
+        "text": "Have you been okay that"
+      },
+      {
+        "start": 9,
+        "end": 10.5,
+        "text": "was Kumasi's fault that was"
+      },
+      {
+        "start": 10.5,
+        "end": 12,
+        "text": "Kumasi's fault oh my god"
+      },
+      {
+        "start": 12,
+        "end": 14,
+        "text": "Oh s*** Kumasi"
+      },
+      {
+        "start": 14,
+        "end": 16,
+        "text": "That's..."
+      }
+    ],
+    "file": "media/raw/tw_ShortHonestGuanacoItsBoshyTime-oOlVWmBtFmuvtJLu.mp4",
+    "start": 4.5,
+    "end": 18,
+    "credit": "twitch.tv/dahlia",
+    "caption": "Dahlia vs the highway",
+    "url": "https://www.twitch.tv/dahlia/clip/ShortHonestGuanacoItsBoshyTime-oOlVWmBtFmuvtJLu",
+    "twitch": "dahlia",
+    "views": 336,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.41,
+        "w": 0.18,
+        "x": 0.81,
+        "y": 0.54
+      }
+    }
+  },
+  "notes": "quality 8/10. Dahlia crashes her motorcycle into a highway barrier and falls off the bridge to her death. Source: https://www.twitch.tv/dahlia/clip/ShortHonestGuanacoItsBoshyTime-oOlVWmBtFmuvtJLu (336 views). Change the on-screen hook with: hook S122: NEW TEXT"
+}

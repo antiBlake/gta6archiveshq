@@ -6,14 +6,14 @@
     "youtube",
     "instagram"
   ],
-  "status": "publish_error",
-  "slot": "2026-12-01T19:00:00+00:00",
+  "status": "approved",
+  "slot": "2026-12-04T20:00:00+00:00",
   "credit": "Hazard",
   "category": "guide",
   "media": "media/edits/T29.mp4",
   "media_x": "media/edits/T29_x.mp4",
-  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T29.mp4",
-  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T29_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-04_T29.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-04_T29_x.mp4",
   "hook": "How advanced car trackers actually work in GTA 6",
   "captions": {
     "x": "Hazard shares a useful tip on avoiding police trackers in GTA 6 🚗\n⚠️ Mission spoilers\n\n🎥 Hazard on YouTube",
@@ -80,17 +80,6 @@
   "notes": "quality 8/10. Hazard explains how car tracking and police alerts work when stealing vehicles in GTA 6. From Hazard: https://youtu.be/bJW9gZ2iyeQ?t=115 (found by search). Change the on-screen hook with: hook T29: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCI1-J45WXprOQQ_m9pmfW9A",
   "auto_approved": true,
-  "publish_platforms": [
-    "tiktok",
-    "instagram"
-  ],
-  "buffer": {
-    "tiktok": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    },
-    "instagram": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    }
-  },
+  "buffer": {},
   "x_status": "pending"
 }

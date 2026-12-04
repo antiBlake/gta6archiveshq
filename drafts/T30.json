@@ -6,14 +6,14 @@
     "youtube",
     "instagram"
   ],
-  "status": "publish_error",
-  "slot": "2026-12-02T11:00:00+00:00",
+  "status": "approved",
+  "slot": "2026-12-04T19:00:00+00:00",
   "credit": "BennyCentral",
   "category": "guide",
   "media": "media/edits/T30.mp4",
   "media_x": "media/edits/T30_x.mp4",
-  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T30.mp4",
-  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T30_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-04_T30.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-04_T30_x.mp4",
   "hook": "This is the fastest way to rob ATMs in GTA 6",
   "captions": {
     "x": "BennyCentral shares an advanced ATM robbery trick using the winch in GTA 6 💰\n⚠️ Mission spoilers\n\n🎥 BennyCentral on YouTube",
@@ -70,17 +70,6 @@
   "notes": "quality 8/10. A tutorial video demonstrates how to use the winch attachment on a truck to quickly pull ATMs out of walls in GTA 6. From BennyCentral: https://youtu.be/6gWq2SOqFBA?t=199 (found by search). Change the on-screen hook with: hook T30: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCAOvCl3N0lpjcrvfaVe4zhw",
   "auto_approved": true,
-  "publish_platforms": [
-    "tiktok",
-    "instagram"
-  ],
-  "buffer": {
-    "tiktok": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    },
-    "instagram": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    }
-  },
+  "buffer": {},
   "x_status": "pending"
 }

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-04T22:00:00+01:00",
   "credit": "Aryssa614",
@@ -71,5 +71,24 @@
       }
     }
   },
-  "notes": "quality 6/10. A player on a bicycle crashes while chasing a garbage truck and the streamer admits it was her fault. Source: https://www.twitch.tv/aryssa614/clip/CuriousExcitedTrayOptimizePrime-AyDkR2Wll6HX1aUj (545 views). Change the on-screen hook with: hook S119: NEW TEXT"
+  "notes": "quality 6/10. A player on a bicycle crashes while chasing a garbage truck and the streamer admits it was her fault. Source: https://www.twitch.tv/aryssa614/clip/CuriousExcitedTrayOptimizePrime-AyDkR2Wll6HX1aUj (545 views). Change the on-screen hook with: hook S119: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b1313d96a4ff8487faba07a",
+      "status": "scheduled",
+      "dueAt": "2026-12-04T21:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b1313d9d295acd33831f2b6",
+      "status": "scheduled",
+      "dueAt": "2026-12-04T21:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

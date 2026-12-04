@@ -1,0 +1,90 @@
+{
+  "id": "S121",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-05T08:00:00+01:00",
+  "credit": "DarkViperAU",
+  "category": "streamer",
+  "media": "media/edits/S121.mp4",
+  "media_x": "media/edits/S121_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-04_S121.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-04_S121_x.mp4",
+  "hook": "This GTA 6 mission failure is a classic reference",
+  "captions": {
+    "x": "DarkViperAU found the ultimate San Andreas Easter egg in GTA 6. Rockstar really knows their fans 😂\n\n🎥 DarkViperAU on Twitch",
+    "tiktok": "DarkViperAU found the ultimate San Andreas Easter egg in GTA 6. Rockstar really knows their fans 😂 🎥 DarkViperAU on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "DarkViperAU found the ultimate San Andreas Easter egg in GTA 6. Rockstar really knows their fans 😂 🎥 DarkViperAU on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "DarkViperAU found the ultimate San Andreas Easter egg in GTA 6. Rockstar really knows their fans 😂\n\n🎥 DarkViperAU on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 9,
+    "confidence": 1,
+    "reasons": [],
+    "what": "DarkViperAU reacts with excitement to a mission failure dialogue in GTA 6 that references the famous Big Smoke train line from San Andreas.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 8.2,
+        "end": 10.2,
+        "text": "All you had to do was"
+      },
+      {
+        "start": 10.2,
+        "end": 12.2,
+        "text": "get on the d*** train Lucia"
+      },
+      {
+        "start": 12.2,
+        "end": 13.2,
+        "text": "Excuse me?"
+      },
+      {
+        "start": 13.2,
+        "end": 15,
+        "text": "Did I get to hear"
+      },
+      {
+        "start": 15,
+        "end": 17,
+        "text": "that reference last time?"
+      },
+      {
+        "start": 17,
+        "end": 19,
+        "text": "What an amazing reference"
+      },
+      {
+        "start": 19,
+        "end": 21,
+        "text": "That's awesome"
+      }
+    ],
+    "file": "media/raw/tw_RelentlessGrotesqueChamoisRitzMitz-RvLlKkIgOYjzjC4-.mp4",
+    "start": 0,
+    "end": 21,
+    "credit": "twitch.tv/darkviperau",
+    "caption": "The San Andreas reference",
+    "url": "https://www.twitch.tv/darkviperau/clip/RelentlessGrotesqueChamoisRitzMitz-RvLlKkIgOYjzjC4-",
+    "twitch": "darkviperau",
+    "views": 347,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.25,
+        "w": 0.151,
+        "x": 0.812,
+        "y": 0.208
+      }
+    }
+  },
+  "notes": "quality 9/10. DarkViperAU reacts with excitement to a mission failure dialogue in GTA 6 that references the famous Big Smoke train line from San Andreas. Source: https://www.twitch.tv/darkviperau/clip/RelentlessGrotesqueChamoisRitzMitz-RvLlKkIgOYjzjC4- (347 views). Change the on-screen hook with: hook S121: NEW TEXT"
+}

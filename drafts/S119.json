@@ -1,0 +1,75 @@
+{
+  "id": "S119",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-04T22:00:00+01:00",
+  "credit": "Aryssa614",
+  "category": "streamer",
+  "media": "media/edits/S119.mp4",
+  "media_x": "media/edits/S119_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-04_S119.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-04_S119_x.mp4",
+  "hook": "The bike physics in GTA 6 are still as chaotic as ever",
+  "captions": {
+    "x": "Aryssa614 found out the hard way that garbage trucks don't move for anyone. 🗑️\n\n🎥 Aryssa614 on Twitch",
+    "tiktok": "Aryssa614 found out the hard way that garbage trucks don't move for anyone. 🗑️ 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Aryssa614 found out the hard way that garbage trucks don't move for anyone. 🗑️ 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Aryssa614 found out the hard way that garbage trucks don't move for anyone. 🗑️\n\n🎥 Aryssa614 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 6,
+    "confidence": 0.8,
+    "reasons": [],
+    "what": "A player on a bicycle crashes while chasing a garbage truck and the streamer admits it was her fault.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "Eat this! You..."
+      },
+      {
+        "start": 1.5,
+        "end": 4,
+        "text": "trash a** motherf***er!"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "text": "Sh*t!"
+      },
+      {
+        "start": 9,
+        "end": 10.5,
+        "text": "That's fully my fault."
+      }
+    ],
+    "file": "media/raw/tw_CuriousExcitedTrayOptimizePrime-AyDkR2Wll6HX1aUj.mp4",
+    "start": 0,
+    "end": 12,
+    "credit": "twitch.tv/aryssa614",
+    "caption": "Bike physics are back",
+    "url": "https://www.twitch.tv/aryssa614/clip/CuriousExcitedTrayOptimizePrime-AyDkR2Wll6HX1aUj",
+    "twitch": "aryssa614",
+    "views": 545,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.55,
+        "w": 0.21,
+        "x": 0.01,
+        "y": 0.21
+      }
+    }
+  },
+  "notes": "quality 6/10. A player on a bicycle crashes while chasing a garbage truck and the streamer admits it was her fault. Source: https://www.twitch.tv/aryssa614/clip/CuriousExcitedTrayOptimizePrime-AyDkR2Wll6HX1aUj (545 views). Change the on-screen hook with: hook S119: NEW TEXT"
+}

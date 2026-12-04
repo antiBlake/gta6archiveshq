@@ -1,0 +1,75 @@
+{
+  "id": "S120",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-04T23:00:00+01:00",
+  "credit": "MissMikkaa",
+  "category": "streamer",
+  "media": "media/edits/S120.mp4",
+  "media_x": "media/edits/S120_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-04_S120.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-04_S120_x.mp4",
+  "hook": "Landing a plane in the GTA 6 swamps is harder than it looks",
+  "captions": {
+    "x": "MissMikkaa might need a few more flying lessons after this one. 🛩️\n\n🎥 MissMikkaa on Twitch",
+    "tiktok": "MissMikkaa might need a few more flying lessons after this one. 🛩️ 🎥 MissMikkaa on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "MissMikkaa might need a few more flying lessons after this one. 🛩️ 🎥 MissMikkaa on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "MissMikkaa might need a few more flying lessons after this one. 🛩️\n\n🎥 MissMikkaa on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "MissMikkaa tries to land a seaplane in a swamp but the engine stalls and the plane flips over.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3.2,
+        "end": 5.2,
+        "text": "Do I have enough space?"
+      },
+      {
+        "start": 11.8,
+        "end": 13.8,
+        "text": "Sh*t start engine!"
+      },
+      {
+        "start": 14.5,
+        "end": 15.5,
+        "text": "Oh god"
+      },
+      {
+        "start": 21,
+        "end": 23,
+        "text": "Maybe that's it for this ride"
+      }
+    ],
+    "file": "media/raw/tw_DaintyWanderingBillJKanStyle-414HL87TS13aEG6h.mp4",
+    "start": 3.2,
+    "end": 23,
+    "credit": "twitch.tv/missmikkaa",
+    "caption": "Another happy landing",
+    "url": "https://www.twitch.tv/missmikkaa/clip/DaintyWanderingBillJKanStyle-414HL87TS13aEG6h",
+    "twitch": "missmikkaa",
+    "views": 420,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.52,
+        "w": 0.25,
+        "x": 0.74,
+        "y": 0.46
+      }
+    }
+  },
+  "notes": "quality 8/10. MissMikkaa tries to land a seaplane in a swamp but the engine stalls and the plane flips over. Source: https://www.twitch.tv/missmikkaa/clip/DaintyWanderingBillJKanStyle-414HL87TS13aEG6h (420 views). Change the on-screen hook with: hook S120: NEW TEXT"
+}

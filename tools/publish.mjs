@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Publishes an APPROVED draft to Instagram / TikTok / YouTube through Buffer's API.
-// Video and image files are first uploaded to the public Supabase "clips" bucket,
+// Video and image files are first uploaded to a GitHub release on this repo (see upload()),
 // because Buffer only accepts media by public URL. X is not in Buffer (free plan = 3 channels),
 // so X captions are printed for posting in Chrome / X's scheduler.
 //
@@ -12,6 +12,7 @@
 // .env: BUFFER_API_KEY, SUPABASE_URL, SUPABASE_SERVICE_KEY
 
 import { readFileSync, writeFileSync, existsSync, statSync } from 'node:fs';
+import { execSync } from 'node:child_process';
 import { join, dirname, extname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -49,16 +50,52 @@ async function supabase(path, init = {}) {
   return body ? JSON.parse(body) : {};
 }
 
+// Media host: GitHub Releases on this (public) repo, one release per month ("clips-YYYY-MM").
+// 2026-12-03: replaced the Supabase bucket (that project was paused to free a slot).
+// Token: GITHUB_TOKEN in Actions, `gh auth token` on the Mac.
+const REPO = process.env.GITHUB_REPOSITORY || 'antiBlake/gta6archiveshq';
+function ghToken() {
+  if (env.GITHUB_TOKEN) return env.GITHUB_TOKEN;
+  try { return execSync('gh auth token', { encoding: 'utf8' }).trim(); } catch { throw new Error('No GITHUB_TOKEN and `gh auth token` failed'); }
+}
+async function gh(url, init = {}) {
+  let res;
+  for (let i = 1; ; i++) {
+    try {
+      res = await fetch(url.startsWith('http') ? url : `https://api.github.com/repos/${REPO}${url}`, {
+        ...init,
+        headers: { authorization: `Bearer ${ghToken()}`, accept: 'application/vnd.github+json', 'x-github-api-version': '2022-11-28', ...(init.headers ?? {}) },
+        signal: AbortSignal.timeout(300_000),
+      });
+      break;
+    } catch (e) { if (i >= 4) throw e; await new Promise((r) => setTimeout(r, 10_000 * i)); }
+  }
+  const body = await res.text();
+  return { status: res.status, ok: res.ok, json: body ? JSON.parse(body) : {} };
+}
+async function release(tag) {
+  let r = await gh(`/releases/tags/${tag}`);
+  if (r.status === 404) r = await gh('/releases', { method: 'POST', body: JSON.stringify({ tag_name: tag, name: `Clip media ${tag.slice(6)}`, body: 'Media hosting for scheduled posts (auto).', prerelease: true }) });
+  if (!r.ok) throw new Error(`GitHub release ${tag}: ${r.status} ${JSON.stringify(r.json).slice(0, 300)}`);
+  return r.json;
+}
+
 export async function upload(relPath) {
   const file = join(ROOT, relPath);
-  const name = `${new Date().toISOString().slice(0, 10)}/${basename(file)}`;
+  const day = new Date().toISOString().slice(0, 10);
+  const name = `${day}_${basename(file)}`;
   const type = { '.mp4': 'video/mp4', '.mov': 'video/quicktime', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png' }[extname(file).toLowerCase()];
   if (!type) throw new Error(`Unsupported media type: ${relPath}`);
-  console.log(`uploading ${relPath} (${(statSync(file).size / 1e6).toFixed(1)} MB)…`);
-  await supabase(`object/${BUCKET}/${name}`, { method: 'POST', headers: { 'content-type': type, 'x-upsert': 'true', 'cache-control': '31536000' }, body: readFileSync(file) });
-  const url = `${env.SUPABASE_URL.replace(/\/$/, '')}/storage/v1/object/public/${BUCKET}/${name}`;
-  const head = await fetch(url, { method: 'HEAD' });
-  if (!head.ok || !(head.headers.get('content-type') ?? '').startsWith(type.split('/')[0])) throw new Error(`Public URL check failed (${head.status}): ${url}`);
+  const size = statSync(file).size;
+  console.log(`uploading ${relPath} (${(size / 1e6).toFixed(1)} MB)…`);
+  const rel = await release(`clips-${day.slice(0, 7)}`);
+  const old = (rel.assets ?? []).find((a) => a.name === name);                 // upsert
+  if (old) await gh(`/releases/assets/${old.id}`, { method: 'DELETE' });
+  const up = await gh(`https://uploads.github.com/repos/${REPO}/releases/${rel.id}/assets?name=${encodeURIComponent(name)}`, { method: 'POST', headers: { 'content-type': type, 'content-length': String(size) }, body: readFileSync(file) });
+  if (!up.ok) throw new Error(`GitHub upload ${name}: ${up.status} ${JSON.stringify(up.json).slice(0, 300)}`);
+  const url = up.json.browser_download_url;
+  const head = await fetch(url, { method: 'HEAD', redirect: 'follow' });
+  if (!head.ok || Number(head.headers.get('content-length')) !== size) throw new Error(`Public URL check failed (${head.status}): ${url}`);
   return { url, kind: type.startsWith('video') ? 'video' : 'image' };
 }
 

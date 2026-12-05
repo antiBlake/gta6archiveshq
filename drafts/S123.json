@@ -1,0 +1,80 @@
+{
+  "id": "S123",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-05T10:00:00+01:00",
+  "credit": "CohhCarnage",
+  "category": "streamer",
+  "media": "media/edits/S123.mp4",
+  "media_x": "media/edits/S123_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S123.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S123_x.mp4",
+  "hook": "CohhCarnage discovered the deadliest pole in Vice City",
+  "captions": {
+    "x": "CohhCarnage might need to get his eyes checked after this crash 🏍️\n\n🎥 CohhCarnage on Twitch",
+    "tiktok": "CohhCarnage might need to get his eyes checked after this crash 🏍️ 🎥 CohhCarnage on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "CohhCarnage might need to get his eyes checked after this crash 🏍️ 🎥 CohhCarnage on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "CohhCarnage might need to get his eyes checked after this crash 🏍️\n\n🎥 CohhCarnage on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "CohhCarnage crashes into a pole while riding a motorcycle in GTA 6 and is convinced it wasn't there a second ago.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.4,
+        "text": "I guarantee those housekeepers"
+      },
+      {
+        "start": 1.4,
+        "end": 3,
+        "text": "will have gone through all of our sh*t."
+      },
+      {
+        "start": 3,
+        "end": 5,
+        "text": "Where did that pole come from?"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "text": "Dude I swear it wasn't there"
+      },
+      {
+        "start": 7,
+        "end": 8.5,
+        "text": "a second ago."
+      }
+    ],
+    "file": "media/raw/tw_ScrumptiousBelovedClipsdadOptimizePrime-FW0Q5vIZJ9E40X10.mp4",
+    "start": 0,
+    "end": 17,
+    "credit": "twitch.tv/cohhcarnage",
+    "caption": "Where did it come from",
+    "url": "https://www.twitch.tv/cohhcarnage/clip/ScrumptiousBelovedClipsdadOptimizePrime-FW0Q5vIZJ9E40X10",
+    "twitch": "cohhcarnage",
+    "views": 405,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.25,
+        "w": 0.15,
+        "x": 0,
+        "y": 0.42
+      }
+    }
+  },
+  "notes": "quality 8/10. CohhCarnage crashes into a pole while riding a motorcycle in GTA 6 and is convinced it wasn't there a second ago. Source: https://www.twitch.tv/cohhcarnage/clip/ScrumptiousBelovedClipsdadOptimizePrime-FW0Q5vIZJ9E40X10 (405 views). Change the on-screen hook with: hook S123: NEW TEXT"
+}

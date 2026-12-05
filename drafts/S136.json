@@ -1,0 +1,89 @@
+{
+  "id": "S136",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-06T10:00:00+01:00",
+  "credit": "AdrianaChechik_",
+  "category": "streamer",
+  "media": "media/edits/S136.mp4",
+  "media_x": "media/edits/S136_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S136.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S136_x.mp4",
+  "hook": "Trying to talk to NPCs in GTA 6 went wrong",
+  "captions": {
+    "x": "AdrianaChechik_ had to run for her life after this NPC interaction. 💀\n\n🎥 AdrianaChechik_ on Twitch",
+    "tiktok": "AdrianaChechik_ had to run for her life after this NPC interaction. 💀 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "AdrianaChechik_ had to run for her life after this NPC interaction. 💀 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "AdrianaChechik_ had to run for her life after this NPC interaction. 💀\n\n🎥 AdrianaChechik_ on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "AdrianaChechik_ accidentally triggers a gang fight and flees down the street while being chased by enemies and a dog.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 16,
+        "end": 17.5,
+        "text": "We still talking?"
+      },
+      {
+        "start": 17.5,
+        "end": 19.5,
+        "text": "Let me crash!"
+      },
+      {
+        "start": 19.5,
+        "end": 22,
+        "text": "What the f***?"
+      },
+      {
+        "start": 22,
+        "end": 26.5,
+        "text": "Yeah go talk to them, you told me to go talk to them!"
+      },
+      {
+        "start": 28.5,
+        "end": 31,
+        "text": "Bitch, they're gonna kill me!"
+      },
+      {
+        "start": 31,
+        "end": 32.5,
+        "text": "What the f*** squad?"
+      },
+      {
+        "start": 32.5,
+        "end": 37,
+        "text": "Got the dog! Got the dog, the dog, the dog!"
+      },
+      {
+        "start": 37,
+        "end": 42,
+        "text": "Oh s***! F***! F***!"
+      }
+    ],
+    "file": "media/raw/tw_PiliableTsundereWoodcockHumbleLife-FxPjok91vmAkhXTl.mp4",
+    "start": 16,
+    "end": 38,
+    "credit": "twitch.tv/adrianachechik_",
+    "caption": "Not the guard dog",
+    "url": "https://www.twitch.tv/adrianachechik_/clip/PiliableTsundereWoodcockHumbleLife-FxPjok91vmAkhXTl",
+    "twitch": "adrianachechik_",
+    "views": 300,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. AdrianaChechik_ accidentally triggers a gang fight and flees down the street while being chased by enemies and a dog. Source: https://www.twitch.tv/adrianachechik_/clip/PiliableTsundereWoodcockHumbleLife-FxPjok91vmAkhXTl (300 views). Change the on-screen hook with: hook S136: NEW TEXT"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "S129",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-05T17:00:00+01:00",
+  "credit": "Stormfall33",
+  "category": "streamer",
+  "media": "media/edits/S129.mp4",
+  "media_x": "media/edits/S129_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S129.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S129_x.mp4",
+  "hook": "Lucia was just trying to find the car manual",
+  "captions": {
+    "x": "Stormfall33 found out the hard way that glove compartment manuals won't save you from a crash 😂\n\n🎥 Stormfall33 on Twitch",
+    "tiktok": "Stormfall33 found out the hard way that glove compartment manuals won't save you from a crash 😂 🎥 Stormfall33 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Stormfall33 found out the hard way that glove compartment manuals won't save you from a crash 😂 🎥 Stormfall33 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Stormfall33 found out the hard way that glove compartment manuals won't save you from a crash 😂\n\n🎥 Stormfall33 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "Lucia and Jason are talking about a car manual when they crash into a divider, sending Lucia flying and resulting in a wasted screen.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "Hey, maybe there's a manual"
+      },
+      {
+        "start": 1.5,
+        "end": 2.5,
+        "text": "in the glove compartment."
+      },
+      {
+        "start": 2.5,
+        "end": 4.5,
+        "text": "You know I don't read those."
+      },
+      {
+        "start": 6.8,
+        "end": 8.5,
+        "text": "What did I just say?"
+      },
+      {
+        "start": 10.5,
+        "end": 12.5,
+        "text": "What the f*** just happened?"
+      }
+    ],
+    "file": "media/raw/tw_RepletePuzzledHorseHoneyBadger-HqONcCJsm72lR8HX.mp4",
+    "start": 0,
+    "end": 15,
+    "credit": "twitch.tv/stormfall33",
+    "caption": "Physics took it personally",
+    "url": "https://www.twitch.tv/stormfall33/clip/RepletePuzzledHorseHoneyBadger-HqONcCJsm72lR8HX",
+    "twitch": "stormfall33",
+    "views": 407,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.49,
+        "w": 0.18,
+        "x": 0.81,
+        "y": 0.49
+      }
+    }
+  },
+  "notes": "quality 8/10. Lucia and Jason are talking about a car manual when they crash into a divider, sending Lucia flying and resulting in a wasted screen. Source: https://www.twitch.tv/stormfall33/clip/RepletePuzzledHorseHoneyBadger-HqONcCJsm72lR8HX (407 views). Change the on-screen hook with: hook S129: NEW TEXT"
+}

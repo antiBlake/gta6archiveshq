@@ -1,0 +1,75 @@
+{
+  "id": "S128",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-05T16:00:00+01:00",
+  "credit": "saber2080",
+  "category": "streamer",
+  "media": "media/edits/S128.mp4",
+  "media_x": "media/edits/S128_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S128.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S128_x.mp4",
+  "hook": "GTA 6 car physics are already giving us moments like this",
+  "captions": {
+    "x": "saber2080 casually hit a full kickflip in an SUV 🚗\n\n🎥 saber2080 on Twitch",
+    "tiktok": "saber2080 casually hit a full kickflip in an SUV 🚗 🎥 saber2080 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "saber2080 casually hit a full kickflip in an SUV 🚗 🎥 saber2080 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "saber2080 casually hit a full kickflip in an SUV 🚗\n\n🎥 saber2080 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.88,
+    "reasons": [],
+    "what": "While driving an SUV during a mission, the streamer launches off a curb, completes a full mid-air flip over traffic, and lands cleanly on all four wheels.",
+    "model": "gemini-flash-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3.5,
+        "end": 5.8,
+        "text": "Yeah, we're done talkin' till I see my lawyer."
+      },
+      {
+        "start": 6,
+        "end": 7.5,
+        "text": "Look at this! Oh!"
+      },
+      {
+        "start": 7.6,
+        "end": 9,
+        "text": "Oh!"
+      },
+      {
+        "start": 11.5,
+        "end": 13.5,
+        "text": "Whoa, that was tough."
+      }
+    ],
+    "file": "media/raw/tw_HumbleGoodChamoisGrammarKing-iGRCj2kP7PlOsRo1.mp4",
+    "start": 0,
+    "end": 14,
+    "credit": "twitch.tv/saber2080",
+    "caption": "Stuck the landing",
+    "url": "https://www.twitch.tv/saber2080/clip/HumbleGoodChamoisGrammarKing-iGRCj2kP7PlOsRo1",
+    "twitch": "saber2080",
+    "views": 1357,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.22,
+        "w": 0.22,
+        "x": 0.77,
+        "y": 0.03
+      }
+    }
+  },
+  "notes": "quality 8/10. While driving an SUV during a mission, the streamer launches off a curb, completes a full mid-air flip over traffic, and lands cleanly on all four wheels. Source: https://www.twitch.tv/saber2080/clip/HumbleGoodChamoisGrammarKing-iGRCj2kP7PlOsRo1 (1357 views). Change the on-screen hook with: hook S128: NEW TEXT"
+}

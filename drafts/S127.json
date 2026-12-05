@@ -1,0 +1,80 @@
+{
+  "id": "S127",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-05T14:00:00+01:00",
+  "credit": "Swagg",
+  "category": "streamer",
+  "media": "media/edits/S127.mp4",
+  "media_x": "media/edits/S127_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S127.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S127_x.mp4",
+  "hook": "Testing if this GTA 6 NPC is actually immortal",
+  "captions": {
+    "x": "Swagg finds out the hard way that nobody is safe in Leonida. 🎯\n\n🎥 Swagg on Twitch",
+    "tiktok": "Swagg finds out the hard way that nobody is safe in Leonida. 🎯 🎥 Swagg on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Swagg finds out the hard way that nobody is safe in Leonida. 🎯 🎥 Swagg on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Swagg finds out the hard way that nobody is safe in Leonida. 🎯\n\n🎥 Swagg on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 1,
+    "reasons": [],
+    "what": "Swagg and his companion test if a specific NPC is immortal by sniping them from a distance.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 13,
+        "end": 14.5,
+        "text": "Oh that's him! That's him!"
+      },
+      {
+        "start": 14.5,
+        "end": 16.5,
+        "text": "That's him! That's him!"
+      },
+      {
+        "start": 16.5,
+        "end": 18,
+        "text": "No wait."
+      },
+      {
+        "start": 18,
+        "end": 19.5,
+        "text": "Yeah! What?"
+      },
+      {
+        "start": 23,
+        "end": 25.5,
+        "text": "Did I kill the immortal man?"
+      }
+    ],
+    "file": "media/raw/tw_ExcitedCrypticBobaBrokeBack-ULP6sHcVglAVYeDA.mp4",
+    "start": 13,
+    "end": 26,
+    "credit": "twitch.tv/swagg",
+    "caption": "Is he immortal?",
+    "url": "https://www.twitch.tv/swagg/clip/ExcitedCrypticBobaBrokeBack-ULP6sHcVglAVYeDA",
+    "twitch": "swagg",
+    "views": 334,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.3,
+        "w": 0.26,
+        "x": 0.72,
+        "y": 0.28
+      }
+    }
+  },
+  "notes": "quality 7/10. Swagg and his companion test if a specific NPC is immortal by sniping them from a distance. Source: https://www.twitch.tv/swagg/clip/ExcitedCrypticBobaBrokeBack-ULP6sHcVglAVYeDA (334 views). Change the on-screen hook with: hook S127: NEW TEXT"
+}

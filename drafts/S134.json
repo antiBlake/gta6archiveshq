@@ -1,0 +1,75 @@
+{
+  "id": "S134",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-06T08:00:00+01:00",
+  "credit": "sashagrey",
+  "category": "streamer",
+  "media": "media/edits/S134.mp4",
+  "media_x": "media/edits/S134_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S134.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S134_x.mp4",
+  "hook": "Sasha Grey finds the most camouflaged NPC in GTA 6",
+  "captions": {
+    "x": "Sasha Grey finds an NPC that almost disappeared into the resort furniture. 🌴\n\n🎥 sashagrey on Twitch",
+    "tiktok": "Sasha Grey finds an NPC that almost disappeared into the resort furniture. 🌴 🎥 sashagrey on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Sasha Grey finds an NPC that almost disappeared into the resort furniture. 🌴 🎥 sashagrey on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Sasha Grey finds an NPC that almost disappeared into the resort furniture. 🌴\n\n🎥 sashagrey on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Sasha Grey delivers a drink to an NPC at a resort pool who she initially didn't notice because they blended into the furniture.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 22,
+        "end": 24,
+        "text": "So you gonna pass that over"
+      },
+      {
+        "start": 24.5,
+        "end": 26.5,
+        "text": "She's blending into this couch."
+      },
+      {
+        "start": 26.5,
+        "end": 28,
+        "text": "Is this what you wanted?"
+      },
+      {
+        "start": 28,
+        "end": 29.5,
+        "text": "Oh perfect."
+      }
+    ],
+    "file": "media/raw/tw_SuperTawdrySlothYee-NAIgcY5YDUHHsq0W.mp4",
+    "start": 22,
+    "end": 29.5,
+    "credit": "twitch.tv/sashagrey",
+    "caption": "NPC camouflage",
+    "url": "https://www.twitch.tv/sashagrey/clip/SuperTawdrySlothYee-NAIgcY5YDUHHsq0W",
+    "twitch": "sashagrey",
+    "views": 339,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.34,
+        "w": 0.16,
+        "x": 0.005,
+        "y": 0.44
+      }
+    }
+  },
+  "notes": "quality 7/10. Sasha Grey delivers a drink to an NPC at a resort pool who she initially didn't notice because they blended into the furniture. Source: https://www.twitch.tv/sashagrey/clip/SuperTawdrySlothYee-NAIgcY5YDUHHsq0W (339 views). Change the on-screen hook with: hook S134: NEW TEXT"
+}

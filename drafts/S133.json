@@ -1,0 +1,99 @@
+{
+  "id": "S133",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-05T23:00:00+01:00",
+  "credit": "RomiRain",
+  "category": "streamer",
+  "media": "media/edits/S133.mp4",
+  "media_x": "media/edits/S133_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S133.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S133_x.mp4",
+  "hook": "She immediately regretted surviving this GTA 6 crash",
+  "captions": {
+    "x": "RomiRain took missing a turn to a whole new level in GTA 6 💀\n\n🎥 RomiRain on Twitch",
+    "tiktok": "RomiRain took missing a turn to a whole new level in GTA 6 💀 🎥 RomiRain on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "RomiRain took missing a turn to a whole new level in GTA 6 💀 🎥 RomiRain on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "RomiRain took missing a turn to a whole new level in GTA 6 💀\n\n🎥 RomiRain on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "RomiRain accidentally swerves off a highway overpass into a canal while driving in GTA 6 and wishes her characters had died so she could restart.",
+    "model": "gemini-flash-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0.166,
+        "end": 0.9,
+        "text": "The Keys寄 heavy heavy driving heavy driving"
+      },
+      {
+        "start": 1.766,
+        "end": 2.2,
+        "text": "to keys."
+      },
+      {
+        "start": 2.266,
+        "end": 3.4,
+        "text": "Sorry, I"
+      },
+      {
+        "start": 3.733,
+        "end": 5.766,
+        "text": "missed my turn. Missed my turn."
+      },
+      {
+        "start": 6.833,
+        "end": 7.533,
+        "text": "Uh-oh."
+      },
+      {
+        "start": 14.233,
+        "end": 14.933,
+        "text": "Uh-oh."
+      },
+      {
+        "start": 18.066,
+        "end": 19.466,
+        "text": "Man, I wish we weren't alive."
+      },
+      {
+        "start": 19.5,
+        "end": 21.033,
+        "text": "We should just start over."
+      },
+      {
+        "start": 21.366,
+        "end": 22.3,
+        "text": "Can we start"
+      },
+      {
+        "start": 22.7,
+        "end": 23.466,
+        "text": "over?"
+      }
+    ],
+    "file": "media/raw/tw_BlightedSeductiveMagpieCharlietheUnicorn-4biqOcd76LJv9QR5.mp4",
+    "start": 3,
+    "end": 21.5,
+    "credit": "twitch.tv/romirain",
+    "caption": "Worst shortcut in GTA 6",
+    "url": "https://www.twitch.tv/romirain/clip/BlightedSeductiveMagpieCharlietheUnicorn-4biqOcd76LJv9QR5",
+    "twitch": "romirain",
+    "views": 372,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. RomiRain accidentally swerves off a highway overpass into a canal while driving in GTA 6 and wishes her characters had died so she could restart. Source: https://www.twitch.tv/romirain/clip/BlightedSeductiveMagpieCharlietheUnicorn-4biqOcd76LJv9QR5 (372 views). Change the on-screen hook with: hook S133: NEW TEXT"
+}

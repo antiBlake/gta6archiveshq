@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-05T08:00:00+01:00",
   "credit": "DarkViperAU",
@@ -86,5 +86,31 @@
       }
     }
   },
-  "notes": "quality 9/10. DarkViperAU reacts with excitement to a mission failure dialogue in GTA 6 that references the famous Big Smoke train line from San Andreas. Source: https://www.twitch.tv/darkviperau/clip/RelentlessGrotesqueChamoisRitzMitz-RvLlKkIgOYjzjC4- (347 views). Change the on-screen hook with: hook S121: NEW TEXT"
+  "notes": "quality 9/10. DarkViperAU reacts with excitement to a mission failure dialogue in GTA 6 that references the famous Big Smoke train line from San Andreas. Source: https://www.twitch.tv/darkviperau/clip/RelentlessGrotesqueChamoisRitzMitz-RvLlKkIgOYjzjC4- (347 views). Change the on-screen hook with: hook S121: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b1370a4a9e9f3efc0f15e93",
+      "status": "scheduled",
+      "dueAt": "2026-12-05T07:00:00.000Z",
+      "mode": "at"
+    },
+    "youtube": {
+      "direct": true,
+      "videoId": "m52ckqYFdMQ",
+      "url": "https://www.youtube.com/shorts/m52ckqYFdMQ",
+      "dueAt": "2026-12-05T07:00:00.000Z"
+    },
+    "instagram": {
+      "id": "6b1370a7553e4aa09cdbdbf3",
+      "status": "scheduled",
+      "dueAt": "2026-12-05T07:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

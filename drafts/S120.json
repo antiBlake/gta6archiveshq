@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-04T23:00:00+01:00",
   "credit": "MissMikkaa",
@@ -71,5 +71,31 @@
       }
     }
   },
-  "notes": "quality 8/10. MissMikkaa tries to land a seaplane in a swamp but the engine stalls and the plane flips over. Source: https://www.twitch.tv/missmikkaa/clip/DaintyWanderingBillJKanStyle-414HL87TS13aEG6h (420 views). Change the on-screen hook with: hook S120: NEW TEXT"
+  "notes": "quality 8/10. MissMikkaa tries to land a seaplane in a swamp but the engine stalls and the plane flips over. Source: https://www.twitch.tv/missmikkaa/clip/DaintyWanderingBillJKanStyle-414HL87TS13aEG6h (420 views). Change the on-screen hook with: hook S120: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b1370a8eaa13026b62dc6e3",
+      "status": "sending",
+      "dueAt": "2026-12-05T02:02:16.442Z",
+      "mode": "now"
+    },
+    "youtube": {
+      "direct": true,
+      "videoId": "MQRcQd13Qz0",
+      "url": "https://www.youtube.com/shorts/MQRcQd13Qz0",
+      "dueAt": "2026-12-05T02:02:28.391Z"
+    },
+    "instagram": {
+      "id": "6b1370b47dfe7571aa1c66a2",
+      "status": "sending",
+      "dueAt": "2026-12-05T02:02:28.967Z",
+      "mode": "now"
+    }
+  },
+  "x_status": "pending"
 }

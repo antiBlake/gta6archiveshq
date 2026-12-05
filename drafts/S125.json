@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-05T12:00:00+01:00",
   "credit": "Ryvandal",
@@ -86,5 +86,17 @@
       }
     }
   },
-  "notes": "quality 6/10. Ryvandal notices a sudden and dramatic shift in the weather while walking through the streets in GTA 6. Source: https://www.twitch.tv/ryvandal/clip/BlatantAntediluvianArtichokeTF2John-NfkemfGWyb0KKLsg (344 views). Change the on-screen hook with: hook S125: NEW TEXT"
+  "notes": "quality 6/10. Ryvandal notices a sudden and dramatic shift in the weather while walking through the streets in GTA 6. Source: https://www.twitch.tv/ryvandal/clip/BlatantAntediluvianArtichokeTF2John-NfkemfGWyb0KKLsg (344 views). Change the on-screen hook with: hook S125: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b13d7c1553e4aa09c07e5cd",
+      "status": "scheduled",
+      "dueAt": "2026-12-05T11:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-05T11:00:00+01:00",
   "credit": "Ryvandal",
@@ -71,5 +71,24 @@
       }
     }
   },
-  "notes": "quality 9/10. Lucia kicks an enemy out of a flying plane and he gets sucked into the jet engine during a mission. Source: https://www.twitch.tv/ryvandal/clip/AlertSweetMacaroniMrDestructoid-GvCLeHksGJ0ArnLj (345 views). Change the on-screen hook with: hook S124: NEW TEXT"
+  "notes": "quality 9/10. Lucia kicks an enemy out of a flying plane and he gets sucked into the jet engine during a mission. Source: https://www.twitch.tv/ryvandal/clip/AlertSweetMacaroniMrDestructoid-GvCLeHksGJ0ArnLj (345 views). Change the on-screen hook with: hook S124: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b13d7a9553e4aa09c07da17",
+      "status": "scheduled",
+      "dueAt": "2026-12-05T10:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b13d7a9a9e9f3efc01d2df6",
+      "status": "scheduled",
+      "dueAt": "2026-12-05T10:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

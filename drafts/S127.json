@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-05T14:00:00+01:00",
   "credit": "Swagg",
@@ -76,5 +76,17 @@
       }
     }
   },
-  "notes": "quality 7/10. Swagg and his companion test if a specific NPC is immortal by sniping them from a distance. Source: https://www.twitch.tv/swagg/clip/ExcitedCrypticBobaBrokeBack-ULP6sHcVglAVYeDA (334 views). Change the on-screen hook with: hook S127: NEW TEXT"
+  "notes": "quality 7/10. Swagg and his companion test if a specific NPC is immortal by sniping them from a distance. Source: https://www.twitch.tv/swagg/clip/ExcitedCrypticBobaBrokeBack-ULP6sHcVglAVYeDA (334 views). Change the on-screen hook with: hook S127: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b13d7c0791eaf0af26d353f",
+      "status": "scheduled",
+      "dueAt": "2026-12-05T13:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

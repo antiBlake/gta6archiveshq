@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-05T10:00:00+01:00",
   "credit": "CohhCarnage",
@@ -76,5 +76,24 @@
       }
     }
   },
-  "notes": "quality 8/10. CohhCarnage crashes into a pole while riding a motorcycle in GTA 6 and is convinced it wasn't there a second ago. Source: https://www.twitch.tv/cohhcarnage/clip/ScrumptiousBelovedClipsdadOptimizePrime-FW0Q5vIZJ9E40X10 (405 views). Change the on-screen hook with: hook S123: NEW TEXT"
+  "notes": "quality 8/10. CohhCarnage crashes into a pole while riding a motorcycle in GTA 6 and is convinced it wasn't there a second ago. Source: https://www.twitch.tv/cohhcarnage/clip/ScrumptiousBelovedClipsdadOptimizePrime-FW0Q5vIZJ9E40X10 (405 views). Change the on-screen hook with: hook S123: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b13d7aaa9e9f3efc01d2e57",
+      "status": "sending",
+      "dueAt": "2026-12-05T09:21:46.311Z",
+      "mode": "now"
+    },
+    "instagram": {
+      "id": "6b13d7b4440ea314297beca6",
+      "status": "sending",
+      "dueAt": "2026-12-05T09:21:56.923Z",
+      "mode": "now"
+    }
+  },
+  "x_status": "pending"
 }

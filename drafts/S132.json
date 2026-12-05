@@ -1,0 +1,85 @@
+{
+  "id": "S132",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-05T22:00:00+01:00",
+  "credit": "Marzzzzy",
+  "category": "streamer",
+  "media": "media/edits/S132.mp4",
+  "media_x": "media/edits/S132_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S132.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S132_x.mp4",
+  "hook": "Trying to rescue an NPC in GTA 6 went horribly wrong",
+  "captions": {
+    "x": "Marzzzzy tried to save an NPC over the bridge in GTA 6 with unexpected results 😭\n\n🎥 Marzzzzy on Twitch",
+    "tiktok": "Marzzzzy tried to save an NPC over the bridge in GTA 6 with unexpected results 😭 🎥 Marzzzzy on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Marzzzzy tried to save an NPC over the bridge in GTA 6 with unexpected results 😭 🎥 Marzzzzy on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Marzzzzy tried to save an NPC over the bridge in GTA 6 with unexpected results 😭\n\n🎥 Marzzzzy on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 9,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "While attempting to interact with a dangling NPC on an overpass in GTA 6, Marzzzzy accidentally vaults over the barrier and plummets to the highway below.",
+    "model": "gemini-flash-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 11.2,
+        "end": 13,
+        "text": "Think you'd go viral if you fell?"
+      },
+      {
+        "start": 13.1,
+        "end": 14.5,
+        "text": "Because I do."
+      },
+      {
+        "start": 15,
+        "end": 16.5,
+        "text": "What the f*** are you talking about?"
+      },
+      {
+        "start": 16.6,
+        "end": 17.7,
+        "text": "Just get me up!"
+      },
+      {
+        "start": 17.8,
+        "end": 18.8,
+        "text": "What am I... I don't..."
+      },
+      {
+        "start": 18.9,
+        "end": 20,
+        "text": "[screams]"
+      }
+    ],
+    "file": "media/raw/tw_CrypticMiniatureSandpiperKappaClaus-V27AoqLvkE_Im-3m.mp4",
+    "start": 11,
+    "end": 25.5,
+    "credit": "twitch.tv/marzzzzy",
+    "caption": "She tried her best",
+    "url": "https://www.twitch.tv/marzzzzy/clip/CrypticMiniatureSandpiperKappaClaus-V27AoqLvkE_Im-3m",
+    "twitch": "marzzzzy",
+    "views": 354,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.36,
+        "w": 0.21,
+        "x": 0.77,
+        "y": 0.22
+      }
+    }
+  },
+  "notes": "quality 9/10. While attempting to interact with a dangling NPC on an overpass in GTA 6, Marzzzzy accidentally vaults over the barrier and plummets to the highway below. Source: https://www.twitch.tv/marzzzzy/clip/CrypticMiniatureSandpiperKappaClaus-V27AoqLvkE_Im-3m (354 views). Change the on-screen hook with: hook S132: NEW TEXT"
+}

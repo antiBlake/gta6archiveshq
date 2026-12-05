@@ -1,0 +1,75 @@
+{
+  "id": "S124",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-05T11:00:00+01:00",
+  "credit": "Ryvandal",
+  "category": "streamer",
+  "media": "media/edits/S124.mp4",
+  "media_x": "media/edits/S124_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S124.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S124_x.mp4",
+  "hook": "The engine physics in GTA 6 are actually brutal",
+  "captions": {
+    "x": "Ryvandal found one of the most brutal ways to take out an enemy in GTA 6. 😱\n\n🎥 Ryvandal on Twitch",
+    "tiktok": "Ryvandal found one of the most brutal ways to take out an enemy in GTA 6. 😱 🎥 Ryvandal on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Ryvandal found one of the most brutal ways to take out an enemy in GTA 6. 😱 🎥 Ryvandal on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Ryvandal found one of the most brutal ways to take out an enemy in GTA 6. 😱\n\n🎥 Ryvandal on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 9,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Lucia kicks an enemy out of a flying plane and he gets sucked into the jet engine during a mission.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "Yeah get him out"
+      },
+      {
+        "start": 1.5,
+        "end": 2.5,
+        "text": "Hell"
+      },
+      {
+        "start": 6.5,
+        "end": 8,
+        "text": "Yeah f*** you"
+      },
+      {
+        "start": 8.5,
+        "end": 10.5,
+        "text": "Oh s***"
+      }
+    ],
+    "file": "media/raw/tw_AlertSweetMacaroniMrDestructoid-GvCLeHksGJ0ArnLj.mp4",
+    "start": 0,
+    "end": 15,
+    "credit": "twitch.tv/ryvandal",
+    "caption": "Wait for the engine",
+    "url": "https://www.twitch.tv/ryvandal/clip/AlertSweetMacaroniMrDestructoid-GvCLeHksGJ0ArnLj",
+    "twitch": "ryvandal",
+    "views": 345,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.26,
+        "w": 0.15,
+        "x": 0.015,
+        "y": 0.47
+      }
+    }
+  },
+  "notes": "quality 9/10. Lucia kicks an enemy out of a flying plane and he gets sucked into the jet engine during a mission. Source: https://www.twitch.tv/ryvandal/clip/AlertSweetMacaroniMrDestructoid-GvCLeHksGJ0ArnLj (345 views). Change the on-screen hook with: hook S124: NEW TEXT"
+}

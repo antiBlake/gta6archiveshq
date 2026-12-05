@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-05T17:00:00+01:00",
   "credit": "Stormfall33",
@@ -76,5 +76,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Lucia and Jason are talking about a car manual when they crash into a divider, sending Lucia flying and resulting in a wasted screen. Source: https://www.twitch.tv/stormfall33/clip/RepletePuzzledHorseHoneyBadger-HqONcCJsm72lR8HX (407 views). Change the on-screen hook with: hook S129: NEW TEXT"
+  "notes": "quality 8/10. Lucia and Jason are talking about a car manual when they crash into a divider, sending Lucia flying and resulting in a wasted screen. Source: https://www.twitch.tv/stormfall33/clip/RepletePuzzledHorseHoneyBadger-HqONcCJsm72lR8HX (407 views). Change the on-screen hook with: hook S129: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b144a551835e1e9e9ccb31d",
+      "status": "sending",
+      "dueAt": "2026-12-05T17:31:01.960Z",
+      "mode": "now"
+    }
+  },
+  "x_status": "pending"
 }

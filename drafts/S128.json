@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-05T16:00:00+01:00",
   "credit": "saber2080",
@@ -71,5 +71,17 @@
       }
     }
   },
-  "notes": "quality 8/10. While driving an SUV during a mission, the streamer launches off a curb, completes a full mid-air flip over traffic, and lands cleanly on all four wheels. Source: https://www.twitch.tv/saber2080/clip/HumbleGoodChamoisGrammarKing-iGRCj2kP7PlOsRo1 (1357 views). Change the on-screen hook with: hook S128: NEW TEXT"
+  "notes": "quality 8/10. While driving an SUV during a mission, the streamer launches off a curb, completes a full mid-air flip over traffic, and lands cleanly on all four wheels. Source: https://www.twitch.tv/saber2080/clip/HumbleGoodChamoisGrammarKing-iGRCj2kP7PlOsRo1 (1357 views). Change the on-screen hook with: hook S128: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b144a4a1835e1e9e9ccab03",
+      "status": "sending",
+      "dueAt": "2026-12-05T17:30:50.887Z",
+      "mode": "now"
+    }
+  },
+  "x_status": "pending"
 }

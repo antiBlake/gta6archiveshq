@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-05T21:00:00+01:00",
   "credit": "Stormfall33",
@@ -71,5 +71,17 @@
       }
     }
   },
-  "notes": "quality 9/10. Stormfall33 hits an open drawbridge at full speed in GTA 6, launching the car across the bay onto the road on Casanova Island. Source: https://www.twitch.tv/stormfall33/clip/FrigidEnthusiasticMartenArgieB8-t5A4xf-zomSMruhQ (361 views). Change the on-screen hook with: hook S131: NEW TEXT"
+  "notes": "quality 9/10. Stormfall33 hits an open drawbridge at full speed in GTA 6, launching the car across the bay onto the road on Casanova Island. Source: https://www.twitch.tv/stormfall33/clip/FrigidEnthusiasticMartenArgieB8-t5A4xf-zomSMruhQ (361 views). Change the on-screen hook with: hook S131: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b145e7eb4760ec00e0762d3",
+      "status": "scheduled",
+      "dueAt": "2026-12-05T20:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

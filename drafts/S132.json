@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-05T22:00:00+01:00",
   "credit": "Marzzzzy",
@@ -81,5 +81,17 @@
       }
     }
   },
-  "notes": "quality 9/10. While attempting to interact with a dangling NPC on an overpass in GTA 6, Marzzzzy accidentally vaults over the barrier and plummets to the highway below. Source: https://www.twitch.tv/marzzzzy/clip/CrypticMiniatureSandpiperKappaClaus-V27AoqLvkE_Im-3m (354 views). Change the on-screen hook with: hook S132: NEW TEXT"
+  "notes": "quality 9/10. While attempting to interact with a dangling NPC on an overpass in GTA 6, Marzzzzy accidentally vaults over the barrier and plummets to the highway below. Source: https://www.twitch.tv/marzzzzy/clip/CrypticMiniatureSandpiperKappaClaus-V27AoqLvkE_Im-3m (354 views). Change the on-screen hook with: hook S132: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b145e7f6f7991d6c5d237a3",
+      "status": "scheduled",
+      "dueAt": "2026-12-05T21:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

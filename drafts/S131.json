@@ -1,0 +1,75 @@
+{
+  "id": "S131",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-05T21:00:00+01:00",
+  "credit": "Stormfall33",
+  "category": "streamer",
+  "media": "media/edits/S131.mp4",
+  "media_x": "media/edits/S131_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S131.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S131_x.mp4",
+  "hook": "She tried jumping the drawbridge in GTA 6",
+  "captions": {
+    "x": "Stormfall33 sent her car into orbit across the drawbridge 🚀\n\n🎥 Stormfall33 on Twitch",
+    "tiktok": "Stormfall33 sent her car into orbit across the drawbridge 🚀 🎥 Stormfall33 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Stormfall33 sent her car into orbit across the drawbridge 🚀 🎥 Stormfall33 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Stormfall33 sent her car into orbit across the drawbridge 🚀\n\n🎥 Stormfall33 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 9,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Stormfall33 hits an open drawbridge at full speed in GTA 6, launching the car across the bay onto the road on Casanova Island.",
+    "model": "gemini-flash-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 2.2,
+        "end": 3.4,
+        "text": "Lucia: Here we go!"
+      },
+      {
+        "start": 4.1,
+        "end": 5.4,
+        "text": "Oh God."
+      },
+      {
+        "start": 13.8,
+        "end": 15.6,
+        "text": "Holy sh*t!"
+      },
+      {
+        "start": 16.2,
+        "end": 18.8,
+        "text": "That thing f***ing flew!"
+      }
+    ],
+    "file": "media/raw/tw_FrigidEnthusiasticMartenArgieB8-t5A4xf-zomSMruhQ.mp4",
+    "start": 0,
+    "end": 19,
+    "credit": "twitch.tv/stormfall33",
+    "caption": "Drawbridge jump in GTA 6",
+    "url": "https://www.twitch.tv/stormfall33/clip/FrigidEnthusiasticMartenArgieB8-t5A4xf-zomSMruhQ",
+    "twitch": "stormfall33",
+    "views": 361,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.43,
+        "w": 0.21,
+        "x": 0.78,
+        "y": 0.56
+      }
+    }
+  },
+  "notes": "quality 9/10. Stormfall33 hits an open drawbridge at full speed in GTA 6, launching the car across the bay onto the road on Casanova Island. Source: https://www.twitch.tv/stormfall33/clip/FrigidEnthusiasticMartenArgieB8-t5A4xf-zomSMruhQ (361 views). Change the on-screen hook with: hook S131: NEW TEXT"
+}

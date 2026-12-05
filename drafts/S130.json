@@ -1,0 +1,75 @@
+{
+  "id": "S130",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-05T20:00:00+01:00",
+  "credit": "saber2080",
+  "category": "streamer",
+  "media": "media/edits/S130.mp4",
+  "media_x": "media/edits/S130_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S130.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-05_S130_x.mp4",
+  "hook": "GTA 6 explosion physics are completely unhinged",
+  "captions": {
+    "x": "saber2080 thought jumping out of a burning car was safe until Vice City traffic stepped in 💥\n\n🎥 saber2080 on Twitch",
+    "tiktok": "saber2080 thought jumping out of a burning car was safe until Vice City traffic stepped in 💥 🎥 saber2080 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "saber2080 thought jumping out of a burning car was safe until Vice City traffic stepped in 💥 🎥 saber2080 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "saber2080 thought jumping out of a burning car was safe until Vice City traffic stepped in 💥\n\n🎥 saber2080 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 9,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "While fleeing from a burning car that is leaking fuel on the highway, the player gets violently blown away when a van slams into the vehicle and triggers a massive explosion.",
+    "model": "gemini-flash-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 8,
+        "end": 9.5,
+        "text": "Yes, yes, yes."
+      },
+      {
+        "start": 9.5,
+        "end": 11.5,
+        "text": "You're gonna have to leave the car."
+      },
+      {
+        "start": 12.8,
+        "end": 14.8,
+        "text": "You're like Katniss Everdeen."
+      },
+      {
+        "start": 15.6,
+        "end": 18.2,
+        "text": "Oh my god!"
+      }
+    ],
+    "file": "media/raw/tw_ObservantFriendlyDragonflyTBTacoLeft-med0X354WtI0uMBu.mp4",
+    "start": 8,
+    "end": 19.5,
+    "credit": "twitch.tv/saber2080",
+    "caption": "Worst possible timing",
+    "url": "https://www.twitch.tv/saber2080/clip/ObservantFriendlyDragonflyTBTacoLeft-med0X354WtI0uMBu",
+    "twitch": "saber2080",
+    "views": 1999,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.25,
+        "w": 0.27,
+        "x": 0.71,
+        "y": 0.04
+      }
+    }
+  },
+  "notes": "quality 9/10. While fleeing from a burning car that is leaking fuel on the highway, the player gets violently blown away when a van slams into the vehicle and triggers a massive explosion. Source: https://www.twitch.tv/saber2080/clip/ObservantFriendlyDragonflyTBTacoLeft-med0X354WtI0uMBu (1999 views). Change the on-screen hook with: hook S130: NEW TEXT"
+}

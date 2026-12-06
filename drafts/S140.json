@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-06T14:00:00+00:00",
   "credit": "Aryssa614",
@@ -91,5 +91,17 @@
       }
     }
   },
-  "notes": "quality 7/10. Aryssa614 throws a lemonade cup at a random NPC in a park and runs away as they shout at her. Source: https://www.twitch.tv/aryssa614/clip/PlacidBusyRadishDancingBaby-0ZtOO-5IDkOHz6hb (313 views). Change the on-screen hook with: hook S140: NEW TEXT"
+  "notes": "quality 7/10. Aryssa614 throws a lemonade cup at a random NPC in a park and runs away as they shout at her. Source: https://www.twitch.tv/aryssa614/clip/PlacidBusyRadishDancingBaby-0ZtOO-5IDkOHz6hb (313 views). Change the on-screen hook with: hook S140: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b14fbde1835e1e9e91fabac",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T14:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

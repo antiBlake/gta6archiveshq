@@ -1,0 +1,75 @@
+{
+  "id": "S139",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-06T13:00:00+01:00",
+  "credit": "Saruei",
+  "category": "streamer",
+  "media": "media/edits/S139.mp4",
+  "media_x": "media/edits/S139_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S139.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S139_x.mp4",
+  "hook": "GTA 6 motorcycle physics are actually hilarious",
+  "captions": {
+    "x": "Saruei handles a crash like a pro in GTA 6. 🚲\n\n🎥 Saruei on Twitch",
+    "tiktok": "Saruei handles a crash like a pro in GTA 6. 🚲 🎥 Saruei on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Saruei handles a crash like a pro in GTA 6. 🚲 🎥 Saruei on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Saruei handles a crash like a pro in GTA 6. 🚲\n\n🎥 Saruei on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Saruei crashes her motorcycle into a pole while trying to do a wheelie in GTA 6 and walks it off.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1.4,
+        "end": 2.2,
+        "text": "Whoa!"
+      },
+      {
+        "start": 5.4,
+        "end": 6.5,
+        "text": "I wanted to try to do"
+      },
+      {
+        "start": 6.5,
+        "end": 7.5,
+        "text": "a wheelie"
+      },
+      {
+        "start": 11.4,
+        "end": 12.5,
+        "text": "I'm good"
+      }
+    ],
+    "file": "media/raw/tw_WealthySneakyWalrusCharlietheUnicorn-fyS9ivfUmL_mi_Ya.mp4",
+    "start": 0.5,
+    "end": 13,
+    "credit": "twitch.tv/saruei",
+    "caption": "Just walk it off",
+    "url": "https://www.twitch.tv/saruei/clip/WealthySneakyWalrusCharlietheUnicorn-fyS9ivfUmL_mi_Ya",
+    "twitch": "saruei",
+    "views": 336,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.58,
+        "w": 0.28,
+        "x": 0.71,
+        "y": 0.42
+      }
+    }
+  },
+  "notes": "quality 7/10. Saruei crashes her motorcycle into a pole while trying to do a wheelie in GTA 6 and walks it off. Source: https://www.twitch.tv/saruei/clip/WealthySneakyWalrusCharlietheUnicorn-fyS9ivfUmL_mi_Ya (336 views). Change the on-screen hook with: hook S139: NEW TEXT"
+}

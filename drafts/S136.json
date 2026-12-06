@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-06T10:00:00+01:00",
   "credit": "AdrianaChechik_",
@@ -85,5 +85,24 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. AdrianaChechik_ accidentally triggers a gang fight and flees down the street while being chased by enemies and a dog. Source: https://www.twitch.tv/adrianachechik_/clip/PiliableTsundereWoodcockHumbleLife-FxPjok91vmAkhXTl (300 views). Change the on-screen hook with: hook S136: NEW TEXT"
+  "notes": "quality 8/10. AdrianaChechik_ accidentally triggers a gang fight and flees down the street while being chased by enemies and a dog. Source: https://www.twitch.tv/adrianachechik_/clip/PiliableTsundereWoodcockHumbleLife-FxPjok91vmAkhXTl (300 views). Change the on-screen hook with: hook S136: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b14b45e8f3fff7d72a6af53",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T09:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b14b45f1c202fc1dc3dd867",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T09:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

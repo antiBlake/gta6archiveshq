@@ -68,7 +68,7 @@ async function gh(url, init = {}) {
         signal: AbortSignal.timeout(300_000),
       });
       break;
-    } catch (e) { if (i >= 4) throw e; await new Promise((r) => setTimeout(r, 10_000 * i)); }
+    } catch (e) { if (i >= 8) throw e; await new Promise((r) => setTimeout(r, 15_000 * i)); }   // flaky hotspot DNS: ride out ~7 min
   }
   const body = await res.text();
   return { status: res.status, ok: res.ok, json: body ? JSON.parse(body) : {} };

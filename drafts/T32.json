@@ -6,14 +6,14 @@
     "youtube",
     "instagram"
   ],
-  "status": "publish_error",
-  "slot": "2026-12-01T20:00:00+00:00",
+  "status": "approved",
+  "slot": "2026-12-06T15:00:00+00:00",
   "credit": "ChizPlays",
   "category": "guide",
   "media": "media/edits/T32.mp4",
   "media_x": "media/edits/T32_x.mp4",
-  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T32.mp4",
-  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-29/T32_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_T32.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_T32_x.mp4",
   "hook": "You can find Paul Walker's iconic car in GTA 6",
   "captions": {
     "x": "ChizPlays shows us where to find this legendary movie car in Vice City. 🏎️\n⚠️ Mission spoilers\n\n🎥 ChizPlays on YouTube",
@@ -101,17 +101,6 @@
   "notes": "quality 8/10. ChizPlays shows how to find the secret Fast and Furious Eclipse car in a hidden garage in Vice City. From ChizPlays: https://youtu.be/b2iIu_WEb4s?t=100 (found by search). Change the on-screen hook with: hook T32: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCvvpSbDd_iOkCf8PhQyE8jw",
   "auto_approved": true,
-  "publish_platforms": [
-    "tiktok",
-    "instagram"
-  ],
-  "buffer": {
-    "tiktok": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    },
-    "instagram": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    }
-  },
+  "buffer": {},
   "x_status": "pending"
 }

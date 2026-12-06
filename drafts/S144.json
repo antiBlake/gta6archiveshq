@@ -1,0 +1,74 @@
+{
+  "id": "S144",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-06T17:00:00+01:00",
+  "credit": "Shylily",
+  "category": "streamer",
+  "media": "media/edits/S144.mp4",
+  "media_x": "media/edits/S144_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S144.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S144_x.mp4",
+  "hook": "NPCs in GTA 6 are not playing around",
+  "captions": {
+    "x": "Shylily couldn't believe how fast she got busted in GTA 6 💀\n\n🎥 Shylily on Twitch",
+    "tiktok": "Shylily couldn't believe how fast she got busted in GTA 6 💀 🎥 Shylily on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Shylily couldn't believe how fast she got busted in GTA 6 💀 🎥 Shylily on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Shylily couldn't believe how fast she got busted in GTA 6 💀\n\n🎥 Shylily on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Shylily gets instantly arrested by an NPC in GTA 6 and bursts out laughing in disbelief.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 0.733,
+        "text": "Turn around and face me."
+      },
+      {
+        "start": 1,
+        "end": 3.633,
+        "text": "That's it, I'm taking you in myself! You're under arrest!"
+      },
+      {
+        "start": 3.633,
+        "end": 4.633,
+        "text": "Oh f*** no!"
+      },
+      {
+        "start": 4.633,
+        "end": 5.733,
+        "text": "Comply! Hands behind your back!"
+      },
+      {
+        "start": 6.833,
+        "end": 8.033,
+        "text": "Forget it. I'm so f***ing done."
+      }
+    ],
+    "file": "media/raw/tw_ImpossibleFamousLasagnaPMSTwin-fJVBgEqpJvTcFEtJ.mp4",
+    "start": 0,
+    "end": 18,
+    "credit": "twitch.tv/shylily",
+    "caption": "Instant arrest",
+    "url": "https://www.twitch.tv/shylily/clip/ImpossibleFamousLasagnaPMSTwin-fJVBgEqpJvTcFEtJ",
+    "twitch": "shylily",
+    "views": 315,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. Shylily gets instantly arrested by an NPC in GTA 6 and bursts out laughing in disbelief. Source: https://www.twitch.tv/shylily/clip/ImpossibleFamousLasagnaPMSTwin-fJVBgEqpJvTcFEtJ (315 views). Change the on-screen hook with: hook S144: NEW TEXT"
+}

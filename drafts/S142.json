@@ -1,0 +1,54 @@
+{
+  "id": "S142",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-06T15:00:00+01:00",
+  "credit": "MissMikkaa",
+  "category": "streamer",
+  "media": "media/edits/S142.mp4",
+  "media_x": "media/edits/S142_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S142.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S142_x.mp4",
+  "hook": "The oncoming traffic in GTA 6 does not mess around",
+  "captions": {
+    "x": "MissMikkaa learned the hard way that oil tankers always win. 💥\n\n🎥 MissMikkaa on Twitch",
+    "tiktok": "MissMikkaa learned the hard way that oil tankers always win. 💥 🎥 MissMikkaa on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "MissMikkaa learned the hard way that oil tankers always win. 💥 🎥 MissMikkaa on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "MissMikkaa learned the hard way that oil tankers always win. 💥\n\n🎥 MissMikkaa on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "MissMikkaa is riding a motorcycle down the highway in GTA 6 when she crashes head-on into a massive oil tanker truck.",
+    "model": "gemini-flash-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3.8,
+        "end": 4.9,
+        "text": "Ooh, sh*t!"
+      }
+    ],
+    "file": "media/raw/tw_MiniatureSmallChowderPermaSmug-QIT6yQvbz9T-XLMt.mp4",
+    "start": 0,
+    "end": 7.5,
+    "credit": "twitch.tv/missmikkaa",
+    "caption": "Instant regret on the highway",
+    "url": "https://www.twitch.tv/missmikkaa/clip/MiniatureSmallChowderPermaSmug-QIT6yQvbz9T-XLMt",
+    "twitch": "missmikkaa",
+    "views": 328,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 7/10. MissMikkaa is riding a motorcycle down the highway in GTA 6 when she crashes head-on into a massive oil tanker truck. Source: https://www.twitch.tv/missmikkaa/clip/MiniatureSmallChowderPermaSmug-QIT6yQvbz9T-XLMt (328 views). Change the on-screen hook with: hook S142: NEW TEXT"
+}

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-06T11:00:00+01:00",
   "credit": "Ryvandal",
@@ -71,5 +71,24 @@
       }
     }
   },
-  "notes": "quality 8/10. Ryvandal is being chased by police in GTA 6 when his car flips over a barrier and lands upside down in a spectacular crash. Source: https://www.twitch.tv/ryvandal/clip/ObedientHilariousSmoothieSpicyBoy-rwBX1vEVh2Lj40sV (381 views). Change the on-screen hook with: hook S137: NEW TEXT"
+  "notes": "quality 8/10. Ryvandal is being chased by police in GTA 6 when his car flips over a barrier and lands upside down in a spectacular crash. Source: https://www.twitch.tv/ryvandal/clip/ObedientHilariousSmoothieSpicyBoy-rwBX1vEVh2Lj40sV (381 views). Change the on-screen hook with: hook S137: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b14eb50b4760ec00e480415",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T10:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b14eb508f3fff7d72bd8aed",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T10:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

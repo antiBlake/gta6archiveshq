@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-06T12:00:00+01:00",
   "credit": "Juicy_Tao",
@@ -55,5 +55,17 @@
       "layout": "full"
     }
   },
-  "notes": "quality 6/10. A player scuba dives at night in GTA 6 and notices schools of fish sleeping near the ocean floor. Source: https://www.twitch.tv/juicy_tao/clip/ExpensiveBoringLyrebirdMVGame-2GFYRzTJVnrfaPhc (336 views). Change the on-screen hook with: hook S138: NEW TEXT"
+  "notes": "quality 6/10. A player scuba dives at night in GTA 6 and notices schools of fish sleeping near the ocean floor. Source: https://www.twitch.tv/juicy_tao/clip/ExpensiveBoringLyrebirdMVGame-2GFYRzTJVnrfaPhc (336 views). Change the on-screen hook with: hook S138: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b14eb51917a597feb8bf450",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T11:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

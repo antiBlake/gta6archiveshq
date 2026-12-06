@@ -6,14 +6,14 @@
     "youtube",
     "instagram"
   ],
-  "status": "publish_error",
-  "slot": "2026-12-02T08:00:00+00:00",
+  "status": "approved",
+  "slot": "2026-12-07T07:00:00+00:00",
   "credit": "Arekkz Gaming",
   "category": "guide",
   "media": "media/edits/T22.mp4",
   "media_x": "media/edits/T22_x.mp4",
-  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-27/T22.mp4",
-  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-27/T22_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_T22.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_T22_x.mp4",
   "hook": "The attention to detail in GTA 6 is actually insane",
   "captions": {
     "x": "Arekkz Gaming shows off how Jason uses his teeth to open snacks when his hands are full. 🍟\n⚠️ Mission spoilers\n\n🎥 Arekkz Gaming on YouTube",
@@ -85,17 +85,6 @@
   "notes": "quality 8/10. Jason uses his teeth to open a bag of chips because he is holding a pack of beer in his other hand. From Arekkz Gaming: https://youtu.be/Qpb3yf2kEsU?t=109 (found by search). Change the on-screen hook with: hook T22: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UC-zjH-e5XBzMpy_VtwIGRxQ",
   "auto_approved": true,
-  "publish_platforms": [
-    "tiktok",
-    "instagram"
-  ],
-  "buffer": {
-    "tiktok": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    },
-    "instagram": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    }
-  },
+  "buffer": {},
   "x_status": "pending"
 }

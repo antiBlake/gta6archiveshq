@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-06T17:00:00+00:00",
   "credit": "MissMikkaa",
@@ -50,5 +50,17 @@
       "layout": "full"
     }
   },
-  "notes": "quality 7/10. MissMikkaa is riding a motorcycle down the highway in GTA 6 when she crashes head-on into a massive oil tanker truck. Source: https://www.twitch.tv/missmikkaa/clip/MiniatureSmallChowderPermaSmug-QIT6yQvbz9T-XLMt (328 views). Change the on-screen hook with: hook S142: NEW TEXT"
+  "notes": "quality 7/10. MissMikkaa is riding a motorcycle down the highway in GTA 6 when she crashes head-on into a massive oil tanker truck. Source: https://www.twitch.tv/missmikkaa/clip/MiniatureSmallChowderPermaSmug-QIT6yQvbz9T-XLMt (328 views). Change the on-screen hook with: hook S142: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b1524431c202fc1dc6dc18b",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T17:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

@@ -1,0 +1,95 @@
+{
+  "id": "S141",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-06T14:00:00+01:00",
+  "credit": "notandierhoe",
+  "category": "streamer",
+  "media": "media/edits/S141.mp4",
+  "media_x": "media/edits/S141_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S141.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S141_x.mp4",
+  "hook": "The NPCs in GTA 6 are actually built different",
+  "captions": {
+    "x": "notandierhoe found the most dedicated aquarium enthusiast in Vice City. 🐠\n\n🎥 notandierhoe on Twitch",
+    "tiktok": "notandierhoe found the most dedicated aquarium enthusiast in Vice City. 🐠 🎥 notandierhoe on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "notandierhoe found the most dedicated aquarium enthusiast in Vice City. 🐠 🎥 notandierhoe on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "notandierhoe found the most dedicated aquarium enthusiast in Vice City. 🐠\n\n🎥 notandierhoe on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "The streamer is in a shootout during a mission and discovers an NPC trapped inside a large aquarium.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 13.5,
+        "end": 14.5,
+        "text": "Oh my gosh."
+      },
+      {
+        "start": 14.5,
+        "end": 15.5,
+        "text": "I got you."
+      },
+      {
+        "start": 16.5,
+        "end": 17.5,
+        "text": "Go! S***!"
+      },
+      {
+        "start": 17.5,
+        "end": 18.5,
+        "text": "Stop!"
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "text": "Andrés?"
+      },
+      {
+        "start": 24,
+        "end": 25,
+        "text": "Andrés!"
+      },
+      {
+        "start": 25.5,
+        "end": 27.5,
+        "text": "Best bodyguard ever."
+      },
+      {
+        "start": 28.5,
+        "end": 30,
+        "text": "What? How the f*** did you get in there?"
+      }
+    ],
+    "file": "media/raw/tw_UnsightlyAmazingKiwiPoooound-SzGDLD4gRN8GtVDd.mp4",
+    "start": 13.5,
+    "end": 30,
+    "credit": "twitch.tv/notandierhoe",
+    "caption": "How did he get in there",
+    "url": "https://www.twitch.tv/notandierhoe/clip/UnsightlyAmazingKiwiPoooound-SzGDLD4gRN8GtVDd",
+    "twitch": "notandierhoe",
+    "views": 337,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.287,
+        "w": 0.301,
+        "x": 0.648,
+        "y": 0.046
+      }
+    }
+  },
+  "notes": "quality 8/10. The streamer is in a shootout during a mission and discovers an NPC trapped inside a large aquarium. Source: https://www.twitch.tv/notandierhoe/clip/UnsightlyAmazingKiwiPoooound-SzGDLD4gRN8GtVDd (337 views). Change the on-screen hook with: hook S141: NEW TEXT"
+}

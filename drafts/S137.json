@@ -1,0 +1,75 @@
+{
+  "id": "S137",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-06T11:00:00+01:00",
+  "credit": "Ryvandal",
+  "category": "streamer",
+  "media": "media/edits/S137.mp4",
+  "media_x": "media/edits/S137_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S137.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S137_x.mp4",
+  "hook": "The GTA 6 physics engine is actually wild",
+  "captions": {
+    "x": "Ryvandal finds out that GTA 6 physics are unpredictable during a police chase. 🏎️\n\n🎥 Ryvandal on Twitch",
+    "tiktok": "Ryvandal finds out that GTA 6 physics are unpredictable during a police chase. 🏎️ 🎥 Ryvandal on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Ryvandal finds out that GTA 6 physics are unpredictable during a police chase. 🏎️ 🎥 Ryvandal on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Ryvandal finds out that GTA 6 physics are unpredictable during a police chase. 🏎️\n\n🎥 Ryvandal on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Ryvandal is being chased by police in GTA 6 when his car flips over a barrier and lands upside down in a spectacular crash.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 13.5,
+        "end": 15,
+        "text": "Camera needs to chill out too"
+      },
+      {
+        "start": 15,
+        "end": 17.5,
+        "text": "The camera keeps trying to focus on cops"
+      },
+      {
+        "start": 18.5,
+        "end": 20,
+        "text": "What the f***?"
+      },
+      {
+        "start": 26.5,
+        "end": 28.5,
+        "text": "What the f*** just happened?"
+      }
+    ],
+    "file": "media/raw/tw_ObedientHilariousSmoothieSpicyBoy-rwBX1vEVh2Lj40sV.mp4",
+    "start": 13.5,
+    "end": 28.5,
+    "credit": "twitch.tv/ryvandal",
+    "caption": "Wait for the landing",
+    "url": "https://www.twitch.tv/ryvandal/clip/ObedientHilariousSmoothieSpicyBoy-rwBX1vEVh2Lj40sV",
+    "twitch": "ryvandal",
+    "views": 381,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.26,
+        "w": 0.13,
+        "x": 0.01,
+        "y": 0.47
+      }
+    }
+  },
+  "notes": "quality 8/10. Ryvandal is being chased by police in GTA 6 when his car flips over a barrier and lands upside down in a spectacular crash. Source: https://www.twitch.tv/ryvandal/clip/ObedientHilariousSmoothieSpicyBoy-rwBX1vEVh2Lj40sV (381 views). Change the on-screen hook with: hook S137: NEW TEXT"
+}

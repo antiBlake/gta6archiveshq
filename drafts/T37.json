@@ -6,8 +6,8 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
-  "slot": "2026-12-06T13:00:00+01:00",
+  "status": "published_buffer",
+  "slot": "2026-12-06T13:00:00+00:00",
   "credit": "GameSpot",
   "category": "guide",
   "media": "media/edits/T37.mp4",
@@ -79,5 +79,17 @@
   },
   "notes": "quality 8/10. A gameplay guide explains the difference between red and yellow hit markers and how players can target limbs for nonlethal takedowns. From GameSpot: https://youtu.be/dJDf76QVv70?t=786 (found by search). Change the on-screen hook with: hook T37: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCbu2SsF-Or3Rsn3NxqODImw",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b14f2801c202fc1dc57ef68",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T13:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-05T23:00:00+01:00",
   "credit": "RomiRain",
@@ -95,5 +95,17 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. RomiRain accidentally swerves off a highway overpass into a canal while driving in GTA 6 and wishes her characters had died so she could restart. Source: https://www.twitch.tv/romirain/clip/BlightedSeductiveMagpieCharlietheUnicorn-4biqOcd76LJv9QR5 (372 views). Change the on-screen hook with: hook S133: NEW TEXT"
+  "notes": "quality 8/10. RomiRain accidentally swerves off a highway overpass into a canal while driving in GTA 6 and wishes her characters had died so she could restart. Source: https://www.twitch.tv/romirain/clip/BlightedSeductiveMagpieCharlietheUnicorn-4biqOcd76LJv9QR5 (372 views). Change the on-screen hook with: hook S133: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b14b2801c202fc1dc3ce100",
+      "status": "sending",
+      "dueAt": "2026-12-06T00:55:28.464Z",
+      "mode": "now"
+    }
+  },
+  "x_status": "pending"
 }

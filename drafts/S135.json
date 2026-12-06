@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-06T09:00:00+01:00",
   "credit": "sashagrey",
@@ -96,5 +96,24 @@
       }
     }
   },
-  "notes": "quality 7/10. Lucia and Jason walk through a garden path to Vice Beach while having a heart-to-heart conversation. Source: https://www.twitch.tv/sashagrey/clip/DifficultAlertLatteWoofer-k20KxUl8LPsNZx9F (300 views). Change the on-screen hook with: hook S135: NEW TEXT"
+  "notes": "quality 7/10. Lucia and Jason walk through a garden path to Vice Beach while having a heart-to-heart conversation. Source: https://www.twitch.tv/sashagrey/clip/DifficultAlertLatteWoofer-k20KxUl8LPsNZx9F (300 views). Change the on-screen hook with: hook S135: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b14b28fb4760ec00e2fb844",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T08:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b14b28f6f7991d6c5fb2934",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T08:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

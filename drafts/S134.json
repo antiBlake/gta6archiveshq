@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-06T08:00:00+01:00",
   "credit": "sashagrey",
@@ -71,5 +71,31 @@
       }
     }
   },
-  "notes": "quality 7/10. Sasha Grey delivers a drink to an NPC at a resort pool who she initially didn't notice because they blended into the furniture. Source: https://www.twitch.tv/sashagrey/clip/SuperTawdrySlothYee-NAIgcY5YDUHHsq0W (339 views). Change the on-screen hook with: hook S134: NEW TEXT"
+  "notes": "quality 7/10. Sasha Grey delivers a drink to an NPC at a resort pool who she initially didn't notice because they blended into the furniture. Source: https://www.twitch.tv/sashagrey/clip/SuperTawdrySlothYee-NAIgcY5YDUHHsq0W (339 views). Change the on-screen hook with: hook S134: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b14b28b6f7991d6c5fb2890",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T07:00:00.000Z",
+      "mode": "at"
+    },
+    "youtube": {
+      "direct": true,
+      "videoId": "_HEZrsm5WiU",
+      "url": "https://www.youtube.com/shorts/_HEZrsm5WiU",
+      "dueAt": "2026-12-06T07:00:00.000Z"
+    },
+    "instagram": {
+      "id": "6b14b28e1835e1e9e900ed51",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T07:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

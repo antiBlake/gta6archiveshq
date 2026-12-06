@@ -1,0 +1,65 @@
+{
+  "id": "S147",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-07T08:00:00+01:00",
+  "credit": "Bigpuffer",
+  "category": "streamer",
+  "media": "media/edits/S147.mp4",
+  "media_x": "media/edits/S147_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S147.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S147_x.mp4",
+  "hook": "The rocket launcher physics in GTA 6 are wild",
+  "captions": {
+    "x": "Bigpuffer has a very optimistic view of survival in GTA 6. 🚀\n\n🎥 Bigpuffer on Twitch",
+    "tiktok": "Bigpuffer has a very optimistic view of survival in GTA 6. 🚀 🎥 Bigpuffer on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Bigpuffer has a very optimistic view of survival in GTA 6. 🚀 🎥 Bigpuffer on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Bigpuffer has a very optimistic view of survival in GTA 6. 🚀\n\n🎥 Bigpuffer on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Bigpuffer shoots a rocket at a person on a scooter and jokingly claims they survived the massive explosion.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 9.1,
+        "end": 10.1,
+        "text": "They're okay"
+      },
+      {
+        "start": 10.2,
+        "end": 11.2,
+        "text": "They lived"
+      }
+    ],
+    "file": "media/raw/tw_PerfectObliviousMoonBlargNaut-dVd1xf59IaZRB0ys.mp4",
+    "start": 0,
+    "end": 12,
+    "credit": "twitch.tv/bigpuffer",
+    "caption": "They definitely lived",
+    "url": "https://www.twitch.tv/bigpuffer/clip/PerfectObliviousMoonBlargNaut-dVd1xf59IaZRB0ys",
+    "twitch": "bigpuffer",
+    "views": 374,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.28,
+        "w": 0.18,
+        "x": 0.01,
+        "y": 0.12
+      }
+    }
+  },
+  "notes": "quality 7/10. Bigpuffer shoots a rocket at a person on a scooter and jokingly claims they survived the massive explosion. Source: https://www.twitch.tv/bigpuffer/clip/PerfectObliviousMoonBlargNaut-dVd1xf59IaZRB0ys (374 views). Change the on-screen hook with: hook S147: NEW TEXT"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "S143",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-06T16:00:00+01:00",
+  "credit": "Ryvandal",
+  "category": "streamer",
+  "media": "media/edits/S143.mp4",
+  "media_x": "media/edits/S143_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S143.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S143_x.mp4",
+  "hook": "The motorcycle physics in GTA 6 are actually insane",
+  "captions": {
+    "x": "Ryvandal finds out the hard way that helmets are pretty important in Vice City 🏍️\n\n🎥 Ryvandal on Twitch",
+    "tiktok": "Ryvandal finds out the hard way that helmets are pretty important in Vice City 🏍️ 🎥 Ryvandal on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Ryvandal finds out the hard way that helmets are pretty important in Vice City 🏍️ 🎥 Ryvandal on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Ryvandal finds out the hard way that helmets are pretty important in Vice City 🏍️\n\n🎥 Ryvandal on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "Ryvandal crashes his motorcycle into a police car during a chase, sends his character flying, and barely survives.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1.5,
+        "end": 2.2,
+        "text": "We'll be fine."
+      },
+      {
+        "start": 2.2,
+        "end": 3,
+        "text": "We'll be fine!"
+      },
+      {
+        "start": 3,
+        "end": 4.2,
+        "text": "Oh God we don't have"
+      },
+      {
+        "start": 4.2,
+        "end": 5.5,
+        "text": "our helmets on."
+      },
+      {
+        "start": 5.5,
+        "end": 6.8,
+        "text": "We're f***ed. We're dead."
+      }
+    ],
+    "file": "media/raw/tw_TriangularSpikyPeanutCoolCat-udEE4FHiErp3GkrW.mp4",
+    "start": 1.5,
+    "end": 9.5,
+    "credit": "twitch.tv/ryvandal",
+    "caption": "We'll be fine... maybe not",
+    "url": "https://www.twitch.tv/ryvandal/clip/TriangularSpikyPeanutCoolCat-udEE4FHiErp3GkrW",
+    "twitch": "ryvandal",
+    "views": 326,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.24,
+        "w": 0.14,
+        "x": 0.01,
+        "y": 0.48
+      }
+    }
+  },
+  "notes": "quality 8/10. Ryvandal crashes his motorcycle into a police car during a chase, sends his character flying, and barely survives. Source: https://www.twitch.tv/ryvandal/clip/TriangularSpikyPeanutCoolCat-udEE4FHiErp3GkrW (326 views). Change the on-screen hook with: hook S143: NEW TEXT"
+}

@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-06T16:00:00+01:00",
+  "slot": "2026-12-06T18:00:00+00:00",
   "credit": "Zearxy",
   "category": "streamer",
   "media": "media/edits/S145.mp4",
@@ -71,5 +71,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Zearxy is racing in GTA 6 when her car flips over after a collision, rolls several times, and miraculously lands on its wheels. Source: https://www.twitch.tv/zearxy/clip/ModernCooperativeDugongPanicVis-Jp_-GlcWr8cMNyX2 (421 views). Change the on-screen hook with: hook S145: NEW TEXT"
+  "notes": "quality 8/10. Zearxy is racing in GTA 6 when her car flips over after a collision, rolls several times, and miraculously lands on its wheels. Source: https://www.twitch.tv/zearxy/clip/ModernCooperativeDugongPanicVis-Jp_-GlcWr8cMNyX2 (421 views). Change the on-screen hook with: hook S145: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b159ff30b3f568c37c605fe",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T18:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-06T17:00:00+01:00",
+  "slot": "2026-12-06T19:00:00+00:00",
   "credit": "MissMikkaa",
   "category": "streamer",
   "media": "media/edits/S146.mp4",
@@ -71,5 +71,17 @@
       }
     }
   },
-  "notes": "quality 9/10. MissMikkaa is looking through a set of paid binoculars at a lake when a Bigfoot suddenly jumps in front of the lens, scaring her. Source: https://www.twitch.tv/missmikkaa/clip/HotCharmingBillSwiftRage-PXmeY-lEhHcMK1HQ (338 views). Change the on-screen hook with: hook S146: NEW TEXT"
+  "notes": "quality 9/10. MissMikkaa is looking through a set of paid binoculars at a lake when a Bigfoot suddenly jumps in front of the lens, scaring her. Source: https://www.twitch.tv/missmikkaa/clip/HotCharmingBillSwiftRage-PXmeY-lEhHcMK1HQ (338 views). Change the on-screen hook with: hook S146: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b159ff2584d9bf481e31f6a",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T19:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

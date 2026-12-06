@@ -6,8 +6,8 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
-  "slot": "2026-12-06T18:00:00+00:00",
+  "status": "published_buffer",
+  "slot": "2026-12-06T20:00:00+00:00",
   "credit": "SpeirsTheAmazingHD",
   "category": "guide",
   "media": "media/edits/T35.mp4",
@@ -115,6 +115,16 @@
   "notes": "quality 8/10. SpeirsTheAmazingHD breaks into a residential garage and finds a rare custom chopper bike. From SpeirsTheAmazingHD: https://youtu.be/sDiKez7e8a0?t=140 (found by search). Change the on-screen hook with: hook T35: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCAbdeLiTPdjk1X2TY_ZdLDw",
   "auto_approved": true,
-  "buffer": {},
-  "x_status": "pending"
+  "buffer": {
+    "instagram": {
+      "id": "6b159ff0d2f760b7338dbd4b",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T20:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

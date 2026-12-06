@@ -6,8 +6,8 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
-  "slot": "2026-12-06T20:00:00+00:00",
+  "status": "published_buffer",
+  "slot": "2026-12-06T22:00:00+00:00",
   "credit": "MKP Studios",
   "category": "guide",
   "media": "media/edits/T36.mp4",
@@ -85,6 +85,16 @@
   "notes": "quality 8/10. The creator guides players to a spooky hidden bridge in GTA 6 where players claim a ghost can be found at night. From MKP Studios: https://youtu.be/B7qAs3zquDA?t=41 (found by search). Change the on-screen hook with: hook T36: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCdDLjPgXkYM8cAf5eDSwvyA",
   "auto_approved": true,
-  "buffer": {},
-  "x_status": "pending"
+  "buffer": {
+    "instagram": {
+      "id": "6b159ff1584d9bf481e31ef5",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T22:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

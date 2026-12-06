@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-06T19:00:00+00:00",
+  "slot": "2026-12-06T21:00:00+00:00",
   "credit": "Ryvandal",
   "category": "streamer",
   "media": "media/edits/S143.mp4",
@@ -76,5 +76,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Ryvandal crashes his motorcycle into a police car during a chase, sends his character flying, and barely survives. Source: https://www.twitch.tv/ryvandal/clip/TriangularSpikyPeanutCoolCat-udEE4FHiErp3GkrW (326 views). Change the on-screen hook with: hook S143: NEW TEXT"
+  "notes": "quality 8/10. Ryvandal crashes his motorcycle into a police car during a chase, sends his character flying, and barely survives. Source: https://www.twitch.tv/ryvandal/clip/TriangularSpikyPeanutCoolCat-udEE4FHiErp3GkrW (326 views). Change the on-screen hook with: hook S143: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b159ff21c3199c0f2b8cf9b",
+      "status": "scheduled",
+      "dueAt": "2026-12-06T21:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

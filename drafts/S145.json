@@ -1,0 +1,75 @@
+{
+  "id": "S145",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-06T16:00:00+01:00",
+  "credit": "Zearxy",
+  "category": "streamer",
+  "media": "media/edits/S145.mp4",
+  "media_x": "media/edits/S145_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S145.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_S145_x.mp4",
+  "hook": "I did not expect to land that flip in GTA 6",
+  "captions": {
+    "x": "Zearxy proves that luck is just as important as skill in a race 🏎️\n\n🎥 Zearxy on Twitch",
+    "tiktok": "Zearxy proves that luck is just as important as skill in a race 🏎️ 🎥 Zearxy on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Zearxy proves that luck is just as important as skill in a race 🏎️ 🎥 Zearxy on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Zearxy proves that luck is just as important as skill in a race 🏎️\n\n🎥 Zearxy on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Zearxy is racing in GTA 6 when her car flips over after a collision, rolls several times, and miraculously lands on its wheels.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 2.8,
+        "end": 4.2,
+        "text": "When'd you get here?"
+      },
+      {
+        "start": 5.5,
+        "end": 7,
+        "text": "Whoa! No way!"
+      },
+      {
+        "start": 8.2,
+        "end": 9.5,
+        "text": "How in the world"
+      },
+      {
+        "start": 9.5,
+        "end": 11,
+        "text": "did that happen?"
+      }
+    ],
+    "file": "media/raw/tw_ModernCooperativeDugongPanicVis-Jp_-GlcWr8cMNyX2.mp4",
+    "start": 0,
+    "end": 13,
+    "credit": "twitch.tv/zearxy",
+    "caption": "Physics are wild",
+    "url": "https://www.twitch.tv/zearxy/clip/ModernCooperativeDugongPanicVis-Jp_-GlcWr8cMNyX2",
+    "twitch": "zearxy",
+    "views": 421,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.34,
+        "w": 0.22,
+        "x": 0.74,
+        "y": 0.18
+      }
+    }
+  },
+  "notes": "quality 8/10. Zearxy is racing in GTA 6 when her car flips over after a collision, rolls several times, and miraculously lands on its wheels. Source: https://www.twitch.tv/zearxy/clip/ModernCooperativeDugongPanicVis-Jp_-GlcWr8cMNyX2 (421 views). Change the on-screen hook with: hook S145: NEW TEXT"
+}

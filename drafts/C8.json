@@ -6,14 +6,14 @@
     "youtube",
     "instagram"
   ],
-  "status": "publish_error",
-  "slot": "2026-12-01T08:00:00+00:00",
+  "status": "approved",
+  "slot": "2026-12-06T21:00:00+00:00",
   "credit": "Zynxize",
   "category": "creator",
   "media": "media/edits/C8.mp4",
   "media_x": "media/edits/C8_x.mp4",
-  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/C8.mp4",
-  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/C8_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_C8.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_C8_x.mp4",
   "hook": "Helping this npc in gta 6 was a massive mistake",
   "captions": {
     "x": "Zynxize found the most dramatic NPC in the entire game. 💀\n\n🎥 Zynxize on YouTube",
@@ -60,17 +60,6 @@
   "notes": "quality 8/10. A player helps an NPC out of a burning car only for the NPC to complain about the pain and curse. From Zynxize: https://youtu.be/3YETsdE8p1M?t=949 (found by search). Change the on-screen hook with: hook C8: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCIciwR-CmXsaunrGw2DBjhA",
   "auto_approved": true,
-  "publish_platforms": [
-    "tiktok",
-    "instagram"
-  ],
-  "buffer": {
-    "tiktok": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    },
-    "instagram": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    }
-  },
+  "buffer": {},
   "x_status": "pending"
 }

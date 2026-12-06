@@ -6,14 +6,14 @@
     "youtube",
     "instagram"
   ],
-  "status": "publish_error",
-  "slot": "2026-12-01T07:00:00+00:00",
+  "status": "approved",
+  "slot": "2026-12-06T20:00:00+00:00",
   "credit": "Red Arcade",
   "category": "creator",
   "media": "media/edits/C7.mp4",
   "media_x": "media/edits/C7_x.mp4",
-  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/C7.mp4",
-  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-30/C7_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_C7.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_C7_x.mp4",
   "hook": "NPCs in GTA 6 have zero survival instinct",
   "captions": {
     "x": "This clip by Red Arcade proves GTA 6 chaos is unmatched. 🚂\n\n🎥 Red Arcade on YouTube",
@@ -70,17 +70,6 @@
   "notes": "quality 8/10. A GTA 6 player gets run over by a train while trying to get into a car. From Red Arcade: https://youtu.be/mewsIHj4xmw?t=614 (found by search). Change the on-screen hook with: hook C7: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCHZZo1h1cI1vg4I9g2RqOUQ",
   "auto_approved": true,
-  "publish_platforms": [
-    "tiktok",
-    "instagram"
-  ],
-  "buffer": {
-    "tiktok": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    },
-    "instagram": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    }
-  },
+  "buffer": {},
   "x_status": "pending"
 }

@@ -6,14 +6,14 @@
     "youtube",
     "instagram"
   ],
-  "status": "publish_error",
-  "slot": "2026-12-02T10:00:00+00:00",
+  "status": "approved",
+  "slot": "2026-12-06T19:00:00+00:00",
   "credit": "Arekkz Gaming",
   "category": "guide",
   "media": "media/edits/T24.mp4",
   "media_x": "media/edits/T24_x.mp4",
-  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-27/T24.mp4",
-  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-27/T24_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_T24.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_T24_x.mp4",
   "hook": "The best way to save your money early in GTA 6",
   "captions": {
     "x": "Arekkz Gaming shows us how to keep our hard earned cash safe in the early game. 💰\n⚠️ Mission spoilers\n\n🎥 Arekkz Gaming on YouTube",
@@ -65,17 +65,6 @@
   "notes": "quality 8/10. The narrator explains how to store cash under floorboards in Jason's house to avoid losing it when dying or getting arrested. From Arekkz Gaming: https://youtu.be/OFC1ZVSjB3o?t=120 (found by search). Change the on-screen hook with: hook T24: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UC-zjH-e5XBzMpy_VtwIGRxQ",
   "auto_approved": true,
-  "publish_platforms": [
-    "tiktok",
-    "instagram"
-  ],
-  "buffer": {
-    "tiktok": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    },
-    "instagram": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    }
-  },
+  "buffer": {},
   "x_status": "pending"
 }

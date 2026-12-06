@@ -6,14 +6,14 @@
     "youtube",
     "instagram"
   ],
-  "status": "publish_error",
-  "slot": "2026-12-02T07:00:00+00:00",
+  "status": "approved",
+  "slot": "2026-12-06T18:00:00+00:00",
   "credit": "JorRaptor",
   "category": "guide",
   "media": "media/edits/T21.mp4",
   "media_x": "media/edits/T21_x.mp4",
-  "media_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-27/T21.mp4",
-  "media_x_url": "https://ckuyrxihhvwklrugxsmj.supabase.co/storage/v1/object/public/gta6-clips/2026-11-27/T21_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_T21.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_T21_x.mp4",
   "hook": "You can get free adrenaline from ambulances in GTA 6",
   "captions": {
     "x": "JorRaptor shows how to stock up on adrenaline for free at the hospital. 🚑\n⚠️ Mission spoilers\n\n🎥 JorRaptor on YouTube",
@@ -100,17 +100,6 @@
   "notes": "quality 8/10. A player breaks into an ambulance near a hospital to collect free adrenaline items for both characters. From JorRaptor: https://youtu.be/ZA-bFmyc9vw?t=89 (found by search). Change the on-screen hook with: hook T21: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCzF5oxzeidHOZzy4KK5nxCQ",
   "auto_approved": true,
-  "publish_platforms": [
-    "tiktok",
-    "instagram"
-  ],
-  "buffer": {
-    "tiktok": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    },
-    "instagram": {
-      "error": "InvalidInputError: Invalid post: Video could not be read from its URL."
-    }
-  },
+  "buffer": {},
   "x_status": "pending"
 }

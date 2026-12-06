@@ -1,0 +1,83 @@
+{
+  "id": "T37",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-12-06T13:00:00+01:00",
+  "credit": "GameSpot",
+  "category": "guide",
+  "media": "media/edits/T37.mp4",
+  "media_x": "media/edits/T37_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_T37.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-06_T37_x.mp4",
+  "hook": "GTA 6 actually has a nonlethal combat system",
+  "captions": {
+    "x": "GameSpot breaks down how the injury and hitmarker system works in GTA 6. 🎯\n⚠️ Mission spoilers\n\n🎥 GameSpot on YouTube",
+    "tiktok": "GameSpot breaks down how the injury and hitmarker system works in GTA 6. 🎯\n⚠️ Mission spoilers 🎥 GameSpot on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "GameSpot breaks down how the injury and hitmarker system works in GTA 6. 🎯\n⚠️ Mission spoilers 🎥 GameSpot on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "GameSpot breaks down how the injury and hitmarker system works in GTA 6. 🎯\n⚠️ Mission spoilers\n\n🎥 GameSpot on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A gameplay guide explains the difference between red and yellow hit markers and how players can target limbs for nonlethal takedowns.",
+    "model": "gemini-flash-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 28.2,
+        "end": 30.5,
+        "text": "In GTA 6,"
+      },
+      {
+        "start": 30.5,
+        "end": 32.5,
+        "text": "targeting the head and heart"
+      },
+      {
+        "start": 32.5,
+        "end": 34,
+        "text": "will kill an enemy,"
+      },
+      {
+        "start": 34,
+        "end": 35.8,
+        "text": "while aiming for joints and appendages"
+      },
+      {
+        "start": 35.8,
+        "end": 36.8,
+        "text": "will injure."
+      },
+      {
+        "start": 36.8,
+        "end": 39,
+        "text": "Red hit markers mean your target is dead,"
+      },
+      {
+        "start": 39,
+        "end": 41.3,
+        "text": "and yellow means they are injured."
+      }
+    ],
+    "file": "media/raw/T37_dJDf76QVv70.mp4",
+    "start": 28,
+    "end": 41.5,
+    "credit": "GameSpot",
+    "caption": "How hitmarkers work in GTA 6",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=dJDf76QVv70&t=786s"
+  },
+  "notes": "quality 8/10. A gameplay guide explains the difference between red and yellow hit markers and how players can target limbs for nonlethal takedowns. From GameSpot: https://youtu.be/dJDf76QVv70?t=786 (found by search). Change the on-screen hook with: hook T37: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCbu2SsF-Or3Rsn3NxqODImw",
+  "auto_approved": true
+}

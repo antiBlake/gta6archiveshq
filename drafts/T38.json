@@ -7,7 +7,7 @@
     "instagram"
   ],
   "status": "approved",
-  "slot": "2026-12-07T15:00:00+01:00",
+  "slot": "2026-12-07T16:00:00+00:00",
   "credit": "BennyCentral",
   "category": "guide",
   "media": "media/edits/T38.mp4",
@@ -90,5 +90,8 @@
   },
   "notes": "quality 8/10. BennyCentral explains how to check the cargo value of delivery trucks in GTA 6 to sell them for up to $25,000. From BennyCentral: https://youtu.be/YKsms9reZT0?t=410 (found by search). Change the on-screen hook with: hook T38: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCAOvCl3N0lpjcrvfaVe4zhw",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "instagram"
+  ]
 }

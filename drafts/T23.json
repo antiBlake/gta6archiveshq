@@ -71,5 +71,9 @@
   "channel_url": "https://www.youtube.com/channel/UCI1-J45WXprOQQ_m9pmfW9A",
   "auto_approved": true,
   "buffer": {},
-  "x_status": "pending"
+  "x_status": "pending",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

@@ -1,0 +1,80 @@
+{
+  "id": "S151",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-07T19:00:00+01:00",
+  "credit": "BobbyPoffGaming",
+  "category": "streamer",
+  "media": "media/edits/S151.mp4",
+  "media_x": "media/edits/S151_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-07_S151.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-07_S151_x.mp4",
+  "hook": "BobbyPoffGaming is the worst GTA 6 taxi driver",
+  "captions": {
+    "x": "BobbyPoffGaming trying his best as a taxi driver in GTA 6 🚖\n\n🎥 BobbyPoffGaming on Twitch",
+    "tiktok": "BobbyPoffGaming trying his best as a taxi driver in GTA 6 🚖 🎥 BobbyPoffGaming on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "BobbyPoffGaming trying his best as a taxi driver in GTA 6 🚖 🎥 BobbyPoffGaming on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "BobbyPoffGaming trying his best as a taxi driver in GTA 6 🚖\n\n🎥 BobbyPoffGaming on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "BobbyPoffGaming is playing GTA 6 and crashes his taxi repeatedly into pillars and signs while talking to his passenger.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3,
+        "end": 3.84,
+        "text": "Could we step on it please?"
+      },
+      {
+        "start": 4.14,
+        "end": 5.48,
+        "text": "Yeah, man. Let's go there."
+      },
+      {
+        "start": 10.96,
+        "end": 12.06,
+        "text": "That's on me, man."
+      },
+      {
+        "start": 12.82,
+        "end": 13.56,
+        "text": "Floor it."
+      },
+      {
+        "start": 13.92,
+        "end": 14.68,
+        "text": "Heh. Yeah."
+      }
+    ],
+    "file": "media/raw/tw_SaltyTsundereEelTheThing-zl8mDnAVK09TEi8_.mp4",
+    "start": 3,
+    "end": 17.5,
+    "credit": "twitch.tv/bobbypoffgaming",
+    "caption": "Worst GTA 6 taxi driver",
+    "url": "https://www.twitch.tv/bobbypoffgaming/clip/SaltyTsundereEelTheThing-zl8mDnAVK09TEi8_",
+    "twitch": "bobbypoffgaming",
+    "views": 308,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.3296,
+        "w": 0.1766,
+        "x": 0.0094,
+        "y": 0.4444
+      }
+    }
+  },
+  "notes": "quality 8/10. BobbyPoffGaming is playing GTA 6 and crashes his taxi repeatedly into pillars and signs while talking to his passenger. Source: https://www.twitch.tv/bobbypoffgaming/clip/SaltyTsundereEelTheThing-zl8mDnAVK09TEi8_ (308 views). Change the on-screen hook with: hook S151: NEW TEXT"
+}

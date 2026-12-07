@@ -1,0 +1,59 @@
+{
+  "id": "S150",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-07T18:00:00+01:00",
+  "credit": "DarkViperAU",
+  "category": "streamer",
+  "media": "media/edits/S150.mp4",
+  "media_x": "media/edits/S150_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-07_S150.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-07_S150_x.mp4",
+  "hook": "Sleeping four days in GTA 6 changes the city",
+  "captions": {
+    "x": "DarkViperAU tests the time skip feature in GTA 6. 🕒\n\n🎥 DarkViperAU on Twitch",
+    "tiktok": "DarkViperAU tests the time skip feature in GTA 6. 🕒 🎥 DarkViperAU on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "DarkViperAU tests the time skip feature in GTA 6. 🕒 🎥 DarkViperAU on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "DarkViperAU tests the time skip feature in GTA 6. 🕒\n\n🎥 DarkViperAU on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "DarkViperAU skips four days of sleep in GTA 6 to check out the weather transition over Vice City.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5.46,
+        "end": 6.84,
+        "text": "I'll do four days, just to be sure."
+      },
+      {
+        "start": 12.92,
+        "end": 14.1,
+        "text": "Then I find out doing four days breaks the streak."
+      }
+    ],
+    "file": "media/raw/tw_CoyLachrymoseAdminJebaited-LsU_Xd6kVxfrO8KO.mp4",
+    "start": 0,
+    "end": 17,
+    "credit": "twitch.tv/darkviperau",
+    "caption": "Four days later...",
+    "url": "https://www.twitch.tv/darkviperau/clip/CoyLachrymoseAdminJebaited-LsU_Xd6kVxfrO8KO",
+    "twitch": "darkviperau",
+    "views": 323,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. DarkViperAU skips four days of sleep in GTA 6 to check out the weather transition over Vice City. Source: https://www.twitch.tv/darkviperau/clip/CoyLachrymoseAdminJebaited-LsU_Xd6kVxfrO8KO (323 views). Change the on-screen hook with: hook S150: NEW TEXT"
+}

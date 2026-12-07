@@ -118,3 +118,11 @@
 - Length: 21-35s 10.03× (13), ≤20s 1× (12), >50s 0.75× (7)
 - Best hours (WAT): 14 70.31× (4), 9 1× (4), 8 0.75× (7), 10 0.56× (3), 11 0.5× (3)
 - Top hooks: "Don't waste money on car upgrades in GTA 6 yet" (youtube 8522 views); "GTA 6 horses have the exact same physics as RDR2" (youtube 6084 views); "You can actually take your dog on a jet ski in GTA 6" (youtube 2710 views); "The NPC density on Vice Beach is actually insane" (youtube 1459 views); "This underwater stash in GTA 6 is free money" (youtube 1635 views)
+
+### 2026-12-07 — 34 posts scored
+- Streamers: CaseOh 0.53× (3)
+- Source types: viral 121.38× (3), guide 21.09× (10), streamer 0.23× (21)
+- Hook styles: tip 11.78× (6), statement 0.42× (26)
+- Length: 21-35s 10.03× (13), >50s 0.79× (7), ≤20s 0.52× (13)
+- Best hours (WAT): 14 70.31× (4), 9 1× (4), 8 0.79× (8), 10 0.56× (3), 11 0.5× (3)
+- Top hooks: "Don't waste money on car upgrades in GTA 6 yet" (youtube 8522 views); "GTA 6 horses have the exact same physics as RDR2" (youtube 6143 views); "You can actually take your dog on a jet ski in GTA 6" (youtube 2710 views); "The NPC density on Vice Beach is actually insane" (youtube 1459 views); "This underwater stash in GTA 6 is free money" (youtube 1635 views)

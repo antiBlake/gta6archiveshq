@@ -1,20 +1,24 @@
 {
-  "updated": "2026-12-06T01:36:20.884Z",
-  "posts": 33,
+  "updated": "2026-12-07T01:49:01.960Z",
+  "posts": 34,
   "platforms": {
     "youtube": {
       "median_engagement": 17,
-      "posts": 33
+      "posts": 34
     }
   },
   "streamer": {
     "MissMikkaa": {
       "n": 1,
-      "score": 1.1
+      "score": 1.12
     },
     "DarkViperAU": {
       "n": 1,
-      "score": 0.81
+      "score": 0.84
+    },
+    "sashagrey": {
+      "n": 1,
+      "score": 0.75
     },
     "Ludwig": {
       "n": 1,
@@ -46,7 +50,7 @@
     },
     "vanillamace": {
       "n": 1,
-      "score": 0.91
+      "score": 0.93
     },
     "NickEh30": {
       "n": 1,
@@ -79,8 +83,8 @@
   },
   "source": {
     "streamer": {
-      "n": 20,
-      "score": 0.34
+      "n": 21,
+      "score": 0.23
     },
     "guide": {
       "n": 10,
@@ -93,8 +97,8 @@
   },
   "hookStyle": {
     "statement": {
-      "n": 25,
-      "score": 0.37
+      "n": 26,
+      "score": 0.42
     },
     "setup-payoff": {
       "n": 1,
@@ -102,7 +106,7 @@
     },
     "tip": {
       "n": 6,
-      "score": 11.75
+      "score": 11.78
     },
     "all-caps": {
       "n": 1,
@@ -111,8 +115,8 @@
   },
   "length": {
     "≤20s": {
-      "n": 12,
-      "score": 1
+      "n": 13,
+      "score": 0.52
     },
     "21-35s": {
       "n": 13,
@@ -120,7 +124,7 @@
     },
     ">50s": {
       "n": 7,
-      "score": 0.75
+      "score": 0.79
     },
     "36-50s": {
       "n": 1,
@@ -130,11 +134,11 @@
   "hour": {
     "3": {
       "n": 1,
-      "score": 1.1
+      "score": 1.12
     },
     "8": {
-      "n": 7,
-      "score": 0.75
+      "n": 8,
+      "score": 0.79
     },
     "9": {
       "n": 4,
@@ -162,7 +166,7 @@
     },
     "17": {
       "n": 2,
-      "score": 234.11
+      "score": 235.96
     },
     "18": {
       "n": 2,
@@ -178,7 +182,7 @@
     },
     "21": {
       "n": 1,
-      "score": 5.03
+      "score": 5.04
     }
   },
   "best_hooks": [
@@ -191,8 +195,8 @@
     {
       "hook": "GTA 6 horses have the exact same physics as RDR2",
       "platform": "youtube",
-      "views": 6084,
-      "score": 583.8
+      "views": 6143,
+      "score": 588.4
     },
     {
       "hook": "You can actually take your dog on a jet ski in GTA 6",

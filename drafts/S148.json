@@ -1,0 +1,110 @@
+{
+  "id": "S148",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-07T08:00:00+01:00",
+  "credit": "LuckyChamu",
+  "category": "streamer",
+  "media": "media/edits/S148.mp4",
+  "media_x": "media/edits/S148_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-07_S148.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-07_S148_x.mp4",
+  "hook": "The trunk storage in GTA 6 is actually so useful",
+  "captions": {
+    "x": "LuckyChamu discovers how the new trunk storage system works in GTA 6. 🚗\n\n🎥 LuckyChamu on Twitch",
+    "tiktok": "LuckyChamu discovers how the new trunk storage system works in GTA 6. 🚗 🎥 LuckyChamu on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "LuckyChamu discovers how the new trunk storage system works in GTA 6. 🚗 🎥 LuckyChamu on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "LuckyChamu discovers how the new trunk storage system works in GTA 6. 🚗\n\n🎥 LuckyChamu on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "LuckyChamu explores the new trunk storage mechanic in GTA 6 while interacting with Lucia and checking out the Rydeme app.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1,
+        "text": "No what the"
+      },
+      {
+        "start": 1,
+        "end": 2.2,
+        "text": "What the hell are you doing Jason?"
+      },
+      {
+        "start": 2.2,
+        "end": 3.4,
+        "text": "Oh my God"
+      },
+      {
+        "start": 3.4,
+        "end": 5,
+        "text": "ShowMaster Gamer with a five"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "text": "get the sub over to TikTok Twitch"
+      },
+      {
+        "start": 7,
+        "end": 8.5,
+        "text": "I appreciate the five honey buns"
+      },
+      {
+        "start": 8.5,
+        "end": 10.5,
+        "text": "Oh wait it now says"
+      },
+      {
+        "start": 10.5,
+        "end": 11.5,
+        "text": "we have bags"
+      },
+      {
+        "start": 11.5,
+        "end": 13.5,
+        "text": "Wait Lucia's bags are in here"
+      },
+      {
+        "start": 13.5,
+        "end": 14.5,
+        "text": "as well"
+      },
+      {
+        "start": 14.5,
+        "end": 16,
+        "text": "Bro what is this"
+      }
+    ],
+    "file": "media/raw/tw_AnnoyingSleepyTortoiseCeilingCat-ZkZclA1v04-1FAoC.mp4",
+    "start": 0,
+    "end": 16,
+    "credit": "twitch.tv/luckychamu",
+    "caption": "GTA 6 trunk storage",
+    "url": "https://www.twitch.tv/luckychamu/clip/AnnoyingSleepyTortoiseCeilingCat-ZkZclA1v04-1FAoC",
+    "twitch": "luckychamu",
+    "views": 325,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.25,
+        "w": 0.17,
+        "x": 0.81,
+        "y": 0.19
+      }
+    }
+  },
+  "notes": "quality 7/10. LuckyChamu explores the new trunk storage mechanic in GTA 6 while interacting with Lucia and checking out the Rydeme app. Source: https://www.twitch.tv/luckychamu/clip/AnnoyingSleepyTortoiseCeilingCat-ZkZclA1v04-1FAoC (325 views). Change the on-screen hook with: hook S148: NEW TEXT"
+}

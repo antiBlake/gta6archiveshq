@@ -1,0 +1,85 @@
+{
+  "id": "S149",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-07T09:00:00+01:00",
+  "credit": "hanner",
+  "category": "streamer",
+  "media": "media/edits/S149.mp4",
+  "media_x": "media/edits/S149_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-07_S149.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-07_S149_x.mp4",
+  "hook": "You can eat anywhere in GTA 6 and it is so cursed",
+  "captions": {
+    "x": "hanner found out the hard way that you can eat anywhere in GTA 6. 🥪\n\n🎥 hanner on Twitch",
+    "tiktok": "hanner found out the hard way that you can eat anywhere in GTA 6. 🥪 🎥 hanner on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "hanner found out the hard way that you can eat anywhere in GTA 6. 🥪 🎥 hanner on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "hanner found out the hard way that you can eat anywhere in GTA 6. 🥪\n\n🎥 hanner on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Jason eats a sandwich while standing over a toilet in a public restroom, leading the streamer hanner to joke about what he's eating.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "One last slap stack"
+      },
+      {
+        "start": 1.5,
+        "end": 3,
+        "text": "and some onion rings"
+      },
+      {
+        "start": 8.5,
+        "end": 10.5,
+        "text": "Jason can eat poop in GTA 6"
+      },
+      {
+        "start": 10.5,
+        "end": 11.5,
+        "text": "I just saw it"
+      },
+      {
+        "start": 11.5,
+        "end": 13.5,
+        "text": "Go into the toilet at the Chases"
+      },
+      {
+        "start": 13.5,
+        "end": 15,
+        "text": "and he can completely eat poop"
+      }
+    ],
+    "file": "media/raw/tw_PhilanthropicFunWolfDogFace-XQt8m5Hl6vPMEq9B.mp4",
+    "start": 0,
+    "end": 20,
+    "credit": "twitch.tv/hanner",
+    "caption": "Jason's bathroom lunch",
+    "url": "https://www.twitch.tv/hanner/clip/PhilanthropicFunWolfDogFace-XQt8m5Hl6vPMEq9B",
+    "twitch": "hanner",
+    "views": 311,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.454,
+        "w": 0.198,
+        "x": 0.005,
+        "y": 0.207
+      }
+    }
+  },
+  "notes": "quality 8/10. Jason eats a sandwich while standing over a toilet in a public restroom, leading the streamer hanner to joke about what he's eating. Source: https://www.twitch.tv/hanner/clip/PhilanthropicFunWolfDogFace-XQt8m5Hl6vPMEq9B (311 views). Change the on-screen hook with: hook S149: NEW TEXT"
+}

@@ -7,7 +7,7 @@
     "instagram"
   ],
   "status": "approved",
-  "slot": "2026-12-07T11:00:00+00:00",
+  "slot": "2026-12-07T13:00:00+00:00",
   "credit": "Zynxize",
   "category": "creator",
   "media": "media/edits/C8.mp4",
@@ -61,5 +61,8 @@
   "channel_url": "https://www.youtube.com/channel/UCIciwR-CmXsaunrGw2DBjhA",
   "auto_approved": true,
   "buffer": {},
-  "x_status": "pending"
+  "x_status": "pending",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

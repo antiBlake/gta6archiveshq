@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-07T08:00:00+01:00",
+  "slot": "2026-12-07T09:00:00+00:00",
   "credit": "LuckyChamu",
   "category": "streamer",
   "media": "media/edits/S148.mp4",
@@ -106,5 +106,8 @@
       }
     }
   },
-  "notes": "quality 7/10. LuckyChamu explores the new trunk storage mechanic in GTA 6 while interacting with Lucia and checking out the Rydeme app. Source: https://www.twitch.tv/luckychamu/clip/AnnoyingSleepyTortoiseCeilingCat-ZkZclA1v04-1FAoC (325 views). Change the on-screen hook with: hook S148: NEW TEXT"
+  "notes": "quality 7/10. LuckyChamu explores the new trunk storage mechanic in GTA 6 while interacting with Lucia and checking out the Rydeme app. Source: https://www.twitch.tv/luckychamu/clip/AnnoyingSleepyTortoiseCeilingCat-ZkZclA1v04-1FAoC (325 views). Change the on-screen hook with: hook S148: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

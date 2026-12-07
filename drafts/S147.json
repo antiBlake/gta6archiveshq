@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-07T10:00:00+00:00",
+  "slot": "2026-12-07T12:00:00+00:00",
   "credit": "Bigpuffer",
   "category": "streamer",
   "media": "media/edits/S147.mp4",
@@ -61,5 +61,8 @@
       }
     }
   },
-  "notes": "quality 7/10. Bigpuffer shoots a rocket at a person on a scooter and jokingly claims they survived the massive explosion. Source: https://www.twitch.tv/bigpuffer/clip/PerfectObliviousMoonBlargNaut-dVd1xf59IaZRB0ys (374 views). Change the on-screen hook with: hook S147: NEW TEXT"
+  "notes": "quality 7/10. Bigpuffer shoots a rocket at a person on a scooter and jokingly claims they survived the massive explosion. Source: https://www.twitch.tv/bigpuffer/clip/PerfectObliviousMoonBlargNaut-dVd1xf59IaZRB0ys (374 views). Change the on-screen hook with: hook S147: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

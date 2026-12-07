@@ -7,7 +7,7 @@
     "instagram"
   ],
   "status": "approved",
-  "slot": "2026-12-07T09:00:00+00:00",
+  "slot": "2026-12-07T10:00:00+00:00",
   "credit": "Red Arcade",
   "category": "creator",
   "media": "media/edits/C7.mp4",
@@ -71,5 +71,8 @@
   "channel_url": "https://www.youtube.com/channel/UCHZZo1h1cI1vg4I9g2RqOUQ",
   "auto_approved": true,
   "buffer": {},
-  "x_status": "pending"
+  "x_status": "pending",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

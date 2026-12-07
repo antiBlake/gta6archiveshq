@@ -6,8 +6,8 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
-  "slot": "2026-12-07T07:00:00+00:00",
+  "status": "published_buffer",
+  "slot": "2026-12-07T08:00:00+00:00",
   "credit": "JorRaptor",
   "category": "guide",
   "media": "media/edits/T21.mp4",
@@ -100,6 +100,30 @@
   "notes": "quality 8/10. A player breaks into an ambulance near a hospital to collect free adrenaline items for both characters. From JorRaptor: https://youtu.be/ZA-bFmyc9vw?t=89 (found by search). Change the on-screen hook with: hook T21: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCzF5oxzeidHOZzy4KK5nxCQ",
   "auto_approved": true,
-  "buffer": {},
-  "x_status": "pending"
+  "buffer": {
+    "tiktok": {
+      "id": "6b15f88f68318216fabbf1cc",
+      "status": "scheduled",
+      "dueAt": "2026-12-07T08:00:00.000Z",
+      "mode": "at"
+    },
+    "youtube": {
+      "direct": true,
+      "videoId": "HQw0NenVcjg",
+      "url": "https://www.youtube.com/shorts/HQw0NenVcjg",
+      "dueAt": "2026-12-07T08:00:00.000Z"
+    },
+    "instagram": {
+      "id": "6b15f89216d4a81b5a020098",
+      "status": "scheduled",
+      "dueAt": "2026-12-07T08:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending",
+  "publish_platforms": [
+    "tiktok",
+    "youtube",
+    "instagram"
+  ]
 }

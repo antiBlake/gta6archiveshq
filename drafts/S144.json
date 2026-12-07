@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-07T07:00:00+00:00",
   "credit": "Shylily",
@@ -70,5 +70,24 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. Shylily gets instantly arrested by an NPC in GTA 6 and bursts out laughing in disbelief. Source: https://www.twitch.tv/shylily/clip/ImpossibleFamousLasagnaPMSTwin-fJVBgEqpJvTcFEtJ (315 views). Change the on-screen hook with: hook S144: NEW TEXT"
+  "notes": "quality 8/10. Shylily gets instantly arrested by an NPC in GTA 6 and bursts out laughing in disbelief. Source: https://www.twitch.tv/shylily/clip/ImpossibleFamousLasagnaPMSTwin-fJVBgEqpJvTcFEtJ (315 views). Change the on-screen hook with: hook S144: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b15f89316d4a81b5a02010b",
+      "status": "scheduled",
+      "dueAt": "2026-12-07T07:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b15f894e154bdb5d43353be",
+      "status": "scheduled",
+      "dueAt": "2026-12-07T07:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

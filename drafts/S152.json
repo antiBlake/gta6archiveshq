@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-07T20:00:00+01:00",
+  "slot": "2026-12-07T20:00:00+00:00",
   "credit": "nyanners",
   "category": "streamer",
   "media": "media/edits/S152.mp4",
@@ -55,5 +55,8 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. Streamer nyanners accidentally falls off a water tower in GTA 6 and dies, leading to a hilarious reaction. Source: https://www.twitch.tv/nyanners/clip/QuaintTolerantThymeDancingBaby-hHyuHRpGcXazJ45s (300 views). Change the on-screen hook with: hook S152: NEW TEXT"
+  "notes": "quality 8/10. Streamer nyanners accidentally falls off a water tower in GTA 6 and dies, leading to a hilarious reaction. Source: https://www.twitch.tv/nyanners/clip/QuaintTolerantThymeDancingBaby-hHyuHRpGcXazJ45s (300 views). Change the on-screen hook with: hook S152: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

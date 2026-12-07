@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-07T18:00:00+01:00",
+  "slot": "2026-12-07T18:00:00+00:00",
   "credit": "DarkViperAU",
   "category": "streamer",
   "media": "media/edits/S150.mp4",
@@ -55,5 +55,8 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. DarkViperAU skips four days of sleep in GTA 6 to check out the weather transition over Vice City. Source: https://www.twitch.tv/darkviperau/clip/CoyLachrymoseAdminJebaited-LsU_Xd6kVxfrO8KO (323 views). Change the on-screen hook with: hook S150: NEW TEXT"
+  "notes": "quality 8/10. DarkViperAU skips four days of sleep in GTA 6 to check out the weather transition over Vice City. Source: https://www.twitch.tv/darkviperau/clip/CoyLachrymoseAdminJebaited-LsU_Xd6kVxfrO8KO (323 views). Change the on-screen hook with: hook S150: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-07T19:00:00+01:00",
+  "slot": "2026-12-07T19:00:00+00:00",
   "credit": "BobbyPoffGaming",
   "category": "streamer",
   "media": "media/edits/S151.mp4",
@@ -76,5 +76,8 @@
       }
     }
   },
-  "notes": "quality 8/10. BobbyPoffGaming is playing GTA 6 and crashes his taxi repeatedly into pillars and signs while talking to his passenger. Source: https://www.twitch.tv/bobbypoffgaming/clip/SaltyTsundereEelTheThing-zl8mDnAVK09TEi8_ (308 views). Change the on-screen hook with: hook S151: NEW TEXT"
+  "notes": "quality 8/10. BobbyPoffGaming is playing GTA 6 and crashes his taxi repeatedly into pillars and signs while talking to his passenger. Source: https://www.twitch.tv/bobbypoffgaming/clip/SaltyTsundereEelTheThing-zl8mDnAVK09TEi8_ (308 views). Change the on-screen hook with: hook S151: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

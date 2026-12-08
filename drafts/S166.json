@@ -1,0 +1,65 @@
+{
+  "id": "S166",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T21:00:00+01:00",
+  "credit": "ryaah",
+  "category": "streamer",
+  "media": "media/edits/S166.mp4",
+  "media_x": "media/edits/S166_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S166.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S166_x.mp4",
+  "hook": "The GTA 6 wildlife is actually terrifying at night",
+  "captions": {
+    "x": "The wildlife in this game is no joke. ryaah got the fright of her life 🐊\n\n🎥 ryaah on Twitch",
+    "tiktok": "The wildlife in this game is no joke. ryaah got the fright of her life 🐊 🎥 ryaah on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "The wildlife in this game is no joke. ryaah got the fright of her life 🐊 🎥 ryaah on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "The wildlife in this game is no joke. ryaah got the fright of her life 🐊\n\n🎥 ryaah on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 9,
+    "confidence": 1,
+    "reasons": [],
+    "what": "A streamer gets jump-scared by an alligator while walking along the beach at night in GTA 6.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5.4,
+        "end": 7.4,
+        "text": "Oh my god that actually scared the"
+      },
+      {
+        "start": 7.4,
+        "end": 9,
+        "text": "s*** out of me!"
+      }
+    ],
+    "file": "media/raw/tw_DarkViscousGorillaTwitchRPG-oHfjqJ8hPO0-Hdi9.mp4",
+    "start": 0,
+    "end": 9,
+    "credit": "twitch.tv/ryaah",
+    "caption": "Wait for the jumpscare",
+    "url": "https://www.twitch.tv/ryaah/clip/DarkViscousGorillaTwitchRPG-oHfjqJ8hPO0-Hdi9",
+    "twitch": "ryaah",
+    "views": 300,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.26,
+        "w": 0.17,
+        "x": 0.015,
+        "y": 0.45
+      }
+    }
+  },
+  "notes": "quality 9/10. A streamer gets jump-scared by an alligator while walking along the beach at night in GTA 6. Source: https://www.twitch.tv/ryaah/clip/DarkViscousGorillaTwitchRPG-oHfjqJ8hPO0-Hdi9 (300 views). Change the on-screen hook with: hook S166: NEW TEXT"
+}

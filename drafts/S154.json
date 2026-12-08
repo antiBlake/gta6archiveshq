@@ -1,0 +1,75 @@
+{
+  "id": "S154",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T09:00:00+01:00",
+  "credit": "GoddessTota",
+  "category": "streamer",
+  "media": "media/edits/S154.mp4",
+  "media_x": "media/edits/S154_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S154.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S154_x.mp4",
+  "hook": "The traffic in GTA 6 is actually a nightmare",
+  "captions": {
+    "x": "GoddessTota is navigating the busy streets of Vice City in her beat up truck 🚗\n\n🎥 GoddessTota on Twitch",
+    "tiktok": "GoddessTota is navigating the busy streets of Vice City in her beat up truck 🚗 🎥 GoddessTota on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "GoddessTota is navigating the busy streets of Vice City in her beat up truck 🚗 🎥 GoddessTota on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "GoddessTota is navigating the busy streets of Vice City in her beat up truck 🚗\n\n🎥 GoddessTota on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 6,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "GoddessTota drives a heavily damaged pickup truck through the busy streets of Vice City while commenting on the traffic.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 10.8,
+        "end": 12,
+        "text": "Excuse you!"
+      },
+      {
+        "start": 18.5,
+        "end": 20,
+        "text": "We in town"
+      },
+      {
+        "start": 22.5,
+        "end": 24.2,
+        "text": "Whoa, whoa, whoa, s***"
+      },
+      {
+        "start": 24.2,
+        "end": 25.5,
+        "text": "We're almost there"
+      }
+    ],
+    "file": "media/raw/tw_VibrantSeductiveToadSSSsss-GOr_8u1Lbdtdp69Y.mp4",
+    "start": 10.5,
+    "end": 26,
+    "credit": "twitch.tv/goddesstota",
+    "caption": "Vice City traffic is no joke",
+    "url": "https://www.twitch.tv/goddesstota/clip/VibrantSeductiveToadSSSsss-GOr_8u1Lbdtdp69Y",
+    "twitch": "goddesstota",
+    "views": 511,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.315,
+        "w": 0.198,
+        "x": 0.016,
+        "y": 0.019
+      }
+    }
+  },
+  "notes": "quality 6/10. GoddessTota drives a heavily damaged pickup truck through the busy streets of Vice City while commenting on the traffic. Source: https://www.twitch.tv/goddesstota/clip/VibrantSeductiveToadSSSsss-GOr_8u1Lbdtdp69Y (511 views). Change the on-screen hook with: hook S154: NEW TEXT"
+}

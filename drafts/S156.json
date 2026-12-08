@@ -1,0 +1,120 @@
+{
+  "id": "S156",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T11:00:00+01:00",
+  "credit": "ashswag",
+  "category": "streamer",
+  "media": "media/edits/S156.mp4",
+  "media_x": "media/edits/S156_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S156.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S156_x.mp4",
+  "hook": "This GTA 6 robbery went wrong instantly",
+  "captions": {
+    "x": "Ashswag got caught completely off guard by this NPC. 💀\n\n🎥 ashswag on Twitch",
+    "tiktok": "Ashswag got caught completely off guard by this NPC. 💀 🎥 ashswag on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Ashswag got caught completely off guard by this NPC. 💀 🎥 ashswag on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Ashswag got caught completely off guard by this NPC. 💀\n\n🎥 ashswag on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Streamer ashswag plays a bank robbery mission in GTA 6 where an NPC tries to grab the character and gets knocked down.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3,
+        "end": 5.1,
+        "text": "This is a stick-up!"
+      },
+      {
+        "start": 5.1,
+        "end": 7.5,
+        "text": "Damn it! This is a stick-up!"
+      },
+      {
+        "start": 7.5,
+        "end": 9.9,
+        "text": "Look, I don't wanna hurt anybody!"
+      },
+      {
+        "start": 9.9,
+        "end": 11.7,
+        "text": "I just need money quick!"
+      },
+      {
+        "start": 11.7,
+        "end": 13.9,
+        "text": "Cash on the counter right f***ing now!"
+      },
+      {
+        "start": 13.9,
+        "end": 15.6,
+        "text": "Come on! Hurry the f*** up!"
+      },
+      {
+        "start": 15.6,
+        "end": 17.5,
+        "text": "Come on! That's it!"
+      },
+      {
+        "start": 17.5,
+        "end": 19.3,
+        "text": "Take it, that's all there is."
+      },
+      {
+        "start": 19.3,
+        "end": 22.1,
+        "text": "Oh yeah. This better be all of it."
+      },
+      {
+        "start": 23.3,
+        "end": 24.8,
+        "text": "I f***ing got her!"
+      },
+      {
+        "start": 25.4,
+        "end": 27.8,
+        "text": "Get the f*** off me! Argh! What the f***?"
+      },
+      {
+        "start": 29.8,
+        "end": 32.1,
+        "text": "Lucia become human."
+      },
+      {
+        "start": 32.1,
+        "end": 35.8,
+        "text": "Oh yeah. Chat, if you want Lucia, you're gonna have to fight me."
+      }
+    ],
+    "file": "media/raw/tw_PoliteGoldenVanillaTheRinger-_OR0jZCbK2xXoDh9.mp4",
+    "start": 3,
+    "end": 25,
+    "credit": "twitch.tv/ashswag",
+    "caption": "Robbery gone wrong",
+    "url": "https://www.twitch.tv/ashswag/clip/PoliteGoldenVanillaTheRinger-_OR0jZCbK2xXoDh9",
+    "twitch": "ashswag",
+    "views": 309,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.282,
+        "w": 0.162,
+        "x": 0.052,
+        "y": 0.187
+      }
+    }
+  },
+  "notes": "quality 8/10. Streamer ashswag plays a bank robbery mission in GTA 6 where an NPC tries to grab the character and gets knocked down. Source: https://www.twitch.tv/ashswag/clip/PoliteGoldenVanillaTheRinger-_OR0jZCbK2xXoDh9 (309 views). Change the on-screen hook with: hook S156: NEW TEXT"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "S155",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T10:00:00+01:00",
+  "credit": "Samwitch",
+  "category": "streamer",
+  "media": "media/edits/S155.mp4",
+  "media_x": "media/edits/S155_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S155.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S155_x.mp4",
+  "hook": "Jason is not built for these street fights",
+  "captions": {
+    "x": "Samwitch reacts to the funniest NPC fight in GTA 6 💀\n\n🎥 Samwitch on Twitch",
+    "tiktok": "Samwitch reacts to the funniest NPC fight in GTA 6 💀 🎥 Samwitch on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Samwitch reacts to the funniest NPC fight in GTA 6 💀 🎥 Samwitch on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Samwitch reacts to the funniest NPC fight in GTA 6 💀\n\n🎥 Samwitch on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Samwitch watches as Jason gets into a fistfight by the pool during a photoshoot in GTA 6.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 21,
+        "end": 22.4,
+        "text": "What? Rodney, nothing happened!"
+      },
+      {
+        "start": 22.4,
+        "end": 24.3,
+        "text": "Get off! Rodney!"
+      },
+      {
+        "start": 24.5,
+        "end": 27.2,
+        "text": "Oh, stop! Don't! Oh hey, hands up!"
+      },
+      {
+        "start": 27.2,
+        "end": 30,
+        "text": "Sorry. I didn't want... I have a girlfriend too."
+      },
+      {
+        "start": 30,
+        "end": 31.8,
+        "text": "I have a girlfriend too! She's pretty."
+      },
+      {
+        "start": 31.8,
+        "end": 33.7,
+        "text": "Maybe our girlfriends could hang out."
+      },
+      {
+        "start": 33.7,
+        "end": 36.3,
+        "text": "And then maybe we could... Stay away from my wife!"
+      },
+      {
+        "start": 36.3,
+        "end": 39,
+        "text": "I would! I... I'm trying. Punch him."
+      },
+      {
+        "start": 39,
+        "end": 40,
+        "text": "Okay, I don't wanna fight you."
+      }
+    ],
+    "file": "media/raw/tw_MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0.mp4",
+    "start": 21,
+    "end": 40,
+    "credit": "twitch.tv/samwitch",
+    "caption": "Bro couldn't handle the heat",
+    "url": "https://www.twitch.tv/samwitch/clip/MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0",
+    "twitch": "samwitch",
+    "views": 320,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.3556,
+        "w": 0.1984,
+        "x": 0.7781,
+        "y": 0.237
+      }
+    }
+  },
+  "notes": "quality 8/10. Samwitch watches as Jason gets into a fistfight by the pool during a photoshoot in GTA 6. Source: https://www.twitch.tv/samwitch/clip/MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0 (320 views). Change the on-screen hook with: hook S155: NEW TEXT"
+}

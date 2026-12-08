@@ -1,0 +1,75 @@
+{
+  "id": "S162",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T17:00:00+01:00",
+  "credit": "Aryssa614",
+  "category": "streamer",
+  "media": "media/edits/S162.mp4",
+  "media_x": "media/edits/S162_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S162.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S162_x.mp4",
+  "hook": "The GTA 6 police are actually no joke",
+  "captions": {
+    "x": "Aryssa614 found out the hard way that the police in Vice City don't mess around. 🚔\n\n🎥 Aryssa614 on Twitch",
+    "tiktok": "Aryssa614 found out the hard way that the police in Vice City don't mess around. 🚔 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Aryssa614 found out the hard way that the police in Vice City don't mess around. 🚔 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Aryssa614 found out the hard way that the police in Vice City don't mess around. 🚔\n\n🎥 Aryssa614 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "The streamer Aryssa614 tries to pick up Jason in a pink sports car during a police shootout, but he is shot and killed by the officers.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1.1,
+        "end": 2.5,
+        "text": "Get in the car Jason"
+      },
+      {
+        "start": 2.5,
+        "end": 4,
+        "text": "Come on, come on, come on"
+      },
+      {
+        "start": 11.2,
+        "end": 13.5,
+        "text": "I think my Jason just died"
+      },
+      {
+        "start": 14.2,
+        "end": 15.5,
+        "text": "Yeah"
+      }
+    ],
+    "file": "media/raw/tw_ZanyColdbloodedSushiPoooound-oxmKsQPNGlPVlLiG.mp4",
+    "start": 0,
+    "end": 16,
+    "credit": "twitch.tv/aryssa614",
+    "caption": "Jason had one job",
+    "url": "https://www.twitch.tv/aryssa614/clip/ZanyColdbloodedSushiPoooound-oxmKsQPNGlPVlLiG",
+    "twitch": "aryssa614",
+    "views": 356,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.6,
+        "w": 0.25,
+        "x": 0,
+        "y": 0.2
+      }
+    }
+  },
+  "notes": "quality 7/10. The streamer Aryssa614 tries to pick up Jason in a pink sports car during a police shootout, but he is shot and killed by the officers. Source: https://www.twitch.tv/aryssa614/clip/ZanyColdbloodedSushiPoooound-oxmKsQPNGlPVlLiG (356 views). Change the on-screen hook with: hook S162: NEW TEXT"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "S165",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T20:00:00+01:00",
+  "credit": "Vinesauce",
+  "category": "streamer",
+  "media": "media/edits/S165.mp4",
+  "media_x": "media/edits/S165_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S165.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S165_x.mp4",
+  "hook": "The random encounters in GTA 6 are getting dark",
+  "captions": {
+    "x": "Vinesauce finds a disturbing scene in the Leonida swamps. 🐊\n\n🎥 Vinesauce on Twitch",
+    "tiktok": "Vinesauce finds a disturbing scene in the Leonida swamps. 🐊 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Vinesauce finds a disturbing scene in the Leonida swamps. 🐊 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Vinesauce finds a disturbing scene in the Leonida swamps. 🐊\n\n🎥 Vinesauce on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.7,
+    "reasons": [],
+    "what": "Vinesauce discovers a body hanging from a tree while exploring the Leonida swamps on an airboat.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5.1,
+        "end": 6.5,
+        "text": "Oh, a jet ski."
+      },
+      {
+        "start": 7.7,
+        "end": 8.5,
+        "text": "Oh."
+      },
+      {
+        "start": 9.1,
+        "end": 11.3,
+        "text": "What the f*** happened here?"
+      }
+    ],
+    "file": "media/raw/tw_RelentlessBigStingrayHumbleLife-DC-1gf67ApKsgbN2.mp4",
+    "start": 4,
+    "end": 13,
+    "credit": "twitch.tv/vinesauce",
+    "caption": "Leonida is a scary place",
+    "url": "https://www.twitch.tv/vinesauce/clip/RelentlessBigStingrayHumbleLife-DC-1gf67ApKsgbN2",
+    "twitch": "vinesauce",
+    "views": 334,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.18,
+        "w": 0.16,
+        "x": 0.01,
+        "y": 0.54
+      }
+    }
+  },
+  "notes": "quality 8/10. Vinesauce discovers a body hanging from a tree while exploring the Leonida swamps on an airboat. Source: https://www.twitch.tv/vinesauce/clip/RelentlessBigStingrayHumbleLife-DC-1gf67ApKsgbN2 (334 views). Change the on-screen hook with: hook S165: NEW TEXT"
+}

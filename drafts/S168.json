@@ -1,0 +1,65 @@
+{
+  "id": "S168",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T23:00:00+01:00",
+  "credit": "Maisterious",
+  "category": "streamer",
+  "media": "media/edits/S168.mp4",
+  "media_x": "media/edits/S168_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S168.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S168_x.mp4",
+  "hook": "Maisterious learned a hard lesson about driving in Vice City",
+  "captions": {
+    "x": "Maisterious didn't even see it coming. Vice City is a dangerous place 💥\n\n🎥 Maisterious on Twitch",
+    "tiktok": "Maisterious didn't even see it coming. Vice City is a dangerous place 💥 🎥 Maisterious on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Maisterious didn't even see it coming. Vice City is a dangerous place 💥 🎥 Maisterious on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Maisterious didn't even see it coming. Vice City is a dangerous place 💥\n\n🎥 Maisterious on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "Maisterious is driving a truck when it suddenly explodes from police fire, leading to a \"Wasted\" screen.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.8,
+        "text": "Why are people shooting at me?"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "text": "Are you actually kidding me right now?"
+      }
+    ],
+    "file": "media/raw/tw_VibrantZealousOstrichCoolCat-cri9hkqRi-5Q6zKz.mp4",
+    "start": 0,
+    "end": 9,
+    "credit": "twitch.tv/maisterious",
+    "caption": "That escalated quickly",
+    "url": "https://www.twitch.tv/maisterious/clip/VibrantZealousOstrichCoolCat-cri9hkqRi-5Q6zKz",
+    "twitch": "maisterious",
+    "views": 301,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.35,
+        "w": 0.19,
+        "x": 0.77,
+        "y": 0.12
+      }
+    }
+  },
+  "notes": "quality 8/10. Maisterious is driving a truck when it suddenly explodes from police fire, leading to a \"Wasted\" screen. Source: https://www.twitch.tv/maisterious/clip/VibrantZealousOstrichCoolCat-cri9hkqRi-5Q6zKz (301 views). Change the on-screen hook with: hook S168: NEW TEXT"
+}

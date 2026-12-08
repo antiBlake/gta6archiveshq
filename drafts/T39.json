@@ -1,0 +1,123 @@
+{
+  "id": "T39",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-12-08T23:00:00+01:00",
+  "credit": "TheThirdMeteorite",
+  "category": "guide",
+  "media": "media/edits/T39.mp4",
+  "media_x": "media/edits/T39_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_T39.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_T39_x.mp4",
+  "hook": "This hidden GTA 6 caravan has two rare pistols",
+  "captions": {
+    "x": "TheThirdMeteorite found a hidden caravan with some legendary loot. You need to visit this spot early on! 🔫\n⚠️ Mission spoilers\n\n🎥 TheThirdMeteorite on YouTube",
+    "tiktok": "TheThirdMeteorite found a hidden caravan with some legendary loot. You need to visit this spot early on! 🔫\n⚠️ Mission spoilers 🎥 TheThirdMeteorite on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "TheThirdMeteorite found a hidden caravan with some legendary loot. You need to visit this spot early on! 🔫\n⚠️ Mission spoilers 🎥 TheThirdMeteorite on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "TheThirdMeteorite found a hidden caravan with some legendary loot. You need to visit this spot early on! 🔫\n⚠️ Mission spoilers\n\n🎥 TheThirdMeteorite on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "The player discovers a hidden caravan in East Lummox County containing a safe with cash and a legendary pistol.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 24,
+        "end": 26,
+        "text": "Starting at the very northern tip"
+      },
+      {
+        "start": 26,
+        "end": 28,
+        "text": "of the map in"
+      },
+      {
+        "start": 28,
+        "end": 30,
+        "text": "East Lummox County"
+      },
+      {
+        "start": 30,
+        "end": 32,
+        "text": "where you can come across"
+      },
+      {
+        "start": 32,
+        "end": 34,
+        "text": "a seemingly unsuspecting caravan"
+      },
+      {
+        "start": 34,
+        "end": 36,
+        "text": "on the side of the road."
+      },
+      {
+        "start": 36,
+        "end": 38,
+        "text": "Simply walk inside where you'll"
+      },
+      {
+        "start": 38,
+        "end": 40,
+        "text": "be immediately met with a safe."
+      },
+      {
+        "start": 40,
+        "end": 42,
+        "text": "And this is a simple safe"
+      },
+      {
+        "start": 42,
+        "end": 44,
+        "text": "that can be broken into"
+      },
+      {
+        "start": 44,
+        "end": 46,
+        "text": "without a combination."
+      },
+      {
+        "start": 46,
+        "end": 48,
+        "text": "Inside you'll find cash"
+      },
+      {
+        "start": 48,
+        "end": 50,
+        "text": "and a rare collectible card."
+      },
+      {
+        "start": 50,
+        "end": 51.5,
+        "text": "But upon further inspection"
+      },
+      {
+        "start": 51.5,
+        "end": 53,
+        "text": "you'll find the legendary pistol"
+      }
+    ],
+    "file": "media/raw/T39_B6RyC77bQ5s.mp4",
+    "start": 24,
+    "end": 53,
+    "credit": "TheThirdMeteorite",
+    "caption": "Hidden legendary pistols",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=B6RyC77bQ5s&t=47s"
+  },
+  "notes": "quality 8/10. The player discovers a hidden caravan in East Lummox County containing a safe with cash and a legendary pistol. From TheThirdMeteorite: https://youtu.be/B6RyC77bQ5s?t=47 (found by search). Change the on-screen hook with: hook T39: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCN4nHDdLKysT1IX9LqFnixg",
+  "auto_approved": true
+}

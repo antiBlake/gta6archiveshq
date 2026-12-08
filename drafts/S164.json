@@ -1,0 +1,90 @@
+{
+  "id": "S164",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T19:00:00+01:00",
+  "credit": "vei",
+  "category": "streamer",
+  "media": "media/edits/S164.mp4",
+  "media_x": "media/edits/S164_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S164.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S164_x.mp4",
+  "hook": "Losing money in GTA 6 is actually painful",
+  "captions": {
+    "x": "Vei learned the hard way that shallow water is still dangerous in GTA 6 💀\n\n🎥 vei on Twitch",
+    "tiktok": "Vei learned the hard way that shallow water is still dangerous in GTA 6 💀 🎥 vei on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Vei learned the hard way that shallow water is still dangerous in GTA 6 💀 🎥 vei on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Vei learned the hard way that shallow water is still dangerous in GTA 6 💀\n\n🎥 vei on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Vei reacts to her character dying in shallow water and losing a significant amount of money in GTA 6.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 2.5,
+        "end": 4.5,
+        "text": "Okay, I didn't think"
+      },
+      {
+        "start": 4.5,
+        "end": 5.5,
+        "text": "it was that shallow."
+      },
+      {
+        "start": 5.5,
+        "end": 7.5,
+        "text": "What the f***?"
+      },
+      {
+        "start": 7.5,
+        "end": 9,
+        "text": "Oh my god."
+      },
+      {
+        "start": 12.5,
+        "end": 14,
+        "text": "No! No! No!"
+      },
+      {
+        "start": 14,
+        "end": 15.5,
+        "text": "No! My money!"
+      },
+      {
+        "start": 15.5,
+        "end": 17,
+        "text": "Was I carrying money?"
+      }
+    ],
+    "file": "media/raw/tw_ExuberantObservantHerringPMSTwin-oqn1xGhTG1T0DMEn.mp4",
+    "start": 0,
+    "end": 17,
+    "credit": "twitch.tv/vei",
+    "caption": "She lost all her money",
+    "url": "https://www.twitch.tv/vei/clip/ExuberantObservantHerringPMSTwin-oqn1xGhTG1T0DMEn",
+    "twitch": "vei",
+    "views": 365,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.48,
+        "w": 0.22,
+        "x": 0.78,
+        "y": 0.52
+      }
+    }
+  },
+  "notes": "quality 7/10. Vei reacts to her character dying in shallow water and losing a significant amount of money in GTA 6. Source: https://www.twitch.tv/vei/clip/ExuberantObservantHerringPMSTwin-oqn1xGhTG1T0DMEn (365 views). Change the on-screen hook with: hook S164: NEW TEXT"
+}

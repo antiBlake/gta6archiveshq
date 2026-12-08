@@ -96,5 +96,9 @@
       }
     }
   },
-  "notes": "quality 8/10. Samwitch watches as Jason gets into a fistfight by the pool during a photoshoot in GTA 6. Source: https://www.twitch.tv/samwitch/clip/MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0 (320 views). Change the on-screen hook with: hook S155: NEW TEXT"
+  "notes": "quality 8/10. Samwitch watches as Jason gets into a fistfight by the pool during a photoshoot in GTA 6. Source: https://www.twitch.tv/samwitch/clip/MoralFreezingDragonflyTebowing-NtnekC1-sDSDEeb0 (320 views). Change the on-screen hook with: hook S155: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-07T01:49:01.960Z",
-  "posts": 34,
+  "updated": "2026-12-08T06:43:43.322Z",
+  "posts": 35,
   "platforms": {
     "youtube": {
-      "median_engagement": 17,
-      "posts": 34
+      "median_engagement": 13,
+      "posts": 35
     }
   },
   "streamer": {
     "MissMikkaa": {
       "n": 1,
-      "score": 1.12
+      "score": 1.23
     },
     "DarkViperAU": {
       "n": 1,
-      "score": 0.84
+      "score": 0.87
     },
     "sashagrey": {
       "n": 1,
@@ -22,39 +22,39 @@
     },
     "Ludwig": {
       "n": 1,
-      "score": 19.1
+      "score": 24.75
     },
     "Lacy": {
       "n": 1,
-      "score": 29.13
+      "score": 37.87
     },
     "CaseOh": {
       "n": 3,
-      "score": 0.53
+      "score": 0.54
     },
     "CohhCarnage": {
       "n": 1,
-      "score": 0.78
+      "score": 0.79
     },
     "ohnePixel": {
       "n": 1,
-      "score": 0.78
+      "score": 0.79
     },
     "Kai Cenat": {
       "n": 1,
-      "score": 0.76
+      "score": 0.77
     },
     "HutchMF": {
       "n": 1,
-      "score": 1.03
+      "score": 1.12
     },
     "vanillamace": {
       "n": 1,
-      "score": 0.93
+      "score": 0.98
     },
     "NickEh30": {
       "n": 1,
-      "score": 1
+      "score": 1.08
     },
     "Tminnzy": {
       "n": 1,
@@ -62,7 +62,7 @@
     },
     "Maximilian_DOOD": {
       "n": 2,
-      "score": 1.19
+      "score": 1.37
     },
     "SypherPK": {
       "n": 1,
@@ -70,7 +70,7 @@
     },
     "Vinesauce": {
       "n": 1,
-      "score": 0.82
+      "score": 0.85
     },
     "Joe_Bartolozzi": {
       "n": 1,
@@ -84,69 +84,69 @@
   "source": {
     "streamer": {
       "n": 21,
-      "score": 0.23
+      "score": 0.26
     },
     "guide": {
-      "n": 10,
-      "score": 21.09
+      "n": 11,
+      "score": 17.86
     },
     "viral": {
       "n": 3,
-      "score": 121.38
+      "score": 158.58
     }
   },
   "hookStyle": {
     "statement": {
       "n": 26,
-      "score": 0.42
+      "score": 0.52
     },
     "setup-payoff": {
       "n": 1,
-      "score": 29.13
+      "score": 37.87
     },
     "tip": {
-      "n": 6,
-      "score": 11.78
+      "n": 7,
+      "score": 11.39
     },
     "all-caps": {
       "n": 1,
-      "score": 7.53
+      "score": 9.63
     }
   },
   "length": {
     "≤20s": {
-      "n": 13,
-      "score": 0.52
+      "n": 14,
+      "score": 0.62
     },
     "21-35s": {
       "n": 13,
-      "score": 10.03
+      "score": 13.06
     },
     ">50s": {
       "n": 7,
-      "score": 0.79
+      "score": 0.95
     },
     "36-50s": {
       "n": 1,
-      "score": 8.37
+      "score": 10.71
     }
   },
   "hour": {
     "3": {
       "n": 1,
-      "score": 1.12
+      "score": 1.23
     },
     "8": {
       "n": 8,
-      "score": 0.79
+      "score": 0.94
     },
     "9": {
-      "n": 4,
-      "score": 1
+      "n": 5,
+      "score": 0.71
     },
     "10": {
       "n": 3,
-      "score": 0.56
+      "score": 0.58
     },
     "11": {
       "n": 3,
@@ -154,67 +154,67 @@
     },
     "12": {
       "n": 1,
-      "score": 0.76
+      "score": 0.77
     },
     "14": {
       "n": 4,
-      "score": 70.31
+      "score": 91.81
     },
     "15": {
       "n": 2,
-      "score": 97.31
+      "score": 127.06
     },
     "17": {
       "n": 2,
-      "score": 235.96
+      "score": 309.46
     },
     "18": {
       "n": 2,
-      "score": 12.79
+      "score": 16.54
     },
     "19": {
       "n": 2,
-      "score": 46.13
+      "score": 60.2
     },
     "20": {
       "n": 1,
-      "score": 27.63
+      "score": 35.9
     },
     "21": {
       "n": 1,
-      "score": 5.04
+      "score": 6.37
     }
   },
   "best_hooks": [
     {
       "hook": "Don't waste money on car upgrades in GTA 6 yet",
       "platform": "youtube",
-      "views": 8522,
-      "score": 618.9
+      "views": 8527,
+      "score": 809.8
     },
     {
       "hook": "GTA 6 horses have the exact same physics as RDR2",
       "platform": "youtube",
-      "views": 6143,
-      "score": 588.4
+      "views": 6178,
+      "score": 772.2
     },
     {
       "hook": "You can actually take your dog on a jet ski in GTA 6",
       "platform": "youtube",
       "views": 2710,
-      "score": 241.8
+      "score": 316.2
     },
     {
       "hook": "The NPC density on Vice Beach is actually insane",
       "platform": "youtube",
       "views": 1459,
-      "score": 122.3
+      "score": 159.9
     },
     {
       "hook": "This underwater stash in GTA 6 is free money",
       "platform": "youtube",
-      "views": 1635,
-      "score": 113.8
+      "views": 1637,
+      "score": 149
     }
   ]
 }

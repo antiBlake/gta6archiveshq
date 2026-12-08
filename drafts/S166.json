@@ -61,5 +61,10 @@
       }
     }
   },
-  "notes": "quality 9/10. A streamer gets jump-scared by an alligator while walking along the beach at night in GTA 6. Source: https://www.twitch.tv/ryaah/clip/DarkViscousGorillaTwitchRPG-oHfjqJ8hPO0-Hdi9 (300 views). Change the on-screen hook with: hook S166: NEW TEXT"
+  "notes": "quality 9/10. A streamer gets jump-scared by an alligator while walking along the beach at night in GTA 6. Source: https://www.twitch.tv/ryaah/clip/DarkViscousGorillaTwitchRPG-oHfjqJ8hPO0-Hdi9 (300 views). Change the on-screen hook with: hook S166: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "youtube",
+    "instagram"
+  ]
 }

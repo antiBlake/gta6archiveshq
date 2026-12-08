@@ -71,5 +71,8 @@
       }
     }
   },
-  "notes": "quality 8/10. Lucia falls from a high billboard onto the concrete road and survives with minimal damage, leaving the streamer confused. Source: https://www.twitch.tv/aryssa614/clip/UnusualEmpathicSandstormCeilingCat-S6UlpQA4sR4l2qS1 (418 views). Change the on-screen hook with: hook S159: NEW TEXT"
+  "notes": "quality 8/10. Lucia falls from a high billboard onto the concrete road and survives with minimal damage, leaving the streamer confused. Source: https://www.twitch.tv/aryssa614/clip/UnusualEmpathicSandstormCeilingCat-S6UlpQA4sR4l2qS1 (418 views). Change the on-screen hook with: hook S159: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

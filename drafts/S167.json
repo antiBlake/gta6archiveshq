@@ -1,0 +1,85 @@
+{
+  "id": "S167",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T22:00:00+01:00",
+  "credit": "parkenharbor",
+  "category": "streamer",
+  "media": "media/edits/S167.mp4",
+  "media_x": "media/edits/S167_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S167.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S167_x.mp4",
+  "hook": "I think I found the clumsiest driver in GTA 6",
+  "captions": {
+    "x": "parkenharbor is struggling to master the art of the electric scooter. 😂\n\n🎥 parkenharbor on Twitch",
+    "tiktok": "parkenharbor is struggling to master the art of the electric scooter. 😂 🎥 parkenharbor on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "parkenharbor is struggling to master the art of the electric scooter. 😂 🎥 parkenharbor on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "parkenharbor is struggling to master the art of the electric scooter. 😂\n\n🎥 parkenharbor on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "The streamer accidentally runs over several pedestrians while riding an electric scooter in GTA 6 and laughs at the chaos.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 30,
+        "end": 31,
+        "text": "Sorry guys!"
+      },
+      {
+        "start": 31,
+        "end": 32.5,
+        "text": "You deranged, yo."
+      },
+      {
+        "start": 32.5,
+        "end": 34,
+        "text": "F*** is wrong with you?"
+      },
+      {
+        "start": 34,
+        "end": 35.5,
+        "text": "F*** you, b****."
+      },
+      {
+        "start": 35.5,
+        "end": 37.5,
+        "text": "That could have been avoided."
+      },
+      {
+        "start": 37.5,
+        "end": 39,
+        "text": "I'm sorry."
+      }
+    ],
+    "file": "media/raw/tw_SecretiveCogentDolphinM4xHeh-B-i7nykG0Ynii47E.mp4",
+    "start": 27,
+    "end": 40,
+    "credit": "twitch.tv/parkenharbor",
+    "caption": "Jason is a menace on this",
+    "url": "https://www.twitch.tv/parkenharbor/clip/SecretiveCogentDolphinM4xHeh-B-i7nykG0Ynii47E",
+    "twitch": "parkenharbor",
+    "views": 333,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.35,
+        "w": 0.16,
+        "x": 0.81,
+        "y": 0.1
+      }
+    }
+  },
+  "notes": "quality 8/10. The streamer accidentally runs over several pedestrians while riding an electric scooter in GTA 6 and laughs at the chaos. Source: https://www.twitch.tv/parkenharbor/clip/SecretiveCogentDolphinM4xHeh-B-i7nykG0Ynii47E (333 views). Change the on-screen hook with: hook S167: NEW TEXT"
+}

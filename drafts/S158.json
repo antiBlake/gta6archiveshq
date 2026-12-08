@@ -1,0 +1,90 @@
+{
+  "id": "S158",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T13:00:00+01:00",
+  "credit": "Aryssa614",
+  "category": "streamer",
+  "media": "media/edits/S158.mp4",
+  "media_x": "media/edits/S158_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S158.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S158_x.mp4",
+  "hook": "The GTA 6 companion AI is actually hilarious",
+  "captions": {
+    "x": "Aryssa614 couldn't believe her eyes when Jason decided to take a shortcut off the ledge. 😂\n\n🎥 Aryssa614 on Twitch",
+    "tiktok": "Aryssa614 couldn't believe her eyes when Jason decided to take a shortcut off the ledge. 😂 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Aryssa614 couldn't believe her eyes when Jason decided to take a shortcut off the ledge. 😂 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Aryssa614 couldn't believe her eyes when Jason decided to take a shortcut off the ledge. 😂\n\n🎥 Aryssa614 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Jason unexpectedly falls off a high metal walkway while Aryssa614 is watching him.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.2,
+        "text": "Where the f*** is..."
+      },
+      {
+        "start": 1.2,
+        "end": 2.2,
+        "text": "What is he doing?"
+      },
+      {
+        "start": 2.2,
+        "end": 4.5,
+        "text": "Just take a look at Jason..."
+      },
+      {
+        "start": 4.5,
+        "end": 5.5,
+        "text": "Oh!"
+      },
+      {
+        "start": 6.5,
+        "end": 7.5,
+        "text": "Wait, wait!"
+      },
+      {
+        "start": 7.5,
+        "end": 8.5,
+        "text": "He fell!"
+      },
+      {
+        "start": 8.5,
+        "end": 9.5,
+        "text": "He fell!"
+      }
+    ],
+    "file": "media/raw/tw_KnottySullenAirGuitarGrammarKing-TRqHhcIfnYq00v1n.mp4",
+    "start": 0,
+    "end": 11,
+    "credit": "twitch.tv/aryssa614",
+    "caption": "Jason what are you doing",
+    "url": "https://www.twitch.tv/aryssa614/clip/KnottySullenAirGuitarGrammarKing-TRqHhcIfnYq00v1n",
+    "twitch": "aryssa614",
+    "views": 506,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.58,
+        "w": 0.22,
+        "x": 0,
+        "y": 0.22
+      }
+    }
+  },
+  "notes": "quality 7/10. Jason unexpectedly falls off a high metal walkway while Aryssa614 is watching him. Source: https://www.twitch.tv/aryssa614/clip/KnottySullenAirGuitarGrammarKing-TRqHhcIfnYq00v1n (506 views). Change the on-screen hook with: hook S158: NEW TEXT"
+}

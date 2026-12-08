@@ -81,5 +81,8 @@
       }
     }
   },
-  "notes": "quality 7/10. Kalei runs from the police in GTA 6 and uses the quick menu to change her appearance to evade them. Source: https://www.twitch.tv/kalei/clip/TrustworthyHeadstrongSeahorseTheTarFu-oE2_wtVXlHiXdTTr (328 views). Change the on-screen hook with: hook S163: NEW TEXT"
+  "notes": "quality 7/10. Kalei runs from the police in GTA 6 and uses the quick menu to change her appearance to evade them. Source: https://www.twitch.tv/kalei/clip/TrustworthyHeadstrongSeahorseTheTarFu-oE2_wtVXlHiXdTTr (328 views). Change the on-screen hook with: hook S163: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

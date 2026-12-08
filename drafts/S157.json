@@ -1,0 +1,59 @@
+{
+  "id": "S157",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T12:00:00+01:00",
+  "credit": "ElasticDroid",
+  "category": "streamer",
+  "media": "media/edits/S157.mp4",
+  "media_x": "media/edits/S157_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S157.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S157_x.mp4",
+  "hook": "This stealth takedown in GTA 6 is too smooth",
+  "captions": {
+    "x": "ElasticDroid pulls off the cleanest stealth takedown. 🤫\n\n🎥 ElasticDroid on Twitch",
+    "tiktok": "ElasticDroid pulls off the cleanest stealth takedown. 🤫 🎥 ElasticDroid on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "ElasticDroid pulls off the cleanest stealth takedown. 🤫 🎥 ElasticDroid on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "ElasticDroid pulls off the cleanest stealth takedown. 🤫\n\n🎥 ElasticDroid on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A player sneaks up behind an NPC worker in GTA 6 and successfully knocks him out without being noticed.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3.8,
+        "end": 5.2,
+        "text": "Bro, she's watching me."
+      },
+      {
+        "start": 5.2,
+        "end": 6,
+        "text": "Yo."
+      }
+    ],
+    "file": "media/raw/tw_MoralCarelessMinkBrainSlug-MhF_TpxkUxeaXWr6.mp4",
+    "start": 0,
+    "end": 8,
+    "credit": "twitch.tv/elasticdroid",
+    "caption": "Bro is completely blind",
+    "url": "https://www.twitch.tv/elasticdroid/clip/MoralCarelessMinkBrainSlug-MhF_TpxkUxeaXWr6",
+    "twitch": "elasticdroid",
+    "views": 305,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. A player sneaks up behind an NPC worker in GTA 6 and successfully knocks him out without being noticed. Source: https://www.twitch.tv/elasticdroid/clip/MoralCarelessMinkBrainSlug-MhF_TpxkUxeaXWr6 (305 views). Change the on-screen hook with: hook S157: NEW TEXT"
+}

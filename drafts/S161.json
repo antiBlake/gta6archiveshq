@@ -1,0 +1,95 @@
+{
+  "id": "S161",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T16:00:00+01:00",
+  "credit": "Aryssa614",
+  "category": "streamer",
+  "media": "media/edits/S161.mp4",
+  "media_x": "media/edits/S161_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S161.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S161_x.mp4",
+  "hook": "I think this GTA 6 stuntman might be in trouble",
+  "captions": {
+    "x": "Aryssa614 witnessed the most chaotic stunt fail in GTA 6 history. 💥\n\n🎥 Aryssa614 on Twitch",
+    "tiktok": "Aryssa614 witnessed the most chaotic stunt fail in GTA 6 history. 💥 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Aryssa614 witnessed the most chaotic stunt fail in GTA 6 history. 💥 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Aryssa614 witnessed the most chaotic stunt fail in GTA 6 history. 💥\n\n🎥 Aryssa614 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "A motorcycle stunt in GTA 6 ends in a massive explosion and crash, shocking the streamer Aryssa614.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0.8,
+        "end": 2.5,
+        "text": "He's gonna die, is he?"
+      },
+      {
+        "start": 2.5,
+        "end": 4.5,
+        "text": "Alright alright, woah... yeah!"
+      },
+      {
+        "start": 4.5,
+        "end": 5.5,
+        "text": "Yeah come on!"
+      },
+      {
+        "start": 5.5,
+        "end": 6.5,
+        "text": "Oh s***!"
+      },
+      {
+        "start": 6.5,
+        "end": 7.5,
+        "text": "Oh f***!"
+      },
+      {
+        "start": 7.5,
+        "end": 8.5,
+        "text": "F*** me!"
+      },
+      {
+        "start": 11.5,
+        "end": 13.5,
+        "text": "I think you killed him, hey."
+      },
+      {
+        "start": 13.5,
+        "end": 15,
+        "text": "Was that supposed to happen?"
+      }
+    ],
+    "file": "media/raw/tw_SuaveExpensiveDootHeyGuys-wwzgbNIGW89Ygehc.mp4",
+    "start": 0,
+    "end": 15,
+    "credit": "twitch.tv/aryssa614",
+    "caption": "That was not supposed to happen",
+    "url": "https://www.twitch.tv/aryssa614/clip/SuaveExpensiveDootHeyGuys-wwzgbNIGW89Ygehc",
+    "twitch": "aryssa614",
+    "views": 304,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.54,
+        "w": 0.21,
+        "x": 0.015,
+        "y": 0.205
+      }
+    }
+  },
+  "notes": "quality 8/10. A motorcycle stunt in GTA 6 ends in a massive explosion and crash, shocking the streamer Aryssa614. Source: https://www.twitch.tv/aryssa614/clip/SuaveExpensiveDootHeyGuys-wwzgbNIGW89Ygehc (304 views). Change the on-screen hook with: hook S161: NEW TEXT"
+}

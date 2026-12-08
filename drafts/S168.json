@@ -61,5 +61,8 @@
       }
     }
   },
-  "notes": "quality 8/10. Maisterious is driving a truck when it suddenly explodes from police fire, leading to a \"Wasted\" screen. Source: https://www.twitch.tv/maisterious/clip/VibrantZealousOstrichCoolCat-cri9hkqRi-5Q6zKz (301 views). Change the on-screen hook with: hook S168: NEW TEXT"
+  "notes": "quality 8/10. Maisterious is driving a truck when it suddenly explodes from police fire, leading to a \"Wasted\" screen. Source: https://www.twitch.tv/maisterious/clip/VibrantZealousOstrichCoolCat-cri9hkqRi-5Q6zKz (301 views). Change the on-screen hook with: hook S168: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

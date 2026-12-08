@@ -1,0 +1,90 @@
+{
+  "id": "S153",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T08:00:00+01:00",
+  "credit": "CohhCarnage",
+  "category": "streamer",
+  "media": "media/edits/S153.mp4",
+  "media_x": "media/edits/S153_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S153.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S153_x.mp4",
+  "hook": "This is why I have trust issues in GTA 6",
+  "captions": {
+    "x": "CohhCarnage thought he found a normal side mission in GTA 6 until this happened. 🤦‍♂️\n\n🎥 CohhCarnage on Twitch",
+    "tiktok": "CohhCarnage thought he found a normal side mission in GTA 6 until this happened. 🤦‍♂️ 🎥 CohhCarnage on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "CohhCarnage thought he found a normal side mission in GTA 6 until this happened. 🤦‍♂️ 🎥 CohhCarnage on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "CohhCarnage thought he found a normal side mission in GTA 6 until this happened. 🤦‍♂️\n\n🎥 CohhCarnage on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "CohhCarnage comments on how normal a side mission seems right before being suddenly knocked out and kidnapped by the NPC he was helping.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 17.5,
+        "end": 19.5,
+        "text": "Finally like a normal thing"
+      },
+      {
+        "start": 19.5,
+        "end": 20.5,
+        "text": "in this game."
+      },
+      {
+        "start": 20.5,
+        "end": 22.5,
+        "text": "Just somebody needing help"
+      },
+      {
+        "start": 22.5,
+        "end": 24.5,
+        "text": "and you can just help him out."
+      },
+      {
+        "start": 29,
+        "end": 30.5,
+        "text": "Get... in... there!"
+      },
+      {
+        "start": 31.5,
+        "end": 33.5,
+        "text": "Come on now, quiet down."
+      },
+      {
+        "start": 35.5,
+        "end": 37,
+        "text": "Yup. You'll do nicely..."
+      }
+    ],
+    "file": "media/raw/tw_BlindingSmilingBurritoOMGScoots-oNlItsL6hZDwCOW1.mp4",
+    "start": 17.5,
+    "end": 37,
+    "credit": "twitch.tv/cohhcarnage",
+    "caption": "He spoke too soon",
+    "url": "https://www.twitch.tv/cohhcarnage/clip/BlindingSmilingBurritoOMGScoots-oNlItsL6hZDwCOW1",
+    "twitch": "cohhcarnage",
+    "views": 717,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.23,
+        "w": 0.14,
+        "x": 0.01,
+        "y": 0.41
+      }
+    }
+  },
+  "notes": "quality 8/10. CohhCarnage comments on how normal a side mission seems right before being suddenly knocked out and kidnapped by the NPC he was helping. Source: https://www.twitch.tv/cohhcarnage/clip/BlindingSmilingBurritoOMGScoots-oNlItsL6hZDwCOW1 (717 views). Change the on-screen hook with: hook S153: NEW TEXT"
+}

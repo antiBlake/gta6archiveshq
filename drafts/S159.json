@@ -1,0 +1,75 @@
+{
+  "id": "S159",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T14:00:00+01:00",
+  "credit": "Aryssa614",
+  "category": "streamer",
+  "media": "media/edits/S159.mp4",
+  "media_x": "media/edits/S159_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S159.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S159_x.mp4",
+  "hook": "Lucia falling off a billboard was not on my GTA 6 bingo card",
+  "captions": {
+    "x": "Aryssa614 was just as confused as we were when Lucia survived this fall in GTA 6 😲\n\n🎥 Aryssa614 on Twitch",
+    "tiktok": "Aryssa614 was just as confused as we were when Lucia survived this fall in GTA 6 😲 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Aryssa614 was just as confused as we were when Lucia survived this fall in GTA 6 😲 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Aryssa614 was just as confused as we were when Lucia survived this fall in GTA 6 😲\n\n🎥 Aryssa614 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "Lucia falls from a high billboard onto the concrete road and survives with minimal damage, leaving the streamer confused.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3,
+        "end": 4.5,
+        "text": "Oh! Oh!"
+      },
+      {
+        "start": 13.5,
+        "end": 15.5,
+        "text": "How? I don't know."
+      },
+      {
+        "start": 15.5,
+        "end": 16.5,
+        "text": "I'm an idiot."
+      },
+      {
+        "start": 16.5,
+        "end": 17,
+        "text": "I don't know."
+      }
+    ],
+    "file": "media/raw/tw_UnusualEmpathicSandstormCeilingCat-S6UlpQA4sR4l2qS1.mp4",
+    "start": 2,
+    "end": 17,
+    "credit": "twitch.tv/aryssa614",
+    "caption": "How did she survive that",
+    "url": "https://www.twitch.tv/aryssa614/clip/UnusualEmpathicSandstormCeilingCat-S6UlpQA4sR4l2qS1",
+    "twitch": "aryssa614",
+    "views": 418,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.6,
+        "w": 0.21,
+        "x": 0,
+        "y": 0.2
+      }
+    }
+  },
+  "notes": "quality 8/10. Lucia falls from a high billboard onto the concrete road and survives with minimal damage, leaving the streamer confused. Source: https://www.twitch.tv/aryssa614/clip/UnusualEmpathicSandstormCeilingCat-S6UlpQA4sR4l2qS1 (418 views). Change the on-screen hook with: hook S159: NEW TEXT"
+}

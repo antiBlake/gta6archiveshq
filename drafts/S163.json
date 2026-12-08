@@ -1,0 +1,85 @@
+{
+  "id": "S163",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T18:00:00+01:00",
+  "credit": "Kalei",
+  "category": "streamer",
+  "media": "media/edits/S163.mp4",
+  "media_x": "media/edits/S163_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S163.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S163_x.mp4",
+  "hook": "Changing clothes in GTA 6 actually helps you lose the cops",
+  "captions": {
+    "x": "Kalei discovered that changing your look is the key to evading the police in GTA 6. 🧢\n\n🎥 Kalei on Twitch",
+    "tiktok": "Kalei discovered that changing your look is the key to evading the police in GTA 6. 🧢 🎥 Kalei on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Kalei discovered that changing your look is the key to evading the police in GTA 6. 🧢 🎥 Kalei on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Kalei discovered that changing your look is the key to evading the police in GTA 6. 🧢\n\n🎥 Kalei on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Kalei runs from the police in GTA 6 and uses the quick menu to change her appearance to evade them.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 11,
+        "end": 13,
+        "text": "Dude, it just drove me"
+      },
+      {
+        "start": 13,
+        "end": 15,
+        "text": "into the middle of the street."
+      },
+      {
+        "start": 15,
+        "end": 17.5,
+        "text": "It got my appearance and everything!"
+      },
+      {
+        "start": 20.5,
+        "end": 22,
+        "text": "On my way to maintain"
+      },
+      {
+        "start": 22,
+        "end": 23.5,
+        "text": "social order."
+      },
+      {
+        "start": 28,
+        "end": 29,
+        "text": "What the f***?"
+      }
+    ],
+    "file": "media/raw/tw_TrustworthyHeadstrongSeahorseTheTarFu-oE2_wtVXlHiXdTTr.mp4",
+    "start": 10.5,
+    "end": 29,
+    "credit": "twitch.tv/kalei",
+    "caption": "How to lose the cops in GTA 6",
+    "url": "https://www.twitch.tv/kalei/clip/TrustworthyHeadstrongSeahorseTheTarFu-oE2_wtVXlHiXdTTr",
+    "twitch": "kalei",
+    "views": 328,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.35,
+        "w": 0.18,
+        "x": 0.01,
+        "y": 0.05
+      }
+    }
+  },
+  "notes": "quality 7/10. Kalei runs from the police in GTA 6 and uses the quick menu to change her appearance to evade them. Source: https://www.twitch.tv/kalei/clip/TrustworthyHeadstrongSeahorseTheTarFu-oE2_wtVXlHiXdTTr (328 views). Change the on-screen hook with: hook S163: NEW TEXT"
+}

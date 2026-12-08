@@ -1,0 +1,75 @@
+{
+  "id": "S160",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-08T15:00:00+01:00",
+  "credit": "fanfan",
+  "category": "streamer",
+  "media": "media/edits/S160.mp4",
+  "media_x": "media/edits/S160_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S160.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-08_S160_x.mp4",
+  "hook": "You can actually pet the dogs in GTA 6",
+  "captions": {
+    "x": "fanfan couldn't handle how cute the dogs are in GTA 6 😭\n\n🎥 fanfan on Twitch",
+    "tiktok": "fanfan couldn't handle how cute the dogs are in GTA 6 😭 🎥 fanfan on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "fanfan couldn't handle how cute the dogs are in GTA 6 😭 🎥 fanfan on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "fanfan couldn't handle how cute the dogs are in GTA 6 😭\n\n🎥 fanfan on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "fanfan gets emotional and starts crying after petting a small dog in GTA 6.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0.8,
+        "end": 2.3,
+        "text": "Nice to meet ya."
+      },
+      {
+        "start": 3.8,
+        "end": 5.3,
+        "text": "Nice to meet ya."
+      },
+      {
+        "start": 10.8,
+        "end": 12.8,
+        "text": "See? I'm not so bad, right?"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "text": "Oh my god."
+      }
+    ],
+    "file": "media/raw/tw_TiredDullCardPraiseIt-o5DhvrdNxoF9zwnv.mp4",
+    "start": 0,
+    "end": 18,
+    "credit": "twitch.tv/fanfan",
+    "caption": "fanfan got way too emotional",
+    "url": "https://www.twitch.tv/fanfan/clip/TiredDullCardPraiseIt-o5DhvrdNxoF9zwnv",
+    "twitch": "fanfan",
+    "views": 336,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.5,
+        "w": 0.18,
+        "x": 0.01,
+        "y": 0.1
+      }
+    }
+  },
+  "notes": "quality 8/10. fanfan gets emotional and starts crying after petting a small dog in GTA 6. Source: https://www.twitch.tv/fanfan/clip/TiredDullCardPraiseIt-o5DhvrdNxoF9zwnv (336 views). Change the on-screen hook with: hook S160: NEW TEXT"
+}

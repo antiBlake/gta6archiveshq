@@ -116,5 +116,9 @@
       }
     }
   },
-  "notes": "quality 8/10. Streamer ashswag plays a bank robbery mission in GTA 6 where an NPC tries to grab the character and gets knocked down. Source: https://www.twitch.tv/ashswag/clip/PoliteGoldenVanillaTheRinger-_OR0jZCbK2xXoDh9 (309 views). Change the on-screen hook with: hook S156: NEW TEXT"
+  "notes": "quality 8/10. Streamer ashswag plays a bank robbery mission in GTA 6 where an NPC tries to grab the character and gets knocked down. Source: https://www.twitch.tv/ashswag/clip/PoliteGoldenVanillaTheRinger-_OR0jZCbK2xXoDh9 (309 views). Change the on-screen hook with: hook S156: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

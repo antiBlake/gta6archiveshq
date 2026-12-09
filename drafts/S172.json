@@ -1,0 +1,59 @@
+{
+  "id": "S172",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-09T11:00:00+01:00",
+  "credit": "everybodyh8zlee",
+  "category": "streamer",
+  "media": "media/edits/S172.mp4",
+  "media_x": "media/edits/S172_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S172.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S172_x.mp4",
+  "hook": "Running from the cops on train tracks went completely wrong",
+  "captions": {
+    "x": "everybodyh8zlee thought following the train tracks was the perfect escape plan until this happened 💀\n\n🎥 everybodyh8zlee on Twitch",
+    "tiktok": "everybodyh8zlee thought following the train tracks was the perfect escape plan until this happened 💀 🎥 everybodyh8zlee on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "everybodyh8zlee thought following the train tracks was the perfect escape plan until this happened 💀 🎥 everybodyh8zlee on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "everybodyh8zlee thought following the train tracks was the perfect escape plan until this happened 💀\n\n🎥 everybodyh8zlee on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "A player evades a three-star police pursuit by driving along train tracks, only to plunge off an open drawbridge into the water.",
+    "model": "gemini-flash-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5,
+        "end": 7,
+        "text": "Air support is en route."
+      },
+      {
+        "start": 13.5,
+        "end": 15.5,
+        "text": "Dispatching 81..."
+      }
+    ],
+    "file": "media/raw/tw_AltruisticAgileTofuThisIsSparta-o_7z9FEEqfBoS8mA.mp4",
+    "start": 0,
+    "end": 20,
+    "credit": "twitch.tv/everybodyh8zlee",
+    "caption": "The tracks ended abruptly",
+    "url": "https://www.twitch.tv/everybodyh8zlee/clip/AltruisticAgileTofuThisIsSparta-o_7z9FEEqfBoS8mA",
+    "twitch": "everybodyh8zlee",
+    "views": 555,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 7/10. A player evades a three-star police pursuit by driving along train tracks, only to plunge off an open drawbridge into the water. Source: https://www.twitch.tv/everybodyh8zlee/clip/AltruisticAgileTofuThisIsSparta-o_7z9FEEqfBoS8mA (555 views). Change the on-screen hook with: hook S172: NEW TEXT"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "S169",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-09T08:00:00+01:00",
+  "credit": "julien",
+  "category": "streamer",
+  "media": "media/edits/S169.mp4",
+  "media_x": "media/edits/S169_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S169.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S169_x.mp4",
+  "hook": "Celebrating too early in GTA 6 usually ends like this",
+  "captions": {
+    "x": "Julien really thought he was safe after finishing that mural. 💀\n\n🎥 julien on Twitch",
+    "tiktok": "Julien really thought he was safe after finishing that mural. 💀 🎥 julien on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Julien really thought he was safe after finishing that mural. 💀 🎥 julien on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Julien really thought he was safe after finishing that mural. 💀\n\n🎥 julien on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "The streamer julien celebrates completing a mural challenge on top of a skyscraper before jumping off and immediately dying on a ledge.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "Bang, there it is!"
+      }
+    ],
+    "file": "media/raw/tw_BoldAbrasivePresidentSoonerLater-HsvKllJ0OlbulRBj.mp4",
+    "start": 0,
+    "end": 19,
+    "credit": "twitch.tv/julien",
+    "caption": "Instant karma in Vice City",
+    "url": "https://www.twitch.tv/julien/clip/BoldAbrasivePresidentSoonerLater-HsvKllJ0OlbulRBj",
+    "twitch": "julien",
+    "views": 373,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.28,
+        "w": 0.18,
+        "x": 0.03,
+        "y": 0.25
+      }
+    }
+  },
+  "notes": "quality 8/10. The streamer julien celebrates completing a mural challenge on top of a skyscraper before jumping off and immediately dying on a ledge. Source: https://www.twitch.tv/julien/clip/BoldAbrasivePresidentSoonerLater-HsvKllJ0OlbulRBj (373 views). Change the on-screen hook with: hook S169: NEW TEXT"
+}

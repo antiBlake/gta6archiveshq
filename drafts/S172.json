@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-09T11:00:00+01:00",
+  "slot": "2026-12-09T11:00:00+00:00",
   "credit": "everybodyh8zlee",
   "category": "streamer",
   "media": "media/edits/S172.mp4",
@@ -55,5 +55,8 @@
       "layout": "full"
     }
   },
-  "notes": "quality 7/10. A player evades a three-star police pursuit by driving along train tracks, only to plunge off an open drawbridge into the water. Source: https://www.twitch.tv/everybodyh8zlee/clip/AltruisticAgileTofuThisIsSparta-o_7z9FEEqfBoS8mA (555 views). Change the on-screen hook with: hook S172: NEW TEXT"
+  "notes": "quality 7/10. A player evades a three-star police pursuit by driving along train tracks, only to plunge off an open drawbridge into the water. Source: https://www.twitch.tv/everybodyh8zlee/clip/AltruisticAgileTofuThisIsSparta-o_7z9FEEqfBoS8mA (555 views). Change the on-screen hook with: hook S172: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

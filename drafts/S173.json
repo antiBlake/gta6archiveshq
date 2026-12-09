@@ -1,0 +1,80 @@
+{
+  "id": "S173",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-09T12:00:00+01:00",
+  "credit": "MissMikkaa",
+  "category": "streamer",
+  "media": "media/edits/S173.mp4",
+  "media_x": "media/edits/S173_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S173.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S173_x.mp4",
+  "hook": "Trying to escape a five star wanted level in GTA 6",
+  "captions": {
+    "x": "MissMikkaa thought she was safe in the clouds until the five-star wanted level caught up. 😂\n\n🎥 MissMikkaa on Twitch",
+    "tiktok": "MissMikkaa thought she was safe in the clouds until the five-star wanted level caught up. 😂 🎥 MissMikkaa on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "MissMikkaa thought she was safe in the clouds until the five-star wanted level caught up. 😂 🎥 MissMikkaa on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "MissMikkaa thought she was safe in the clouds until the five-star wanted level caught up. 😂\n\n🎥 MissMikkaa on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "MissMikkaa flies a military jet through thick clouds to escape a five-star wanted level but accidentally crashes into the ocean.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 38.2,
+        "end": 40.2,
+        "text": "I don't think you can actually"
+      },
+      {
+        "start": 40.2,
+        "end": 42.2,
+        "text": "get away with it though can you?"
+      },
+      {
+        "start": 42.2,
+        "end": 43.5,
+        "text": "Five stars?"
+      },
+      {
+        "start": 50.5,
+        "end": 52.5,
+        "text": "I didn't think I was that..."
+      },
+      {
+        "start": 52.5,
+        "end": 54,
+        "text": "I didn't think I was going down"
+      }
+    ],
+    "file": "media/raw/tw_SmokyEvilWrenchM4xHeh-9-SXFTgDnsom5Kd1.mp4",
+    "start": 38,
+    "end": 54,
+    "credit": "twitch.tv/missmikkaa",
+    "caption": "She didn't see that coming",
+    "url": "https://www.twitch.tv/missmikkaa/clip/SmokyEvilWrenchM4xHeh-9-SXFTgDnsom5Kd1",
+    "twitch": "missmikkaa",
+    "views": 370,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.52,
+        "w": 0.23,
+        "x": 0.76,
+        "y": 0.46
+      }
+    }
+  },
+  "notes": "quality 7/10. MissMikkaa flies a military jet through thick clouds to escape a five-star wanted level but accidentally crashes into the ocean. Source: https://www.twitch.tv/missmikkaa/clip/SmokyEvilWrenchM4xHeh-9-SXFTgDnsom5Kd1 (370 views). Change the on-screen hook with: hook S173: NEW TEXT"
+}

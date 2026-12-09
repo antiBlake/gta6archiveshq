@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-09T08:00:00+01:00",
+  "slot": "2026-12-09T08:00:00+00:00",
   "credit": "julien",
   "category": "streamer",
   "media": "media/edits/S169.mp4",
@@ -56,5 +56,9 @@
       }
     }
   },
-  "notes": "quality 8/10. The streamer julien celebrates completing a mural challenge on top of a skyscraper before jumping off and immediately dying on a ledge. Source: https://www.twitch.tv/julien/clip/BoldAbrasivePresidentSoonerLater-HsvKllJ0OlbulRBj (373 views). Change the on-screen hook with: hook S169: NEW TEXT"
+  "notes": "quality 8/10. The streamer julien celebrates completing a mural challenge on top of a skyscraper before jumping off and immediately dying on a ledge. Source: https://www.twitch.tv/julien/clip/BoldAbrasivePresidentSoonerLater-HsvKllJ0OlbulRBj (373 views). Change the on-screen hook with: hook S169: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

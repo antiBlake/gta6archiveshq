@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-09T09:00:00+01:00",
+  "slot": "2026-12-09T09:00:00+00:00",
   "credit": "MissMikkaa",
   "category": "streamer",
   "media": "media/edits/S170.mp4",
@@ -50,5 +50,9 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. MissMikkaa gets spooked by a ghost in a dark cave in GTA 6 and falls down a deep hole. Source: https://www.twitch.tv/missmikkaa/clip/StupidStrangeStarCorgiDerp-I5FXJJkryDuGFnfd (326 views). Change the on-screen hook with: hook S170: NEW TEXT"
+  "notes": "quality 8/10. MissMikkaa gets spooked by a ghost in a dark cave in GTA 6 and falls down a deep hole. Source: https://www.twitch.tv/missmikkaa/clip/StupidStrangeStarCorgiDerp-I5FXJJkryDuGFnfd (326 views). Change the on-screen hook with: hook S170: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

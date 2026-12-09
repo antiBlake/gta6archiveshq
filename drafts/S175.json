@@ -1,0 +1,100 @@
+{
+  "id": "S175",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-10T09:00:00+01:00",
+  "credit": "CohhCarnage",
+  "category": "streamer",
+  "media": "media/edits/S175.mp4",
+  "media_x": "media/edits/S175_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S175.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S175_x.mp4",
+  "hook": "The GTA 6 physics engine is absolutely unpredictable",
+  "captions": {
+    "x": "CohhCarnage learned the hard way that the police in GTA 6 have absolutely no chill. 🚔\n\n🎥 CohhCarnage on Twitch",
+    "tiktok": "CohhCarnage learned the hard way that the police in GTA 6 have absolutely no chill. 🚔 🎥 CohhCarnage on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "CohhCarnage learned the hard way that the police in GTA 6 have absolutely no chill. 🚔 🎥 CohhCarnage on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "CohhCarnage learned the hard way that the police in GTA 6 have absolutely no chill. 🚔\n\n🎥 CohhCarnage on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 9,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "CohhCarnage crashes a motorcycle and is immediately pinned by a flying police cruiser before being shot.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 38,
+        "end": 39,
+        "text": "Is it worth it?"
+      },
+      {
+        "start": 39,
+        "end": 40.5,
+        "text": "Ooh!"
+      },
+      {
+        "start": 40.5,
+        "end": 42,
+        "text": "Stay still! Do not move!"
+      },
+      {
+        "start": 42,
+        "end": 43.5,
+        "text": "Got your license plate b****!"
+      },
+      {
+        "start": 43.5,
+        "end": 45.5,
+        "text": "Oh Jesus Christ almighty!"
+      },
+      {
+        "start": 45.5,
+        "end": 46.5,
+        "text": "What?"
+      },
+      {
+        "start": 46.5,
+        "end": 48,
+        "text": "What the..."
+      },
+      {
+        "start": 48,
+        "end": 49.5,
+        "text": "Take him out!"
+      },
+      {
+        "start": 49.5,
+        "end": 51,
+        "text": "F***, man!"
+      }
+    ],
+    "file": "media/raw/tw_ShortImpossibleWolverineKeyboardCat-en7eFJbCWLmm6DiJ.mp4",
+    "start": 38,
+    "end": 53,
+    "credit": "twitch.tv/cohhcarnage",
+    "caption": "Police have no chill",
+    "url": "https://www.twitch.tv/cohhcarnage/clip/ShortImpossibleWolverineKeyboardCat-en7eFJbCWLmm6DiJ",
+    "twitch": "cohhcarnage",
+    "views": 1658,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.4,
+        "w": 0.18,
+        "x": 0.01,
+        "y": 0.35
+      }
+    }
+  },
+  "notes": "quality 9/10. CohhCarnage crashes a motorcycle and is immediately pinned by a flying police cruiser before being shot. Source: https://www.twitch.tv/cohhcarnage/clip/ShortImpossibleWolverineKeyboardCat-en7eFJbCWLmm6DiJ (1658 views). Change the on-screen hook with: hook S175: NEW TEXT"
+}

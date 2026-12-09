@@ -119,5 +119,10 @@
   },
   "notes": "quality 8/10. The player discovers a hidden caravan in East Lummox County containing a safe with cash and a legendary pistol. From TheThirdMeteorite: https://youtu.be/B6RyC77bQ5s?t=47 (found by search). Change the on-screen hook with: hook T39: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCN4nHDdLKysT1IX9LqFnixg",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "youtube",
+    "instagram"
+  ]
 }

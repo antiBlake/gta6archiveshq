@@ -1,0 +1,118 @@
+{
+  "id": "T40",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-12-09T15:00:00+01:00",
+  "credit": "Robbin Rams",
+  "category": "guide",
+  "media": "media/edits/T40.mp4",
+  "media_x": "media/edits/T40_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_T40.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_T40_x.mp4",
+  "hook": "The secret underwater entrance to the National Guard base",
+  "captions": {
+    "x": "Robbin Rams shows us a hidden way to infiltrate the National Guard base. 🤿\n⚠️ Mission spoilers\n\n🎥 Robbin Rams on YouTube",
+    "tiktok": "Robbin Rams shows us a hidden way to infiltrate the National Guard base. 🤿\n⚠️ Mission spoilers 🎥 Robbin Rams on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "Robbin Rams shows us a hidden way to infiltrate the National Guard base. 🤿\n⚠️ Mission spoilers 🎥 Robbin Rams on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "Robbin Rams shows us a hidden way to infiltrate the National Guard base. 🤿\n⚠️ Mission spoilers\n\n🎥 Robbin Rams on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "The player swims through an underwater tunnel and climbs a ladder to enter a restricted National Guard facility.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 34,
+        "end": 35.5,
+        "text": "But there's also a way"
+      },
+      {
+        "start": 35.5,
+        "end": 37,
+        "text": "to get inside of the"
+      },
+      {
+        "start": 37,
+        "end": 38.5,
+        "text": "National Guard. Look at this,"
+      },
+      {
+        "start": 38.5,
+        "end": 40,
+        "text": "there's a ladder right over here"
+      },
+      {
+        "start": 40,
+        "end": 41.5,
+        "text": "and I can imagine if"
+      },
+      {
+        "start": 41.5,
+        "end": 43.5,
+        "text": "Grand Theft Auto Online arrives,"
+      },
+      {
+        "start": 43.5,
+        "end": 45,
+        "text": "if you have a bounty"
+      },
+      {
+        "start": 45,
+        "end": 46.5,
+        "text": "or something, just go here,"
+      },
+      {
+        "start": 46.5,
+        "end": 48.5,
+        "text": "like nobody's able to reach you."
+      },
+      {
+        "start": 48.5,
+        "end": 50.5,
+        "text": "Like you can see them coming."
+      },
+      {
+        "start": 50.5,
+        "end": 52.5,
+        "text": "So look at this, right over"
+      },
+      {
+        "start": 52.5,
+        "end": 54.5,
+        "text": "here, just climb up the ladder"
+      },
+      {
+        "start": 54.5,
+        "end": 56.5,
+        "text": "and now you're basically inside"
+      },
+      {
+        "start": 56.5,
+        "end": 58,
+        "text": "of the National Guard."
+      }
+    ],
+    "file": "media/raw/T40_cGz3bJ9tlK0.mp4",
+    "start": 34,
+    "end": 58,
+    "credit": "Robbin Rams",
+    "caption": "Secret base entrance",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=cGz3bJ9tlK0&t=81s"
+  },
+  "notes": "quality 8/10. The player swims through an underwater tunnel and climbs a ladder to enter a restricted National Guard facility. From Robbin Rams: https://youtu.be/cGz3bJ9tlK0?t=81 (found by search). Change the on-screen hook with: hook T40: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCLXzqg_ahPgFCU0JFGnsiqA",
+  "auto_approved": true
+}

@@ -114,5 +114,9 @@
   },
   "notes": "quality 8/10. The player swims through an underwater tunnel and climbs a ladder to enter a restricted National Guard facility. From Robbin Rams: https://youtu.be/cGz3bJ9tlK0?t=81 (found by search). Change the on-screen hook with: hook T40: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCLXzqg_ahPgFCU0JFGnsiqA",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

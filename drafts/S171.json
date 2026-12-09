@@ -1,0 +1,80 @@
+{
+  "id": "S171",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-09T10:00:00+01:00",
+  "credit": "twaimzzz",
+  "category": "streamer",
+  "media": "media/edits/S171.mp4",
+  "media_x": "media/edits/S171_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S171.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S171_x.mp4",
+  "hook": "Twaimzzz experienced a real ghost in GTA 6",
+  "captions": {
+    "x": "Twaimzzz's game literally got possessed by a ghost. 👻\n\n🎥 twaimzzz on Twitch",
+    "tiktok": "Twaimzzz's game literally got possessed by a ghost. 👻 🎥 twaimzzz on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Twaimzzz's game literally got possessed by a ghost. 👻 🎥 twaimzzz on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Twaimzzz's game literally got possessed by a ghost. 👻\n\n🎥 twaimzzz on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A streamer's setup loses power and their stream goes offline right after they talk about a paranormal spirit in GTA 6.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 2.15,
+        "text": "I can't f****** believe this s*** bro."
+      },
+      {
+        "start": 2.15,
+        "end": 8,
+        "text": "I literally was calling her a crackhead all night last night and they're like she's not a crackhead."
+      },
+      {
+        "start": 8,
+        "end": 10.6,
+        "text": "She's not even crack. You sure babe?"
+      },
+      {
+        "start": 10.6,
+        "end": 13.5,
+        "text": "You sure babe? Yo!"
+      },
+      {
+        "start": 13.5,
+        "end": 17.5,
+        "text": "My intuition, I have like the mind of a mastermind."
+      }
+    ],
+    "file": "media/raw/tw_DullRockyButterANELE-Rm99BzAcBn1TreNi.mp4",
+    "start": 0,
+    "end": 19.5,
+    "credit": "twitch.tv/twaimzzz",
+    "caption": "GTA 6 ghost encounter",
+    "url": "https://www.twitch.tv/twaimzzz/clip/DullRockyButterANELE-Rm99BzAcBn1TreNi",
+    "twitch": "twaimzzz",
+    "views": 314,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.312,
+        "w": 0.286,
+        "x": 0.697,
+        "y": 0.02
+      }
+    }
+  },
+  "notes": "quality 8/10. A streamer's setup loses power and their stream goes offline right after they talk about a paranormal spirit in GTA 6. Source: https://www.twitch.tv/twaimzzz/clip/DullRockyButterANELE-Rm99BzAcBn1TreNi (314 views). Change the on-screen hook with: hook S171: NEW TEXT"
+}

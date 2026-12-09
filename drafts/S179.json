@@ -1,0 +1,105 @@
+{
+  "id": "S179",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-10T13:00:00+01:00",
+  "credit": "AdrianaChechik_",
+  "category": "streamer",
+  "media": "media/edits/S179.mp4",
+  "media_x": "media/edits/S179_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S179.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S179_x.mp4",
+  "hook": "GTA 6 stunt shows are never going to end well",
+  "captions": {
+    "x": "AdrianaChechik_ witnessed the shortest stunt career in Vice City history 😂\n\n🎥 AdrianaChechik_ on Twitch",
+    "tiktok": "AdrianaChechik_ witnessed the shortest stunt career in Vice City history 😂 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "AdrianaChechik_ witnessed the shortest stunt career in Vice City history 😂 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "AdrianaChechik_ witnessed the shortest stunt career in Vice City history 😂\n\n🎥 AdrianaChechik_ on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A stunt performer in GTA 6 crashes and explodes during a live event, causing a shocked and amused reaction from AdrianaChechik_.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 12,
+        "end": 14,
+        "text": "To the stars!"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "text": "Let's go!"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "text": "Yeah, come on!"
+      },
+      {
+        "start": 16,
+        "end": 17,
+        "text": "Hey!"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "text": "Oh!"
+      },
+      {
+        "start": 18,
+        "end": 19.5,
+        "text": "F***, man!"
+      },
+      {
+        "start": 20.5,
+        "end": 21.5,
+        "text": "Whoa..."
+      },
+      {
+        "start": 21.5,
+        "end": 23,
+        "text": "I think you killed him, lady."
+      },
+      {
+        "start": 23,
+        "end": 24,
+        "text": "Me?"
+      },
+      {
+        "start": 24,
+        "end": 26,
+        "text": "Was that supposed to happen?"
+      }
+    ],
+    "file": "media/raw/tw_BoringBraveMageJKanStyle-alrvkFD9KJog1J1f.mp4",
+    "start": 12,
+    "end": 26,
+    "credit": "twitch.tv/adrianachechik_",
+    "caption": "He actually died",
+    "url": "https://www.twitch.tv/adrianachechik_/clip/BoringBraveMageJKanStyle-alrvkFD9KJog1J1f",
+    "twitch": "adrianachechik_",
+    "views": 371,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.65,
+        "w": 0.22,
+        "x": 0,
+        "y": 0.3
+      }
+    }
+  },
+  "notes": "quality 8/10. A stunt performer in GTA 6 crashes and explodes during a live event, causing a shocked and amused reaction from AdrianaChechik_. Source: https://www.twitch.tv/adrianachechik_/clip/BoringBraveMageJKanStyle-alrvkFD9KJog1J1f (371 views). Change the on-screen hook with: hook S179: NEW TEXT"
+}

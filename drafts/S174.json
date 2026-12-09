@@ -1,0 +1,74 @@
+{
+  "id": "S174",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-10T08:00:00+01:00",
+  "credit": "ZoReee",
+  "category": "streamer",
+  "media": "media/edits/S174.mp4",
+  "media_x": "media/edits/S174_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S174.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S174_x.mp4",
+  "hook": "Trying to learn bike tricks in GTA 6 went terribly wrong",
+  "captions": {
+    "x": "ZoReee tried learning bike tricks in GTA 6 and immediately regretted it 💀\n\n🎥 ZoReee on Twitch",
+    "tiktok": "ZoReee tried learning bike tricks in GTA 6 and immediately regretted it 💀 🎥 ZoReee on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "ZoReee tried learning bike tricks in GTA 6 and immediately regretted it 💀 🎥 ZoReee on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "ZoReee tried learning bike tricks in GTA 6 and immediately regretted it 💀\n\n🎥 ZoReee on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "While talking about wanting to practice bicycle tricks in GTA 6, ZoReee crashes straight into a highway guardrail and flips over the edge.",
+    "model": "gemini-flash-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "I want to see if I"
+      },
+      {
+        "start": 1.5,
+        "end": 2.8,
+        "text": "can like learn some tricks."
+      },
+      {
+        "start": 3,
+        "end": 4.8,
+        "text": "I feel like jumping is about it,"
+      },
+      {
+        "start": 4.8,
+        "end": 6.3,
+        "text": "but I wonder if I could do"
+      },
+      {
+        "start": 6.3,
+        "end": 8,
+        "text": "like a 360 off of something..."
+      }
+    ],
+    "file": "media/raw/tw_WonderfulImportantDragonflyTBTacoRight-CWTsC6y6flyr8fMb.mp4",
+    "start": 0,
+    "end": 10,
+    "credit": "twitch.tv/zoreee",
+    "caption": "First bike trick attempt",
+    "url": "https://www.twitch.tv/zoreee/clip/WonderfulImportantDragonflyTBTacoRight-CWTsC6y6flyr8fMb",
+    "twitch": "zoreee",
+    "views": 2183,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. While talking about wanting to practice bicycle tricks in GTA 6, ZoReee crashes straight into a highway guardrail and flips over the edge. Source: https://www.twitch.tv/zoreee/clip/WonderfulImportantDragonflyTBTacoRight-CWTsC6y6flyr8fMb (2183 views). Change the on-screen hook with: hook S174: NEW TEXT"
+}

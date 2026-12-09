@@ -1,0 +1,60 @@
+{
+  "id": "S178",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-10T12:00:00+01:00",
+  "credit": "Vinesauce",
+  "category": "streamer",
+  "media": "media/edits/S178.mp4",
+  "media_x": "media/edits/S178_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S178.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S178_x.mp4",
+  "hook": "GTA 6 has a special death screen for frogs",
+  "captions": {
+    "x": "Vinesauce found the most unique death screen in GTA 6 🐸\n\n🎥 Vinesauce on Twitch",
+    "tiktok": "Vinesauce found the most unique death screen in GTA 6 🐸 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Vinesauce found the most unique death screen in GTA 6 🐸 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Vinesauce found the most unique death screen in GTA 6 🐸\n\n🎥 Vinesauce on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Vinesauce discovers a unique death screen while playing as a frog in GTA 6.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 21,
+        "end": 23,
+        "text": "Be careful. You are still weak."
+      }
+    ],
+    "file": "media/raw/tw_InnocentMushyYogurtFailFish-vJq0R-dqkmIaH8vY.mp4",
+    "start": 19,
+    "end": 28,
+    "credit": "twitch.tv/vinesauce",
+    "caption": "He actually croaked",
+    "url": "https://www.twitch.tv/vinesauce/clip/InnocentMushyYogurtFailFish-vJq0R-dqkmIaH8vY",
+    "twitch": "vinesauce",
+    "views": 412,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.21,
+        "w": 0.15,
+        "x": 0.015,
+        "y": 0.55
+      }
+    }
+  },
+  "notes": "quality 8/10. Vinesauce discovers a unique death screen while playing as a frog in GTA 6. Source: https://www.twitch.tv/vinesauce/clip/InnocentMushyYogurtFailFish-vJq0R-dqkmIaH8vY (412 views). Change the on-screen hook with: hook S178: NEW TEXT"
+}

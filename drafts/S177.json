@@ -1,0 +1,75 @@
+{
+  "id": "S177",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-10T11:00:00+01:00",
+  "credit": "MoogPlays",
+  "category": "streamer",
+  "media": "media/edits/S177.mp4",
+  "media_x": "media/edits/S177_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S177.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S177_x.mp4",
+  "hook": "When taking a sharp corner in GTA 6 goes wrong",
+  "captions": {
+    "x": "MoogPlays took that Vice City corner a little too fast 😅\n\n🎥 MoogPlays on Twitch",
+    "tiktok": "MoogPlays took that Vice City corner a little too fast 😅 🎥 MoogPlays on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "MoogPlays took that Vice City corner a little too fast 😅 🎥 MoogPlays on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "MoogPlays took that Vice City corner a little too fast 😅\n\n🎥 MoogPlays on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 7,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "MoogPlays turns a corner too fast in GTA 6, crashing her sports car into a traffic light pole and two pedestrians.",
+    "model": "gemini-flash-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 4,
+        "end": 5.5,
+        "text": "For what?!"
+      },
+      {
+        "start": 6.8,
+        "end": 8.5,
+        "text": "Oh my god, I'm sorry."
+      },
+      {
+        "start": 8.6,
+        "end": 10.9,
+        "text": "We don't even have"
+      },
+      {
+        "start": 10.9,
+        "end": 12.4,
+        "text": "the f***ing cops, man."
+      }
+    ],
+    "file": "media/raw/tw_AttractiveSavageSalsifyGrammarKing-wTooPnY5DsemWKHJ.mp4",
+    "start": 3.8,
+    "end": 12.5,
+    "credit": "twitch.tv/moogplays",
+    "caption": "Best driver in Vice City",
+    "url": "https://www.twitch.tv/moogplays/clip/AttractiveSavageSalsifyGrammarKing-wTooPnY5DsemWKHJ",
+    "twitch": "moogplays",
+    "views": 482,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.25,
+        "w": 0.17,
+        "x": 0.01,
+        "y": 0.36
+      }
+    }
+  },
+  "notes": "quality 7/10. MoogPlays turns a corner too fast in GTA 6, crashing her sports car into a traffic light pole and two pedestrians. Source: https://www.twitch.tv/moogplays/clip/AttractiveSavageSalsifyGrammarKing-wTooPnY5DsemWKHJ (482 views). Change the on-screen hook with: hook S177: NEW TEXT"
+}

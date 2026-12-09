@@ -1,0 +1,80 @@
+{
+  "id": "S176",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-10T10:00:00+01:00",
+  "credit": "AdrianaChechik_",
+  "category": "streamer",
+  "media": "media/edits/S176.mp4",
+  "media_x": "media/edits/S176_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S176.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S176_x.mp4",
+  "hook": "Adriana thought she was a bad driver until this happened",
+  "captions": {
+    "x": "AdrianaChechik_ found someone even worse at driving than her. 😂\n\n🎥 AdrianaChechik_ on Twitch",
+    "tiktok": "AdrianaChechik_ found someone even worse at driving than her. 😂 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "AdrianaChechik_ found someone even worse at driving than her. 😂 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "AdrianaChechik_ found someone even worse at driving than her. 😂\n\n🎥 AdrianaChechik_ on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "AdrianaChechik_ is driving through Vice City and criticizing her own driving skills just as an NPC on a motorcycle gets violently hit by a car in front of her.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 18.5,
+        "end": 20.5,
+        "text": "Okay, I might not be the best driver"
+      },
+      {
+        "start": 20.5,
+        "end": 21.5,
+        "text": "in this car."
+      },
+      {
+        "start": 21.5,
+        "end": 23.5,
+        "text": "It's the car though, the car sucks."
+      },
+      {
+        "start": 23.5,
+        "end": 25,
+        "text": "Oh sh**!"
+      },
+      {
+        "start": 25,
+        "end": 27.5,
+        "text": "I mean I can't be as bad as that f***ing guy!"
+      }
+    ],
+    "file": "media/raw/tw_TenaciousSillyBarracudaWTRuck-mgZWZd8R2AVo-_VS.mp4",
+    "start": 18.5,
+    "end": 29.5,
+    "credit": "twitch.tv/adrianachechik_",
+    "caption": "Wait for the NPC at the end",
+    "url": "https://www.twitch.tv/adrianachechik_/clip/TenaciousSillyBarracudaWTRuck-mgZWZd8R2AVo-_VS",
+    "twitch": "adrianachechik_",
+    "views": 686,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.4,
+        "w": 0.2,
+        "x": 0.01,
+        "y": 0.45
+      }
+    }
+  },
+  "notes": "quality 8/10. AdrianaChechik_ is driving through Vice City and criticizing her own driving skills just as an NPC on a motorcycle gets violently hit by a car in front of her. Source: https://www.twitch.tv/adrianachechik_/clip/TenaciousSillyBarracudaWTRuck-mgZWZd8R2AVo-_VS (686 views). Change the on-screen hook with: hook S176: NEW TEXT"
+}

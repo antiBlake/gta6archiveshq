@@ -1,0 +1,54 @@
+{
+  "id": "S170",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-09T09:00:00+01:00",
+  "credit": "MissMikkaa",
+  "category": "streamer",
+  "media": "media/edits/S170.mp4",
+  "media_x": "media/edits/S170_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S170.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-09_S170_x.mp4",
+  "hook": "This scary ghost encounter in GTA 6 is terrifying",
+  "captions": {
+    "x": "MissMikkaa got completely spooked exploring this creepy cave! 👻\n\n🎥 MissMikkaa on Twitch",
+    "tiktok": "MissMikkaa got completely spooked exploring this creepy cave! 👻 🎥 MissMikkaa on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "MissMikkaa got completely spooked exploring this creepy cave! 👻 🎥 MissMikkaa on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "MissMikkaa got completely spooked exploring this creepy cave! 👻\n\n🎥 MissMikkaa on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "MissMikkaa gets spooked by a ghost in a dark cave in GTA 6 and falls down a deep hole.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 15.655,
+        "end": 17.585,
+        "text": "Join me!"
+      }
+    ],
+    "file": "media/raw/tw_StupidStrangeStarCorgiDerp-I5FXJJkryDuGFnfd.mp4",
+    "start": 12,
+    "end": 28,
+    "credit": "twitch.tv/missmikkaa",
+    "caption": "What is that ghost?",
+    "url": "https://www.twitch.tv/missmikkaa/clip/StupidStrangeStarCorgiDerp-I5FXJJkryDuGFnfd",
+    "twitch": "missmikkaa",
+    "views": 326,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. MissMikkaa gets spooked by a ghost in a dark cave in GTA 6 and falls down a deep hole. Source: https://www.twitch.tv/missmikkaa/clip/StupidStrangeStarCorgiDerp-I5FXJJkryDuGFnfd (326 views). Change the on-screen hook with: hook S170: NEW TEXT"
+}

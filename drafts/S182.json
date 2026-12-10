@@ -1,0 +1,70 @@
+{
+  "id": "S182",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-10T16:00:00+01:00",
+  "credit": "MissMikkaa",
+  "category": "streamer",
+  "media": "media/edits/S182.mp4",
+  "media_x": "media/edits/S182_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S182.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S182_x.mp4",
+  "hook": "Timing the water jets in GTA 6 is impossible",
+  "captions": {
+    "x": "MissMikkaa finds out that the fire truck physics in GTA 6 are no joke 😂\n\n🎥 MissMikkaa on Twitch",
+    "tiktok": "MissMikkaa finds out that the fire truck physics in GTA 6 are no joke 😂 🎥 MissMikkaa on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "MissMikkaa finds out that the fire truck physics in GTA 6 are no joke 😂 🎥 MissMikkaa on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "MissMikkaa finds out that the fire truck physics in GTA 6 are no joke 😂\n\n🎥 MissMikkaa on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A character in GTA 6 gets repeatedly knocked over by high-pressure water from a fire truck while trying to reach their motorcycle.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 38.8,
+        "end": 40,
+        "text": "No, no, no, between the..."
+      },
+      {
+        "start": 40,
+        "end": 41.2,
+        "text": "...between the squirts!"
+      },
+      {
+        "start": 44.5,
+        "end": 46,
+        "text": "Stop it!"
+      }
+    ],
+    "file": "media/raw/tw_ColdbloodedMistyFennelSpicyBoy-kopoq9WoSaW5sgB-.mp4",
+    "start": 38.5,
+    "end": 46.5,
+    "credit": "twitch.tv/missmikkaa",
+    "caption": "Between the squirts",
+    "url": "https://www.twitch.tv/missmikkaa/clip/ColdbloodedMistyFennelSpicyBoy-kopoq9WoSaW5sgB-",
+    "twitch": "missmikkaa",
+    "views": 473,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.43,
+        "w": 0.21,
+        "x": 0.77,
+        "y": 0.52
+      }
+    }
+  },
+  "notes": "quality 8/10. A character in GTA 6 gets repeatedly knocked over by high-pressure water from a fire truck while trying to reach their motorcycle. Source: https://www.twitch.tv/missmikkaa/clip/ColdbloodedMistyFennelSpicyBoy-kopoq9WoSaW5sgB- (473 views). Change the on-screen hook with: hook S182: NEW TEXT"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "S180",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-10T14:00:00+01:00",
+  "credit": "Ludwig",
+  "category": "streamer",
+  "media": "media/edits/S180.mp4",
+  "media_x": "media/edits/S180_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S180.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S180_x.mp4",
+  "hook": "Ludwig trying to land in this GTA 6 pool",
+  "captions": {
+    "x": "Ludwig barely made it into the pool after hitting every obstacle on the way down 😅\n\n🎥 Ludwig on Twitch",
+    "tiktok": "Ludwig barely made it into the pool after hitting every obstacle on the way down 😅 🎥 Ludwig on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Ludwig barely made it into the pool after hitting every obstacle on the way down 😅 🎥 Ludwig on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Ludwig barely made it into the pool after hitting every obstacle on the way down 😅\n\n🎥 Ludwig on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Ludwig parachutes into a resort pool in GTA 6, hitting a tree and a lounge chair before splashing into the water.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "Please don't do"
+      },
+      {
+        "start": 1.5,
+        "end": 3,
+        "text": "this to me"
+      },
+      {
+        "start": 6.2,
+        "end": 7.3,
+        "text": "Does that count?"
+      },
+      {
+        "start": 7.3,
+        "end": 8.4,
+        "text": "Does that count?"
+      },
+      {
+        "start": 8.4,
+        "end": 9.5,
+        "text": "I think it counts"
+      },
+      {
+        "start": 9.5,
+        "end": 11,
+        "text": "I think that f***ing counts"
+      }
+    ],
+    "file": "media/raw/tw_AffluentSavageSageFloof-4bYi3a1D495j_Aoo.mp4",
+    "start": 0,
+    "end": 11,
+    "credit": "twitch.tv/ludwig",
+    "caption": "Did that count?",
+    "url": "https://www.twitch.tv/ludwig/clip/AffluentSavageSageFloof-4bYi3a1D495j_Aoo",
+    "twitch": "ludwig",
+    "views": 944,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.224,
+        "w": 0.175,
+        "x": 0.012,
+        "y": 0.372
+      }
+    }
+  },
+  "notes": "quality 8/10. Ludwig parachutes into a resort pool in GTA 6, hitting a tree and a lounge chair before splashing into the water. Source: https://www.twitch.tv/ludwig/clip/AffluentSavageSageFloof-4bYi3a1D495j_Aoo (944 views). Change the on-screen hook with: hook S180: NEW TEXT"
+}

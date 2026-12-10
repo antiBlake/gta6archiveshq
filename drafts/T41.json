@@ -7,7 +7,7 @@
     "instagram"
   ],
   "status": "approved",
-  "slot": "2026-12-10T21:00:00+01:00",
+  "slot": "2026-12-10T21:00:00+00:00",
   "credit": "HarmNone",
   "category": "guide",
   "media": "media/edits/T41.mp4",
@@ -89,5 +89,10 @@
   },
   "notes": "quality 9/10. HarmNone explains where to find a Buckingham Windsor with bullet-resistant windows and tires in GTA 6. From HarmNone: https://youtu.be/6s41KMNp9Os?t=45 (found by search). Change the on-screen hook with: hook T41: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UC9MtBNcpiFJwFTkt__BDulg",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "youtube",
+    "instagram"
+  ]
 }

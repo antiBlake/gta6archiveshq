@@ -66,5 +66,9 @@
       }
     }
   },
-  "notes": "quality 9/10. TypicalGamer opens a garage door while carrying a body and is immediately attacked by a tiger. Source: https://www.twitch.tv/typicalgamer/clip/PleasantPlacidLasagnaStinkyCheese-jviUmK8ty-KWjsGe (923 views). Change the on-screen hook with: hook S185: NEW TEXT"
+  "notes": "quality 9/10. TypicalGamer opens a garage door while carrying a body and is immediately attacked by a tiger. Source: https://www.twitch.tv/typicalgamer/clip/PleasantPlacidLasagnaStinkyCheese-jviUmK8ty-KWjsGe (923 views). Change the on-screen hook with: hook S185: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

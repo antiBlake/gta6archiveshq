@@ -7,7 +7,7 @@
     "instagram"
   ],
   "status": "approved",
-  "slot": "2026-12-10T22:00:00+01:00",
+  "slot": "2026-12-10T22:00:00+00:00",
   "credit": "Canooon",
   "category": "creator",
   "media": "media/edits/C9.mp4",
@@ -65,5 +65,9 @@
   },
   "notes": "quality 8/10. CaseOh laughs hysterically at the funny dialogue during a jewelry store heist in GTA 6. From Canooon: https://youtu.be/rBwVxbmT7xc?t=1536 (found by search). Change the on-screen hook with: hook C9: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UC8f80fwHF6nGLal5_1x0Slw",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

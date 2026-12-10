@@ -1,0 +1,70 @@
+{
+  "id": "S185",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-10T21:00:00+01:00",
+  "credit": "TypicalGamer",
+  "category": "streamer",
+  "media": "media/edits/S185.mp4",
+  "media_x": "media/edits/S185_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S185.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S185_x.mp4",
+  "hook": "Opening the wrong garage door in GTA 6",
+  "captions": {
+    "x": "TypicalGamer found out the hard way that some people keep wild pets in Vice City 🐯\n\n🎥 TypicalGamer on Twitch",
+    "tiktok": "TypicalGamer found out the hard way that some people keep wild pets in Vice City 🐯 🎥 TypicalGamer on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "TypicalGamer found out the hard way that some people keep wild pets in Vice City 🐯 🎥 TypicalGamer on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "TypicalGamer found out the hard way that some people keep wild pets in Vice City 🐯\n\n🎥 TypicalGamer on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 9,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "TypicalGamer opens a garage door while carrying a body and is immediately attacked by a tiger.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5.8,
+        "end": 6.8,
+        "text": "Oh shoot!"
+      },
+      {
+        "start": 7.1,
+        "end": 9.1,
+        "text": "Oh my gosh!"
+      },
+      {
+        "start": 12.1,
+        "end": 14,
+        "text": "Oh my gosh!"
+      }
+    ],
+    "file": "media/raw/tw_PleasantPlacidLasagnaStinkyCheese-jviUmK8ty-KWjsGe.mp4",
+    "start": 4,
+    "end": 14,
+    "credit": "twitch.tv/typicalgamer",
+    "caption": "Never open a random garage",
+    "url": "https://www.twitch.tv/typicalgamer/clip/PleasantPlacidLasagnaStinkyCheese-jviUmK8ty-KWjsGe",
+    "twitch": "typicalgamer",
+    "views": 923,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.23,
+        "w": 0.18,
+        "x": 0.02,
+        "y": 0.41
+      }
+    }
+  },
+  "notes": "quality 9/10. TypicalGamer opens a garage door while carrying a body and is immediately attacked by a tiger. Source: https://www.twitch.tv/typicalgamer/clip/PleasantPlacidLasagnaStinkyCheese-jviUmK8ty-KWjsGe (923 views). Change the on-screen hook with: hook S185: NEW TEXT"
+}

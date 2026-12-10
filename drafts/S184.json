@@ -1,0 +1,95 @@
+{
+  "id": "S184",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-10T18:00:00+01:00",
+  "credit": "Aryssa614",
+  "category": "streamer",
+  "media": "media/edits/S184.mp4",
+  "media_x": "media/edits/S184_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S184.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S184_x.mp4",
+  "hook": "Accidentally making a GTA 6 fail look cinematic",
+  "captions": {
+    "x": "Aryssa614 accidentally turned on a filter at the perfect moment during this GTA 6 encounter. 😂\n\n🎥 Aryssa614 on Twitch",
+    "tiktok": "Aryssa614 accidentally turned on a filter at the perfect moment during this GTA 6 encounter. 😂 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Aryssa614 accidentally turned on a filter at the perfect moment during this GTA 6 encounter. 😂 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Aryssa614 accidentally turned on a filter at the perfect moment during this GTA 6 encounter. 😂\n\n🎥 Aryssa614 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "Aryssa614 accidentally activates a camera filter just as an NPC falls off a building, creating a funny cinematic effect.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3.1,
+        "end": 4.5,
+        "text": "Is he trying to replicate"
+      },
+      {
+        "start": 4.6,
+        "end": 5.5,
+        "text": "another bird?"
+      },
+      {
+        "start": 5.6,
+        "end": 7.8,
+        "text": "What the f*** is he wearing?"
+      },
+      {
+        "start": 9.4,
+        "end": 11.2,
+        "text": "Oh! Oh s***!"
+      },
+      {
+        "start": 12.5,
+        "end": 13.5,
+        "text": "God... ow..."
+      },
+      {
+        "start": 14.5,
+        "end": 15.8,
+        "text": "Oops, I turned on the filter"
+      },
+      {
+        "start": 15.9,
+        "end": 17.2,
+        "text": "at that moment."
+      },
+      {
+        "start": 17.3,
+        "end": 19,
+        "text": "I made it cinematic."
+      }
+    ],
+    "file": "media/raw/tw_NurturingElegantAirGuitarVoteNay-hD8BgMHy7lDwoM2q.mp4",
+    "start": 3,
+    "end": 19,
+    "credit": "twitch.tv/aryssa614",
+    "caption": "The timing was perfect",
+    "url": "https://www.twitch.tv/aryssa614/clip/NurturingElegantAirGuitarVoteNay-hD8BgMHy7lDwoM2q",
+    "twitch": "aryssa614",
+    "views": 316,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.495,
+        "w": 0.198,
+        "x": 0.013,
+        "y": 0.302
+      }
+    }
+  },
+  "notes": "quality 8/10. Aryssa614 accidentally activates a camera filter just as an NPC falls off a building, creating a funny cinematic effect. Source: https://www.twitch.tv/aryssa614/clip/NurturingElegantAirGuitarVoteNay-hD8BgMHy7lDwoM2q (316 views). Change the on-screen hook with: hook S184: NEW TEXT"
+}

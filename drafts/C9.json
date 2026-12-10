@@ -1,0 +1,69 @@
+{
+  "id": "C9",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-12-10T22:00:00+01:00",
+  "credit": "Canooon",
+  "category": "creator",
+  "media": "media/edits/C9.mp4",
+  "media_x": "media/edits/C9_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_C9.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_C9_x.mp4",
+  "hook": "CaseOh's reaction to the GTA 6 heist dialogue",
+  "captions": {
+    "x": "CaseOh loses it over the NPC dialogue during a jewelry store heist by Canooon 😂\n\n🎥 Canooon on YouTube",
+    "tiktok": "CaseOh loses it over the NPC dialogue during a jewelry store heist by Canooon 😂 🎥 Canooon on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "CaseOh loses it over the NPC dialogue during a jewelry store heist by Canooon 😂 🎥 Canooon on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "CaseOh loses it over the NPC dialogue during a jewelry store heist by Canooon 😂\n\n🎥 Canooon on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "CaseOh laughs hysterically at the funny dialogue during a jewelry store heist in GTA 6.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 44.2,
+        "end": 45.3,
+        "text": "That's eight!"
+      },
+      {
+        "start": 45.4,
+        "end": 47.8,
+        "text": "Yeah, 420, 24/7, baby."
+      },
+      {
+        "start": 47.9,
+        "end": 49.2,
+        "text": "Shut the f*** up!"
+      }
+    ],
+    "file": "media/raw/C9_rBwVxbmT7xc.mp4",
+    "start": 44.2,
+    "end": 51.5,
+    "credit": "Canooon",
+    "caption": "The heist dialogue is wild",
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.25,
+        "w": 0.18,
+        "x": 0.015,
+        "y": 0.23
+      }
+    },
+    "url": "https://www.youtube.com/watch?v=rBwVxbmT7xc&t=1536s"
+  },
+  "notes": "quality 8/10. CaseOh laughs hysterically at the funny dialogue during a jewelry store heist in GTA 6. From Canooon: https://youtu.be/rBwVxbmT7xc?t=1536 (found by search). Change the on-screen hook with: hook C9: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UC8f80fwHF6nGLal5_1x0Slw",
+  "auto_approved": true
+}

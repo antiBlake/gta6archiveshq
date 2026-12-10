@@ -1,0 +1,93 @@
+{
+  "id": "T41",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-12-10T21:00:00+01:00",
+  "credit": "HarmNone",
+  "category": "guide",
+  "media": "media/edits/T41.mp4",
+  "media_x": "media/edits/T41_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_T41.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_T41_x.mp4",
+  "hook": "The best getaway car in GTA 6 is hidden in plain sight",
+  "captions": {
+    "x": "HarmNone shows us where to find a car with bulletproof tires and windows. 🚗\n⚠️ Mission spoilers\n\n🎥 HarmNone on YouTube",
+    "tiktok": "HarmNone shows us where to find a car with bulletproof tires and windows. 🚗\n⚠️ Mission spoilers 🎥 HarmNone on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "HarmNone shows us where to find a car with bulletproof tires and windows. 🚗\n⚠️ Mission spoilers 🎥 HarmNone on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "HarmNone shows us where to find a car with bulletproof tires and windows. 🚗\n⚠️ Mission spoilers\n\n🎥 HarmNone on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 9,
+    "confidence": 1,
+    "reasons": [],
+    "what": "HarmNone explains where to find a Buckingham Windsor with bullet-resistant windows and tires in GTA 6.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 2.5,
+        "text": "Sound for Sound studio hideout."
+      },
+      {
+        "start": 3,
+        "end": 5,
+        "text": "Now this particular Windsor features"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "text": "bullet resistant windows all around"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "text": "when you put the roof up,"
+      },
+      {
+        "start": 9,
+        "end": 11.5,
+        "text": "and it also features bulletproof tires."
+      },
+      {
+        "start": 12,
+        "end": 14,
+        "text": "Now you can take this vehicle,"
+      },
+      {
+        "start": 14,
+        "end": 15.5,
+        "text": "register it for yourself"
+      },
+      {
+        "start": 15.5,
+        "end": 16.5,
+        "text": "and you're going to keep"
+      },
+      {
+        "start": 16.5,
+        "end": 17.5,
+        "text": "all of these special properties."
+      }
+    ],
+    "file": "media/raw/T41_6s41KMNp9Os.mp4",
+    "start": 0,
+    "end": 17.5,
+    "credit": "HarmNone",
+    "caption": "Best getaway car location",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=6s41KMNp9Os&t=45s"
+  },
+  "notes": "quality 9/10. HarmNone explains where to find a Buckingham Windsor with bullet-resistant windows and tires in GTA 6. From HarmNone: https://youtu.be/6s41KMNp9Os?t=45 (found by search). Change the on-screen hook with: hook T41: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UC9MtBNcpiFJwFTkt__BDulg",
+  "auto_approved": true
+}

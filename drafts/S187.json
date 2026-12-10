@@ -1,0 +1,100 @@
+{
+  "id": "S187",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-10T23:00:00+01:00",
+  "credit": "MissMikkaa",
+  "category": "streamer",
+  "media": "media/edits/S187.mp4",
+  "media_x": "media/edits/S187_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S187.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S187_x.mp4",
+  "hook": "The ragdoll physics in GTA 6 are a bit too realistic",
+  "captions": {
+    "x": "MissMikkaa couldn't believe how far her character fell after this highway accident. 😂\n\n🎥 MissMikkaa on Twitch",
+    "tiktok": "MissMikkaa couldn't believe how far her character fell after this highway accident. 😂 🎥 MissMikkaa on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "MissMikkaa couldn't believe how far her character fell after this highway accident. 😂 🎥 MissMikkaa on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "MissMikkaa couldn't believe how far her character fell after this highway accident. 😂\n\n🎥 MissMikkaa on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "A player crashes their motorcycle on a highway, flies over the railing, and falls to their death under the bridge.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5.5,
+        "end": 6.5,
+        "text": "Oh!"
+      },
+      {
+        "start": 6.5,
+        "end": 8,
+        "text": "Ooh! Oh no!"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "text": "Oh god, uh oh."
+      },
+      {
+        "start": 9,
+        "end": 10.5,
+        "text": "That's bad. Oh,"
+      },
+      {
+        "start": 10.5,
+        "end": 11.5,
+        "text": "that's really bad."
+      },
+      {
+        "start": 11.5,
+        "end": 12.5,
+        "text": "Lucia, I'm sorry."
+      },
+      {
+        "start": 12.5,
+        "end": 14.5,
+        "text": "Holy sh*t!"
+      },
+      {
+        "start": 14.5,
+        "end": 15.5,
+        "text": "Oh!"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "text": "Not on there."
+      }
+    ],
+    "file": "media/raw/tw_TenuousEphemeralLEDDatBoi-b-V8N4rCYE6z4dqF.mp4",
+    "start": 4.5,
+    "end": 18,
+    "credit": "twitch.tv/missmikkaa",
+    "caption": "Wait for the second fall",
+    "url": "https://www.twitch.tv/missmikkaa/clip/TenuousEphemeralLEDDatBoi-b-V8N4rCYE6z4dqF",
+    "twitch": "missmikkaa",
+    "views": 409,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.52,
+        "w": 0.27,
+        "x": 0.73,
+        "y": 0.48
+      }
+    }
+  },
+  "notes": "quality 8/10. A player crashes their motorcycle on a highway, flies over the railing, and falls to their death under the bridge. Source: https://www.twitch.tv/missmikkaa/clip/TenuousEphemeralLEDDatBoi-b-V8N4rCYE6z4dqF (409 views). Change the on-screen hook with: hook S187: NEW TEXT"
+}

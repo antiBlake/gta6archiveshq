@@ -56,5 +56,9 @@
       }
     }
   },
-  "notes": "quality 8/10. Vinesauce discovers a unique death screen while playing as a frog in GTA 6. Source: https://www.twitch.tv/vinesauce/clip/InnocentMushyYogurtFailFish-vJq0R-dqkmIaH8vY (412 views). Change the on-screen hook with: hook S178: NEW TEXT"
+  "notes": "quality 8/10. Vinesauce discovers a unique death screen while playing as a frog in GTA 6. Source: https://www.twitch.tv/vinesauce/clip/InnocentMushyYogurtFailFish-vJq0R-dqkmIaH8vY (412 views). Change the on-screen hook with: hook S178: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

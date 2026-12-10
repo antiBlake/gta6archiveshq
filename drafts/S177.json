@@ -71,5 +71,8 @@
       }
     }
   },
-  "notes": "quality 7/10. MoogPlays turns a corner too fast in GTA 6, crashing her sports car into a traffic light pole and two pedestrians. Source: https://www.twitch.tv/moogplays/clip/AttractiveSavageSalsifyGrammarKing-wTooPnY5DsemWKHJ (482 views). Change the on-screen hook with: hook S177: NEW TEXT"
+  "notes": "quality 7/10. MoogPlays turns a corner too fast in GTA 6, crashing her sports car into a traffic light pole and two pedestrians. Source: https://www.twitch.tv/moogplays/clip/AttractiveSavageSalsifyGrammarKing-wTooPnY5DsemWKHJ (482 views). Change the on-screen hook with: hook S177: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

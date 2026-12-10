@@ -76,5 +76,9 @@
       }
     }
   },
-  "notes": "quality 8/10. AdrianaChechik_ is driving through Vice City and criticizing her own driving skills just as an NPC on a motorcycle gets violently hit by a car in front of her. Source: https://www.twitch.tv/adrianachechik_/clip/TenaciousSillyBarracudaWTRuck-mgZWZd8R2AVo-_VS (686 views). Change the on-screen hook with: hook S176: NEW TEXT"
+  "notes": "quality 8/10. AdrianaChechik_ is driving through Vice City and criticizing her own driving skills just as an NPC on a motorcycle gets violently hit by a car in front of her. Source: https://www.twitch.tv/adrianachechik_/clip/TenaciousSillyBarracudaWTRuck-mgZWZd8R2AVo-_VS (686 views). Change the on-screen hook with: hook S176: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

@@ -1,0 +1,75 @@
+{
+  "id": "S183",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-10T17:00:00+01:00",
+  "credit": "Aryssa614",
+  "category": "streamer",
+  "media": "media/edits/S183.mp4",
+  "media_x": "media/edits/S183_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S183.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S183_x.mp4",
+  "hook": "The wildlife details in GTA 6 are actually insane",
+  "captions": {
+    "x": "Aryssa614 found a hidden detail with Dolores the snake. 🐍\n\n🎥 Aryssa614 on Twitch",
+    "tiktok": "Aryssa614 found a hidden detail with Dolores the snake. 🐍 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Aryssa614 found a hidden detail with Dolores the snake. 🐍 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Aryssa614 found a hidden detail with Dolores the snake. 🐍\n\n🎥 Aryssa614 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Aryssa614 finds a snake named Dolores with her eggs in a nest and reacts with excitement to the level of detail.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 14.5,
+        "end": 16.5,
+        "text": "Oh look, Dolores has babies!"
+      },
+      {
+        "start": 16.5,
+        "end": 18.5,
+        "text": "They see the little eggs."
+      },
+      {
+        "start": 18.5,
+        "end": 20.5,
+        "text": "Dolores has babies."
+      },
+      {
+        "start": 20.5,
+        "end": 21.5,
+        "text": "Hi!"
+      }
+    ],
+    "file": "media/raw/tw_ElatedVictoriousBeanSwiftRage-ORePS2GgWzXGv4rk.mp4",
+    "start": 14,
+    "end": 22,
+    "credit": "twitch.tv/aryssa614",
+    "caption": "Dolores is a mom now",
+    "url": "https://www.twitch.tv/aryssa614/clip/ElatedVictoriousBeanSwiftRage-ORePS2GgWzXGv4rk",
+    "twitch": "aryssa614",
+    "views": 327,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.592,
+        "w": 0.208,
+        "x": 0,
+        "y": 0.203
+      }
+    }
+  },
+  "notes": "quality 8/10. Aryssa614 finds a snake named Dolores with her eggs in a nest and reacts with excitement to the level of detail. Source: https://www.twitch.tv/aryssa614/clip/ElatedVictoriousBeanSwiftRage-ORePS2GgWzXGv4rk (327 views). Change the on-screen hook with: hook S183: NEW TEXT"
+}

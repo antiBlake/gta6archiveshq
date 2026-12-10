@@ -1,0 +1,100 @@
+{
+  "id": "S189",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-11T09:00:00+01:00",
+  "credit": "QuarterJade",
+  "category": "streamer",
+  "media": "media/edits/S189.mp4",
+  "media_x": "media/edits/S189_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S189.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S189_x.mp4",
+  "hook": "GTA 6 NPCs are doing way too much for the clout",
+  "captions": {
+    "x": "QuarterJade couldn't believe this NPC's dedication to his stream 😂\n\n🎥 QuarterJade on Twitch",
+    "tiktok": "QuarterJade couldn't believe this NPC's dedication to his stream 😂 🎥 QuarterJade on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "QuarterJade couldn't believe this NPC's dedication to his stream 😂 🎥 QuarterJade on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "QuarterJade couldn't believe this NPC's dedication to his stream 😂\n\n🎥 QuarterJade on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 9,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A streamer NPC tries to do a backflip off a bridge in GTA 6 but falls to the ground and gets hit by a car, causing QuarterJade to laugh.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 10,
+        "end": 11.5,
+        "text": "Usually my fans,"
+      },
+      {
+        "start": 11.6,
+        "end": 13.5,
+        "text": "they have to pay for pleasure."
+      },
+      {
+        "start": 13.6,
+        "end": 14.5,
+        "text": "Okay"
+      },
+      {
+        "start": 14.6,
+        "end": 17,
+        "text": "Ahh f***, oh no! Argh!"
+      },
+      {
+        "start": 19,
+        "end": 21,
+        "text": "Genuinely impressive"
+      },
+      {
+        "start": 21.1,
+        "end": 22.5,
+        "text": "Oh!"
+      },
+      {
+        "start": 22.6,
+        "end": 24.5,
+        "text": "[Laughing]"
+      },
+      {
+        "start": 24.6,
+        "end": 26.5,
+        "text": "Are you sure you're okay?"
+      },
+      {
+        "start": 28.5,
+        "end": 29.5,
+        "text": "[Screaming]"
+      }
+    ],
+    "file": "media/raw/tw_GorgeousProductiveSharkKreygasm-q2CXuq1IjfVY0q8k.mp4",
+    "start": 10,
+    "end": 30,
+    "credit": "twitch.tv/quarterjade",
+    "caption": "NPC clout chasing gone wrong",
+    "url": "https://www.twitch.tv/quarterjade/clip/GorgeousProductiveSharkKreygasm-q2CXuq1IjfVY0q8k",
+    "twitch": "quarterjade",
+    "views": 327,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.318,
+        "w": 0.152,
+        "x": 0.024,
+        "y": 0.128
+      }
+    }
+  },
+  "notes": "quality 9/10. A streamer NPC tries to do a backflip off a bridge in GTA 6 but falls to the ground and gets hit by a car, causing QuarterJade to laugh. Source: https://www.twitch.tv/quarterjade/clip/GorgeousProductiveSharkKreygasm-q2CXuq1IjfVY0q8k (327 views). Change the on-screen hook with: hook S189: NEW TEXT"
+}

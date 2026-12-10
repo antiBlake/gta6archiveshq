@@ -1,0 +1,105 @@
+{
+  "id": "S181",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-10T15:00:00+01:00",
+  "credit": "Swagg",
+  "category": "streamer",
+  "media": "media/edits/S181.mp4",
+  "media_x": "media/edits/S181_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S181.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S181_x.mp4",
+  "hook": "Swagg found out how hard the GTA 6 cops are",
+  "captions": {
+    "x": "Swagg tried his best to survive this intense GTA 6 shootout 💀\n\n🎥 Swagg on Twitch",
+    "tiktok": "Swagg tried his best to survive this intense GTA 6 shootout 💀 🎥 Swagg on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Swagg tried his best to survive this intense GTA 6 shootout 💀 🎥 Swagg on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Swagg tried his best to survive this intense GTA 6 shootout 💀\n\n🎥 Swagg on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Lucia gets into an intense shootout with the police and SWAT team before getting killed.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 10,
+        "end": 11.5,
+        "text": "I'll finish you my f***in' self!"
+      },
+      {
+        "start": 11.5,
+        "end": 13,
+        "text": "Switch guns, switch guns!"
+      },
+      {
+        "start": 13,
+        "end": 14.2,
+        "text": "Out of ammo, switch guns."
+      },
+      {
+        "start": 14.2,
+        "end": 15.5,
+        "text": "I'm right here, motherf***er!"
+      },
+      {
+        "start": 15.5,
+        "end": 18,
+        "text": "Use your focus."
+      },
+      {
+        "start": 18,
+        "end": 20,
+        "text": "Heal, heal, heal, heal."
+      },
+      {
+        "start": 20,
+        "end": 23,
+        "text": "The minigun is shooting you."
+      },
+      {
+        "start": 23,
+        "end": 24,
+        "text": "Oh sh*t, b*tch!"
+      },
+      {
+        "start": 24,
+        "end": 26,
+        "text": "No, sorry! I didn't mean that."
+      },
+      {
+        "start": 26,
+        "end": 28,
+        "text": "I did not mean that."
+      }
+    ],
+    "file": "media/raw/tw_BraveObeseOysterFailFish-BA7iyDJYN1GufIDz.mp4",
+    "start": 9,
+    "end": 28,
+    "credit": "twitch.tv/swagg",
+    "caption": "The SWAT team is relentless",
+    "url": "https://www.twitch.tv/swagg/clip/BraveObeseOysterFailFish-BA7iyDJYN1GufIDz",
+    "twitch": "swagg",
+    "views": 721,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.43,
+        "w": 0.25,
+        "x": 0.73,
+        "y": 0.37
+      }
+    }
+  },
+  "notes": "quality 8/10. Lucia gets into an intense shootout with the police and SWAT team before getting killed. Source: https://www.twitch.tv/swagg/clip/BraveObeseOysterFailFish-BA7iyDJYN1GufIDz (721 views). Change the on-screen hook with: hook S181: NEW TEXT"
+}

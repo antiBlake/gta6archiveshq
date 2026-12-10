@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T04:40:10.049Z",
+  "updated": "2026-12-10T08:48:23.629Z",
   "posts": 35,
   "platforms": {
     "youtube": {
@@ -50,7 +50,7 @@
     },
     "vanillamace": {
       "n": 1,
-      "score": 0.98
+      "score": 1
     },
     "NickEh30": {
       "n": 1,
@@ -88,7 +88,7 @@
     },
     "guide": {
       "n": 11,
-      "score": 17.86
+      "score": 17.98
     },
     "viral": {
       "n": 3,
@@ -124,7 +124,7 @@
     },
     ">50s": {
       "n": 7,
-      "score": 0.95
+      "score": 1
     },
     "36-50s": {
       "n": 1,
@@ -138,7 +138,7 @@
     },
     "8": {
       "n": 8,
-      "score": 0.94
+      "score": 1
     },
     "9": {
       "n": 5,
@@ -166,7 +166,7 @@
     },
     "17": {
       "n": 2,
-      "score": 310.11
+      "score": 310.85
     },
     "18": {
       "n": 2,
@@ -182,21 +182,21 @@
     },
     "21": {
       "n": 1,
-      "score": 6.37
+      "score": 6.4
     }
   },
   "best_hooks": [
     {
       "hook": "Don't waste money on car upgrades in GTA 6 yet",
       "platform": "youtube",
-      "views": 8528,
-      "score": 809.8
+      "views": 8529,
+      "score": 809.9
     },
     {
       "hook": "GTA 6 horses have the exact same physics as RDR2",
       "platform": "youtube",
-      "views": 6199,
-      "score": 773.8
+      "views": 6223,
+      "score": 775.6
     },
     {
       "hook": "You can actually take your dog on a jet ski in GTA 6",

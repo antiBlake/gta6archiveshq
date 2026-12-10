@@ -1,0 +1,85 @@
+{
+  "id": "S186",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-10T22:00:00+01:00",
+  "credit": "MissMikkaa",
+  "category": "streamer",
+  "media": "media/edits/S186.mp4",
+  "media_x": "media/edits/S186_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S186.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S186_x.mp4",
+  "hook": "The motorcycle physics in GTA 6 are no joke",
+  "captions": {
+    "x": "MissMikkaa learned the hard way that helmets are mandatory in Vice City. 🏍️\n\n🎥 MissMikkaa on Twitch",
+    "tiktok": "MissMikkaa learned the hard way that helmets are mandatory in Vice City. 🏍️ 🎥 MissMikkaa on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "MissMikkaa learned the hard way that helmets are mandatory in Vice City. 🏍️ 🎥 MissMikkaa on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "MissMikkaa learned the hard way that helmets are mandatory in Vice City. 🏍️\n\n🎥 MissMikkaa on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "MissMikkaa crashes her motorcycle on a highway bridge in GTA 6, causing her and her passenger to fall to their deaths.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 4.5,
+        "end": 5.5,
+        "text": "Okay Oh"
+      },
+      {
+        "start": 10.5,
+        "end": 11.5,
+        "text": "Oh no"
+      },
+      {
+        "start": 12.5,
+        "end": 13.5,
+        "text": "Oh that's bad"
+      },
+      {
+        "start": 13.5,
+        "end": 15,
+        "text": "Oh that's really bad"
+      },
+      {
+        "start": 15,
+        "end": 16.5,
+        "text": "Lucia I'm sorry"
+      },
+      {
+        "start": 16.5,
+        "end": 18,
+        "text": "Holy sh*t"
+      }
+    ],
+    "file": "media/raw/tw_SilkySarcasticJaguarDancingBanana-o7pw4yPZJQkVCAvG.mp4",
+    "start": 0,
+    "end": 21,
+    "credit": "twitch.tv/missmikkaa",
+    "caption": "She didn't see that coming",
+    "url": "https://www.twitch.tv/missmikkaa/clip/SilkySarcasticJaguarDancingBanana-o7pw4yPZJQkVCAvG",
+    "twitch": "missmikkaa",
+    "views": 432,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.48,
+        "w": 0.27,
+        "x": 0.73,
+        "y": 0.52
+      }
+    }
+  },
+  "notes": "quality 8/10. MissMikkaa crashes her motorcycle on a highway bridge in GTA 6, causing her and her passenger to fall to their deaths. Source: https://www.twitch.tv/missmikkaa/clip/SilkySarcasticJaguarDancingBanana-o7pw4yPZJQkVCAvG (432 views). Change the on-screen hook with: hook S186: NEW TEXT"
+}

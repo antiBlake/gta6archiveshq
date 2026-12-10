@@ -1,0 +1,75 @@
+{
+  "id": "S188",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-11T08:00:00+01:00",
+  "credit": "Squeex",
+  "category": "streamer",
+  "media": "media/edits/S188.mp4",
+  "media_x": "media/edits/S188_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S188.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-10_S188_x.mp4",
+  "hook": "Squeex accidentally found the French person in GTA 6",
+  "captions": {
+    "x": "Squeex finally completed his bingo board in the most GTA way possible. 🚗\n\n🎥 Squeex on Twitch",
+    "tiktok": "Squeex finally completed his bingo board in the most GTA way possible. 🚗 🎥 Squeex on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Squeex finally completed his bingo board in the most GTA way possible. 🚗 🎥 Squeex on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Squeex finally completed his bingo board in the most GTA way possible. 🚗\n\n🎥 Squeex on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Squeex accidentally hits a pedestrian while driving and realizes it completes his 'find a French person' challenge.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 48,
+        "end": 49.5,
+        "text": "You'll get over it."
+      },
+      {
+        "start": 51,
+        "end": 52,
+        "text": "Oh my god!"
+      },
+      {
+        "start": 52.5,
+        "end": 54.5,
+        "text": "I found a French person!"
+      },
+      {
+        "start": 55,
+        "end": 56.5,
+        "text": "F***!"
+      }
+    ],
+    "file": "media/raw/tw_StormyInspiringTrufflePartyTime-RPcD8UA5VkVkD8ca.mp4",
+    "start": 48,
+    "end": 58,
+    "credit": "twitch.tv/squeex",
+    "caption": "He found the French person",
+    "url": "https://www.twitch.tv/squeex/clip/StormyInspiringTrufflePartyTime-RPcD8UA5VkVkD8ca",
+    "twitch": "squeex",
+    "views": 332,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.23,
+        "w": 0.17,
+        "x": 0.045,
+        "y": 0.22
+      }
+    }
+  },
+  "notes": "quality 8/10. Squeex accidentally hits a pedestrian while driving and realizes it completes his 'find a French person' challenge. Source: https://www.twitch.tv/squeex/clip/StormyInspiringTrufflePartyTime-RPcD8UA5VkVkD8ca (332 views). Change the on-screen hook with: hook S188: NEW TEXT"
+}

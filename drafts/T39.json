@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "incomplete",
   "slot": "2026-12-09T07:00:00+00:00",
   "credit": "TheThirdMeteorite",
   "category": "guide",
@@ -27,7 +27,9 @@
     "reasons": [],
     "what": "The player discovers a hidden caravan in East Lummox County containing a safe with cash and a legendary pistol.",
     "model": "gemini-3-flash-preview",
-    "layout": "full"
+    "layout": "full",
+    "complete": false,
+    "complete_why": "The video cuts off mid-sentence while describing the first pistol and never shows the second one promised in the hook."
   },
   "source": {
     "subs": [

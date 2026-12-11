@@ -12,7 +12,7 @@ import { execFileSync } from 'node:child_process';
 import { ROOT } from './lib/env.mjs';
 import { upload } from './publish.mjs';
 import { riskReasons } from './lib/risk.mjs';
-import { judgeClip, decide } from './lib/gemini.mjs';
+import { judgeClip, completeCut, decide } from './lib/gemini.mjs';
 import { env } from './lib/env.mjs';
 import { BIN, STATE, DRAFTS, SLOTS, log, sh, git, readJSON, drafts, saveDraft, tool, cleanTitle, render, nextSlot, captionsFor } from './lib/clips.mjs';
 
@@ -148,7 +148,7 @@ const SCAN_BUDGET_MS = 25 * 60_000; // a slow network must not hold up re-render
 async function scan() {
   const scanStart = Date.now();
   if (!env.GEMINI_API_KEY) { log('GEMINI_API_KEY missing: not making clips (quality/safety check required)'); return 0; }
-  const sources = readJSON(join(ROOT, 'channels.json'), []).filter((c) => c.youtube || c.search); // Twitch streamers are clipped in the cloud
+  const sources = readJSON(join(ROOT, 'channels.json'), []).filter((c) => (c.youtube || c.search) && c.type !== 'comparison'); // Twitch streamers are clipped in the cloud
   const seenFile = join(STATE, 'yt_seen.json');
   const seen = new Set(readJSON(seenFile, []));
   const all = drafts();
@@ -181,8 +181,8 @@ async function scan() {
         const tpl = t(ch, title);
         const id = nextId(tpl.prefix);
         // download a wider window so Gemini can pick a complete moment inside it
-        const w0 = Math.max(0, ch.type === 'guide' ? m.start : Math.round((m.start + m.end) / 2) - 35);
-        const w1 = Math.min(info.duration, ch.type === 'guide' ? m.start + 90 : w0 + 70);
+        const w0 = Math.max(0, ch.type === 'guide' ? m.start : Math.round((m.start + m.end) / 2) - 50);
+        const w1 = Math.min(info.duration, ch.type === 'guide' ? m.start + 150 : w0 + 110);   // wide enough to hold the whole moment
         const src = `media/raw/${id}_${e.id}.mp4`;
         log(`${id}: ${ch.name} "${info.title}" window ${w0}-${w1}s (${m.how})`);
         try {
@@ -190,15 +190,19 @@ async function scan() {
             '-f', 'bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]', '--merge-output-format', 'mp4', '-o', src, `https://www.youtube.com/watch?v=${e.id}`]);
         } catch (err) { log(`${id}: download failed: ${err.message.split('\n')[0]}`); continue; }
         let v;
-        try { v = await judgeClip(join(ROOT, src), { who: ch.name, kind: ch.type === 'guide' ? 'GTA 6 mission guide / tips video (make it a useful how-to tip)' : ch.type === 'streamer' ? 'streamer video' : 'gameplay video', title: info.title, maxLen: ch.type === 'guide' ? 30 : 20, duration: w1 - w0, layout: 'landscape 16:9 YouTube video' }); }
+        try { v = await judgeClip(join(ROOT, src), { who: ch.name, kind: ch.type === 'guide' ? 'GTA 6 mission guide / tips video (make it a useful how-to tip)' : ch.type === 'streamer' ? 'streamer video' : 'gameplay video', title: info.title, minLen: ch.type === 'guide' ? 12 : 8, maxLen: ch.type === 'guide' ? 59 : 45, duration: w1 - w0, layout: 'landscape 16:9 YouTube video' }); }
         catch (err) { log(`${id}: Gemini failed: ${err.message}`); continue; }
         const verdict = decide(v);
         if (verdict.action === 'discard') { log(`✗ ${id} dropped (${verdict.why}) — ${v.what_happens}`); rmSync(join(ROOT, src), { force: true }); continue; }
         const len = w1 - w0;
-        const cap = ch.type === 'guide' ? 32 : 22;
-        const start = Math.max(0, Math.min(v.trim_start ?? 0, len - 6)), end = Math.min(len, start + cap, Math.max(start + 6, v.trim_end ?? len));
         const layout = v.facecam_box?.w > 0.05 ? { layout: 'stack', cam: v.facecam_box } : { layout: 'full' };
         const hook = (v.hook || tpl.hook).slice(0, 70);
+        // 2026-12-11: no length cap that chops the ending; the cut is checked by a fresh viewing and extended until it's complete, or dropped.
+        let cut;
+        try { cut = await completeCut(join(ROOT, src), v, { duration: len, min: ch.type === 'guide' ? 12 : 8, max: ch.type === 'guide' ? 59 : 45, hook, tip: ch.type === 'guide' }); }
+        catch (err) { log(`${id}: completeness check failed: ${err.message}`); continue; }
+        if (!cut.ok) { log(`✗ ${id} dropped (incomplete: ${cut.why})`); rmSync(join(ROOT, src), { force: true }); continue; }
+        const { start, end } = cut;
         const credit = ch.handles?.tiktok ? `@${ch.handles.tiktok.replace(/^@/, '')}` : ch.name;
         const out = `media/edits/${id}.mp4`;
         const xOut = render(src, start, end, hook, credit, out, v.on_screen_caption ?? '', { ...layout, subs: v.subtitles });
@@ -208,7 +212,8 @@ async function scan() {
           id, platforms: ['x', 'tiktok', 'youtube', 'instagram'], status: 'draft', slot, credit: ch.name, category: ch.type,
           media: out, media_x: xOut, media_url: (await upload(out)).url, media_x_url: (await upload(xOut)).url,
           hook, captions: captionsFor(ch, post),
-          judge: { quality: v.quality, confidence: v.confidence, reasons: v.reject_reasons, what: v.what_happens, model: v.model, layout: layout.layout },
+          ...(v.youtube_title ? { youtube_title: v.youtube_title.slice(0, 80) } : {}),
+          judge: { complete: true, quality: v.quality, confidence: v.confidence, reasons: v.reject_reasons, what: v.what_happens, model: v.model, layout: layout.layout },
           source: { subs: v.subtitles, file: src, start, end, credit, caption: v.on_screen_caption, layout, url: `https://www.youtube.com/watch?v=${e.id}&t=${w0 + Math.round(start)}s` },
           notes: `${verdict.why}. ${v.what_happens} From ${ch.name}: https://youtu.be/${e.id}?t=${w0 + Math.round(start)}${src0.search ? ' (found by search)' : ''}. Change the on-screen hook with: hook ${id}: NEW TEXT`,
         };
@@ -274,6 +279,9 @@ if (!existsSync(kick) || Date.now() - new Date(readFileSync(kick, 'utf8')) > 28 
 
 // Compilations (Mon/Wed/Fri): numbered "moments you missed" video from the pool
 try { const out = sh(process.execPath, ['tools/compile.mjs'], { timeout: 3_600_000 }).trim(); if (!/not a compilation day|need 4/.test(out)) log(out); } catch (e) { log(`compile failed: ${e.message.split('\n')[0]}`); }
+
+// GTA 5 vs GTA 6 comparison: one a day
+try { const out = sh(process.execPath, ['tools/compare.mjs'], { timeout: 3_600_000 }).trim(); if (out && !/not due/.test(out)) { log(out); sync('clipper: comparison'); } } catch (e) { log(`compare failed: ${e.message.split('\n')[0]}`); }
 
 // Daily disk cleanup: delete local files of clips posted more than 2 days ago (copies stay online + in Supabase).
 const CLEAN = join(STATE, '.last_cleanup');

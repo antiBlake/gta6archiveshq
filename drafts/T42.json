@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "incomplete",
   "slot": "2026-12-11T10:00:00+00:00",
   "credit": "TGG",
   "category": "guide",
@@ -27,7 +27,9 @@
     "reasons": [],
     "what": "The player repairs a damaged Pegassi Vitello at a gas station before delivering it to Randy to maximize the condition bonus payout.",
     "model": "gemini-3-flash-preview",
-    "layout": "full"
+    "layout": "full",
+    "complete": false,
+    "complete_why": "The video delivers the promised tip about repairing the car across the street, but gets cut off mid-sentence at the very end."
   },
   "source": {
     "subs": [

@@ -18,6 +18,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 import { env } from './lib/env.mjs';
+import { buffer } from './lib/buffer.mjs';
 import { youtubeReady, uploadShort } from './youtube.mjs';
 const BUCKET = 'gta6-clips';
 const CHANNELS = {
@@ -99,19 +100,6 @@ export async function upload(relPath) {
   return { url, kind: type.startsWith('video') ? 'video' : 'image' };
 }
 
-async function buffer(query, variables) {
-  need('BUFFER_API_KEY');
-  const res = await fetch('https://api.buffer.com', {
-    method: 'POST',
-    headers: { authorization: `Bearer ${env.BUFFER_API_KEY}`, 'content-type': 'application/json' },
-    body: JSON.stringify({ query, variables }),
-    signal: AbortSignal.timeout(120_000),
-  });
-  const data = await res.json();
-  if (data.errors) throw new Error(`Buffer: ${JSON.stringify(data.errors).slice(0, 400)}`);
-  return data.data;
-}
-
 const CREATE = `mutation($input: CreatePostInput!) { createPost(input: $input) {
   __typename
   ... on PostActionSuccess { post { id status dueAt channelService } }
@@ -137,13 +125,16 @@ async function publish(id, mode, at) {
   const media = d.media_url ? { url: d.media_url, kind: isVid(d.media_url) ? 'video' : 'image' } : d.media ? await upload(d.media) : null;
   d.media_url = media?.url;
   d.buffer = d.buffer ?? {};
+  const saveNow = () => writeFileSync(p, JSON.stringify(d, null, 2) + '\n');   // after every platform, so a later failure can't cause a double post
   for (const service of (d.publish_platforms ?? d.platforms).filter((s) => CHANNELS[s])) {
+    if (mode !== 'draft' && (d.buffer[service]?.id || d.buffer[service]?.videoId)) { console.log(`skip ${service}: already posted`); continue; }
     if (service === 'youtube' && youtubeReady() && mode !== 'draft') {   // direct YouTube API: ~6/day instead of Buffer's 1-2
       try {
         const r = await uploadShort(d, mode === 'at' ? at : null);
         d.buffer.youtube = { direct: true, videoId: r.id, url: r.url, dueAt: mode === 'at' ? new Date(at).toISOString() : new Date().toISOString() };
         console.log(`✓ youtube (direct): ${r.url}`);
       } catch (e) { d.buffer.youtube = { error: `YouTube API: ${e.message.slice(0, 200)}` }; console.log(`✗ youtube (direct): ${e.message.slice(0, 200)}`); }
+      saveNow();
       continue;
     }
     if (!media && service !== 'instagram') { console.log(`skip ${service}: needs media`); continue; }
@@ -171,6 +162,7 @@ async function publish(id, mode, at) {
       d.buffer[service] = { error: `${r.__typename}: ${r.message}` };
       console.log(`✗ ${service}: ${r.__typename}: ${r.message}`);
     }
+    saveNow();
   }
   if (d.platforms.includes('x') && !d.x_status) { d.x_status = 'pending'; console.log(`X queued for Claude + owner: ${d.id}`); }
   writeFileSync(p, JSON.stringify(d, null, 2) + '\n');

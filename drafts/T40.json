@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "incomplete",
   "slot": "2026-12-09T15:00:00+01:00",
   "credit": "Robbin Rams",
   "category": "guide",
@@ -27,7 +27,9 @@
     "reasons": [],
     "what": "The player swims through an underwater tunnel and climbs a ladder to enter a restricted National Guard facility.",
     "model": "gemini-3-flash-preview",
-    "layout": "full"
+    "layout": "full",
+    "complete": false,
+    "complete_why": "The video starts mid-sentence and fails to show where the secret entrance is located on the map or how to find it."
   },
   "source": {
     "subs": [

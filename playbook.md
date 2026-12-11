@@ -77,3 +77,9 @@ Quality beats volume. Skip a slot rather than post something weak or unverified.
 - Burned-in yellow subtitles of what's said (Gemini, swear words censored).
 - 2026-11-29: YouTube paused until 2026-12-06 (cap 0), then 1/day (best tip). Instagram 16/day stays the main channel; TikTok 4/day.
 - 2026-12-03: owner resumed YouTube early: 1/day (best clip) from today.
+
+## 2026-12-11: complete clips, YouTube diagnosis, comparisons
+- Cut-off clips: the old 22 s cap chopped endings. Now Gemini must find setup + payoff, and a second fresh viewing checks every cut; it's extended until complete or dropped (tools/lib/gemini.mjs completeCut). Clips without judge.complete are never posted.
+- Buffer's API allows 3,000 requests / 30 days. Nightly stats + retries used it all: no TikTok/Instagram posts Dec 7 to Dec 18. tools/lib/buffer.mjs now stops on the limit; stats read each post at most twice; backlog is re-spread, never dumped.
+- YouTube: since Nov 25 new Shorts get almost no Shorts-feed traffic (views come from search), after 20+ uploads in 2 days. No strikes. Now 1/day, only tips / comparisons (no streamer clips), searchable titles (youtube_title).
+- New: GTA 5 vs GTA 6 comparisons, one a day (tools/compare.mjs): GTA 5 on top, GTA 6 below, 2-3 complete pairs.

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "incomplete",
   "slot": "2026-12-10T21:00:00+00:00",
   "credit": "HarmNone",
   "category": "guide",
@@ -27,7 +27,9 @@
     "reasons": [],
     "what": "HarmNone explains where to find a Buckingham Windsor with bullet-resistant windows and tires in GTA 6.",
     "model": "gemini-3-flash-preview",
-    "layout": "full"
+    "layout": "full",
+    "complete": false,
+    "complete_why": "The video cuts off abruptly just as the narrator begins a new sentence at the end."
   },
   "source": {
     "subs": [

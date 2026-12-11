@@ -27,7 +27,9 @@
     "reasons": [],
     "what": "Hazard demonstrates a trick using the RydeMe taxi skip and the partner follow command to instantly transport a stolen vehicle to the fence.",
     "model": "gemini-3-flash-preview",
-    "layout": "full"
+    "layout": "full",
+    "complete": true,
+    "complete_why": "The video clearly explains and demonstrates the entire process of the teleportation trick, ending with a complete sentence."
   },
   "source": {
     "subs": [

@@ -13,7 +13,8 @@ import { youtubeReady, accessToken } from './youtube.mjs';
 
 const DRAFTS = join(ROOT, 'drafts');
 const drafts = readdirSync(DRAFTS).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(join(DRAFTS, f), 'utf8')));
-const gql = async (query, variables) => (await (await fetch('https://api.buffer.com', { method: 'POST', headers: { authorization: `Bearer ${env.BUFFER_API_KEY}`, 'content-type': 'application/json' }, body: JSON.stringify({ query, variables }), signal: AbortSignal.timeout(60_000) })).json());
+const mf = join(ROOT, 'state', 'metrics.json');   // TikTok/Instagram numbers saved by the report (no extra Buffer requests)
+const saved = existsSync(mf) ? JSON.parse(readFileSync(mf, 'utf8')) : {};
 
 // ---------- 1. collect ----------
 const posts = [];
@@ -29,8 +30,8 @@ for (const d of drafts) {
         const st = r.items?.[0]?.statistics; sentAt = r.items?.[0]?.snippet?.publishedAt;
         if (st) m = { views: +st.viewCount || 0, likes: +st.likeCount || 0, comments: +st.commentCount || 0, shares: 0 };
       } else if (b.id && !b.deleted) {
-        const p = (await gql(`query($id: PostId!) { post(input:{id:$id}) { status sentAt metrics { type value } } }`, { id: b.id })).data?.post;
-        if (p?.status === 'sent') { sentAt = p.sentAt; const x = Object.fromEntries((p.metrics ?? []).map((k) => [k.type, k.value])); m = { views: x.views ?? x.impressions ?? x.reach ?? 0, likes: x.reactions ?? x.likes ?? 0, comments: x.comments ?? 0, shares: x.shares ?? 0, avgWatch: x.averageTimeWatched ?? null }; }
+        const p = saved[`${d.id}-${platform}`];
+        if (p) { sentAt = p.sentAt; const x = p.m; m = { views: x.views ?? x.impressions ?? x.reach ?? 0, likes: x.reactions ?? x.likes ?? 0, comments: x.comments ?? 0, shares: x.shares ?? 0, avgWatch: x.averageTimeWatched ?? null }; }
       }
     } catch {}
     if (!m || !sentAt) continue;

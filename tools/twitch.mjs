@@ -12,10 +12,11 @@ import { join } from 'node:path';
 import { ROOT, env } from './lib/env.mjs';
 import { upload } from './publish.mjs';
 import { riskReasons } from './lib/risk.mjs';
-import { judgeClip, decide } from './lib/gemini.mjs';
+import { judgeClip, completeCut, decide } from './lib/gemini.mjs';
+import { blockedUntil } from './lib/buffer.mjs';
 import { STATE, log, sh, readJSON, drafts, saveDraft, tool, render, nextSlot, captionsFor, weight } from './lib/clips.mjs';
 
-const MAX_NEW = Number(process.env.MAX_NEW ?? 6);   // drafts per run
+const MAX_NEW = Number(process.env.MAX_NEW ?? (blockedUntil() ? 1 : 6));   // drafts per run (few while Buffer is blocked: they couldn't be posted anyway)
 const MAX_JUDGED = 16;                               // Gemini calls per run (free tier friendly)
 const PER_STREAMER = 3;
 const MIN_VIEWS = 300;
@@ -109,16 +110,19 @@ for (const { st, url, info, kick: isKick, media } of candidates) {
   let v;
   try {
     judged++;
-    v = await judgeClip(join(ROOT, src), { who: st.name, kind: isKick ? 'Kick stream clip' : 'Twitch stream clip', title: info.title ?? '', duration: info.duration, maxLen: 20, layout: portrait ? 'vertical: streamer camera on top, game below' : 'landscape 16:9 stream (may contain a webcam overlay)' });
+    v = await judgeClip(join(ROOT, src), { who: st.name, kind: isKick ? 'Kick stream clip' : 'Twitch stream clip', title: info.title ?? '', duration: info.duration, minLen: 7, maxLen: 45, layout: portrait ? 'vertical: streamer camera on top, game below' : 'landscape 16:9 stream (may contain a webcam overlay)' });
   } catch (e) { log(`${info.id}: Gemini failed: ${e.message}`); continue; }
   const verdict = decide(v);
   const textFlags = riskReasons({ title: info.title, hook: v.hook, caption: `${v.on_screen_caption} ${v.post_caption}` });
   if (verdict.action === 'discard') { log(`✗ ${st.name} "${info.title}": dropped (${verdict.why}) — ${v.what_happens}`); rmSync(join(ROOT, src), { force: true }); continue; }
 
   const id = `S${Math.max(0, ...all.filter((d) => /^S\d+$/.test(d.id)).map((d) => parseInt(d.id.slice(1)))) + 1}`;
-  // 2026-11-26: short, tight cuts (<=20 s did best) — Gemini picks the complete best moment
-  let start = 0, end = info.duration;
-  if (info.duration > 22) { start = Math.max(0, Math.min(v.trim_start ?? 0, info.duration - 6)); end = Math.min(info.duration, start + 22, Math.max(start + 6, v.trim_end ?? start + 20)); }
+  // 2026-12-11: no 22 s cap any more (it chopped endings). The cut is checked and extended until it's complete, or dropped.
+  let cut;
+  try { cut = await completeCut(join(ROOT, src), v, { duration: info.duration, min: Math.min(7, info.duration), max: 45, hook: v.hook }); }
+  catch (e) { log(`${info.id}: completeness check failed: ${e.message}`); continue; }
+  if (!cut.ok) { log(`✗ ${st.name} "${info.title}": dropped (incomplete: ${cut.why})`); rmSync(join(ROOT, src), { force: true }); continue; }
+  const { start, end } = cut;
   const layout = portrait ? { layout: 'portrait' } : v.facecam_box?.w > 0.05 ? { layout: 'stack', cam: v.facecam_box } : { layout: 'full' };
   const credit = st.handles?.tiktok ? `@${st.handles.tiktok.replace(/^@/, '')}` : isKick ? `kick.com/${st.kick}` : `twitch.tv/${st.twitch}`;
   const out = `media/edits/${id}.mp4`;
@@ -130,7 +134,8 @@ for (const { st, url, info, kick: isKick, media } of candidates) {
     id, platforms: ['x', 'tiktok', 'youtube', 'instagram'], status: auto ? 'approved' : 'draft', auto_approved: auto, slot, credit: st.name, category: 'streamer',
     media: out, media_x: xOut, media_url: (await upload(out)).url, media_x_url: (await upload(xOut)).url,
     hook: v.hook, captions: captionsFor({ ...st, platform: isKick ? 'Kick' : 'Twitch' }, v.post_caption),
-    judge: { quality: v.quality, confidence: v.confidence, reasons: v.reject_reasons, what: v.what_happens, model: v.model, layout: layout.layout },
+    ...(v.youtube_title ? { youtube_title: v.youtube_title.slice(0, 80) } : {}),
+    judge: { complete: true, quality: v.quality, confidence: v.confidence, reasons: v.reject_reasons, what: v.what_happens, model: v.model, layout: layout.layout },
     source: { subs: v.subtitles, file: src, start, end, credit, caption: v.on_screen_caption, url, twitch: st.twitch, views: info.view_count, layout },
     notes: `${verdict.why}${textFlags.length ? `; text flags: ${textFlags.join('; ')}` : ''}. ${v.what_happens} Source: ${url} (${info.view_count} views). Change the on-screen hook with: hook ${id}: NEW TEXT`,
   };

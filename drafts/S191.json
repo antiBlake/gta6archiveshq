@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-11T08:00:00+01:00",
+  "slot": "2026-12-11T09:00:00+00:00",
   "credit": "Chloe__IRL",
   "category": "streamer",
   "media": "media/edits/S191.mp4",
@@ -66,5 +66,8 @@
       }
     }
   },
-  "notes": "quality 8/10. While pulling an old mattress out of an abandoned pool, an alligator suddenly lunges out of the murky water and attacks. Source: https://www.twitch.tv/chloe__irl/clip/CuteCulturedApeKappaClaus-2c2xTfJUrgtGY_bD (560 views). Change the on-screen hook with: hook S191: NEW TEXT"
+  "notes": "quality 8/10. While pulling an old mattress out of an abandoned pool, an alligator suddenly lunges out of the murky water and attacks. Source: https://www.twitch.tv/chloe__irl/clip/CuteCulturedApeKappaClaus-2c2xTfJUrgtGY_bD (560 views). Change the on-screen hook with: hook S191: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

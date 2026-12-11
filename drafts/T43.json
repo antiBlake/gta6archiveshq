@@ -7,7 +7,7 @@
     "instagram"
   ],
   "status": "approved",
-  "slot": "2026-12-11T09:00:00+01:00",
+  "slot": "2026-12-11T13:00:00+00:00",
   "credit": "Hazard",
   "category": "guide",
   "media": "media/edits/T43.mp4",
@@ -124,5 +124,10 @@
   },
   "notes": "quality 9/10. Hazard demonstrates a trick using the RydeMe taxi skip and the partner follow command to instantly transport a stolen vehicle to the fence. From Hazard: https://youtu.be/9vh7Q6rX1yo?t=110 (found by search). Change the on-screen hook with: hook T43: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCI1-J45WXprOQQ_m9pmfW9A",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "youtube",
+    "instagram"
+  ]
 }

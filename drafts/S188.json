@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-11T09:00:00+00:00",
+  "slot": "2026-12-11T11:00:00+00:00",
   "credit": "Squeex",
   "category": "streamer",
   "media": "media/edits/S188.mp4",
@@ -73,7 +73,6 @@
   },
   "notes": "quality 8/10. Squeex accidentally hits a pedestrian while driving and realizes it completes his 'find a French person' challenge. Source: https://www.twitch.tv/squeex/clip/StormyInspiringTrufflePartyTime-RPcD8UA5VkVkD8ca (332 views). Change the on-screen hook with: hook S188: NEW TEXT",
   "publish_platforms": [
-    "tiktok",
     "instagram"
   ]
 }

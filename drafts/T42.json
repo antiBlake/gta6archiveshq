@@ -7,7 +7,7 @@
     "instagram"
   ],
   "status": "approved",
-  "slot": "2026-12-11T08:00:00+01:00",
+  "slot": "2026-12-11T10:00:00+00:00",
   "credit": "TGG",
   "category": "guide",
   "media": "media/edits/T42.mp4",
@@ -104,5 +104,9 @@
   },
   "notes": "quality 8/10. The player repairs a damaged Pegassi Vitello at a gas station before delivering it to Randy to maximize the condition bonus payout. From TGG: https://youtu.be/-QqDGYHHAvo?t=97 (found by search). Change the on-screen hook with: hook T42: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UC72PuhDwKtZ5MikpGNhPAtA",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

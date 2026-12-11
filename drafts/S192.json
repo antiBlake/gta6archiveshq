@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-11T09:00:00+01:00",
+  "slot": "2026-12-11T12:00:00+00:00",
   "credit": "Samwitch",
   "category": "streamer",
   "media": "media/edits/S192.mp4",
@@ -81,5 +81,8 @@
       }
     }
   },
-  "notes": "quality 8/10. Samwitch encounters a haunted ghost truck in GTA 6 that tries to run her over with no driver inside. Source: https://www.twitch.tv/samwitch/clip/FuriousNaiveAntDAESuppy-MACy8RXQa2jzFmag (440 views). Change the on-screen hook with: hook S192: NEW TEXT"
+  "notes": "quality 8/10. Samwitch encounters a haunted ghost truck in GTA 6 that tries to run her over with no driver inside. Source: https://www.twitch.tv/samwitch/clip/FuriousNaiveAntDAESuppy-MACy8RXQa2jzFmag (440 views). Change the on-screen hook with: hook S192: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

@@ -1,0 +1,85 @@
+{
+  "id": "C11",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-12-11T22:00:00+01:00",
+  "credit": "Sonny Evans",
+  "category": "creator",
+  "media": "media/edits/C11.mp4",
+  "media_x": "media/edits/C11_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_C11.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_C11_x.mp4",
+  "hook": "This GTA 6 conspiracy NPC had bad timing",
+  "captions": {
+    "x": "Sonny Evans ran into a paranoid NPC in GTA 6 who picked the absolute worst time to talk 😅\n\n🎥 Sonny Evans on YouTube",
+    "tiktok": "Sonny Evans ran into a paranoid NPC in GTA 6 who picked the absolute worst time to talk 😅 🎥 Sonny Evans on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "Sonny Evans ran into a paranoid NPC in GTA 6 who picked the absolute worst time to talk 😅 🎥 Sonny Evans on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "Sonny Evans ran into a paranoid NPC in GTA 6 who picked the absolute worst time to talk 😅\n\n🎥 Sonny Evans on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Paranoid Conspiracy NPC Moment in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A paranoid NPC approaches the player talking about conspiracies right before gunshots ring out and he runs away.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 45,
+        "end": 47.5,
+        "text": "This guy wouldn't leave me alone."
+      },
+      {
+        "start": 47.8,
+        "end": 49.5,
+        "text": "And then out of nowhere..."
+      },
+      {
+        "start": 50,
+        "end": 52.8,
+        "text": "Why do you think there's contactless payments everywhere?"
+      },
+      {
+        "start": 53,
+        "end": 54.5,
+        "text": "To catch me..."
+      },
+      {
+        "start": 55,
+        "end": 56.2,
+        "text": "Get down!"
+      },
+      {
+        "start": 56.5,
+        "end": 58.5,
+        "text": "Oh! Oh God! Sh*t, sh*t!"
+      },
+      {
+        "start": 58.6,
+        "end": 60.5,
+        "text": "They found me! I gotta go!"
+      }
+    ],
+    "file": "media/raw/C11_AIvSTjArIZo.mp4",
+    "start": 44.7,
+    "end": 62.8,
+    "credit": "Sonny Evans",
+    "caption": "GTA 6 conspiracy NPC",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=AIvSTjArIZo&t=467s"
+  },
+  "notes": "quality 8/10. A paranoid NPC approaches the player talking about conspiracies right before gunshots ring out and he runs away. From Sonny Evans: https://youtu.be/AIvSTjArIZo?t=467 (found by search). Change the on-screen hook with: hook C11: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCn4JrFLNPAXRd9Tpk7DcsLA",
+  "auto_approved": true
+}

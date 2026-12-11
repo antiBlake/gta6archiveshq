@@ -1,0 +1,108 @@
+{
+  "id": "T42",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-12-11T08:00:00+01:00",
+  "credit": "TGG",
+  "category": "guide",
+  "media": "media/edits/T42.mp4",
+  "media_x": "media/edits/T42_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_T42.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_T42_x.mp4",
+  "hook": "How to get the max payout on Randy's deliveries in GTA 6",
+  "captions": {
+    "x": "TGG shows us how to squeeze every cent out of Randy's car deliveries 💰\n⚠️ Mission spoilers\n\n🎥 TGG on YouTube",
+    "tiktok": "TGG shows us how to squeeze every cent out of Randy's car deliveries 💰\n⚠️ Mission spoilers 🎥 TGG on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "TGG shows us how to squeeze every cent out of Randy's car deliveries 💰\n⚠️ Mission spoilers 🎥 TGG on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "TGG shows us how to squeeze every cent out of Randy's car deliveries 💰\n⚠️ Mission spoilers\n\n🎥 TGG on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "The player repairs a damaged Pegassi Vitello at a gas station before delivering it to Randy to maximize the condition bonus payout.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 55,
+        "end": 57,
+        "text": "An advanced tip you definitely should"
+      },
+      {
+        "start": 57,
+        "end": 59,
+        "text": "be making use of when you're"
+      },
+      {
+        "start": 59,
+        "end": 61,
+        "text": "doing your deliveries to Randy."
+      },
+      {
+        "start": 61,
+        "end": 63,
+        "text": "It's trying to get the good"
+      },
+      {
+        "start": 63,
+        "end": 65,
+        "text": "condition bonus. Because this is"
+      },
+      {
+        "start": 65,
+        "end": 67,
+        "text": "going to massively increase how much"
+      },
+      {
+        "start": 67,
+        "end": 69,
+        "text": "money you actually make for the"
+      },
+      {
+        "start": 69,
+        "end": 71,
+        "text": "Randy deliveries. Now there's"
+      },
+      {
+        "start": 71,
+        "end": 73,
+        "text": "actually a gas station pretty much"
+      },
+      {
+        "start": 73,
+        "end": 75,
+        "text": "right across the street from Randy."
+      },
+      {
+        "start": 75,
+        "end": 77,
+        "text": "So no matter how banged up"
+      },
+      {
+        "start": 77,
+        "end": 78,
+        "text": "your car is, take it..."
+      }
+    ],
+    "file": "media/raw/T42_-QqDGYHHAvo.mp4",
+    "start": 55,
+    "end": 78,
+    "credit": "TGG",
+    "caption": "Maximize your car delivery payouts",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=-QqDGYHHAvo&t=97s"
+  },
+  "notes": "quality 8/10. The player repairs a damaged Pegassi Vitello at a gas station before delivering it to Randy to maximize the condition bonus payout. From TGG: https://youtu.be/-QqDGYHHAvo?t=97 (found by search). Change the on-screen hook with: hook T42: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UC72PuhDwKtZ5MikpGNhPAtA",
+  "auto_approved": true
+}

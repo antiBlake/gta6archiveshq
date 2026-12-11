@@ -1,0 +1,58 @@
+{
+  "id": "C10",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-12-11T10:00:00+01:00",
+  "credit": "Red Arcade",
+  "category": "creator",
+  "media": "media/edits/C10.mp4",
+  "media_x": "media/edits/C10_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_C10.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_C10_x.mp4",
+  "hook": "The vehicle customisation in GTA 6 is getting out of hand",
+  "captions": {
+    "x": "I guess you never have to worry about being hungry on a road trip again. Thanks to Red Arcade for the clip! 🍔\n\n🎥 Red Arcade on YouTube",
+    "tiktok": "I guess you never have to worry about being hungry on a road trip again. Thanks to Red Arcade for the clip! 🍔 🎥 Red Arcade on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "I guess you never have to worry about being hungry on a road trip again. Thanks to Red Arcade for the clip! 🍔 🎥 Red Arcade on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "I guess you never have to worry about being hungry on a road trip again. Thanks to Red Arcade for the clip! 🍔\n\n🎥 Red Arcade on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A player character drives a motorcycle modified with a full-sized kitchen grill down a scenic highway.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 23.8,
+        "end": 24.8,
+        "text": "What is that?"
+      },
+      {
+        "start": 28.5,
+        "end": 30,
+        "text": "[Screaming]"
+      }
+    ],
+    "file": "media/raw/C10_vr5S0Yxp-pE.mp4",
+    "start": 23.2,
+    "end": 30,
+    "credit": "Red Arcade",
+    "caption": "Mobile BBQ in Vice City",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=vr5S0Yxp-pE&t=394s"
+  },
+  "notes": "quality 8/10. A player character drives a motorcycle modified with a full-sized kitchen grill down a scenic highway. From Red Arcade: https://youtu.be/vr5S0Yxp-pE?t=394 (found by search). Change the on-screen hook with: hook C10: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCHZZo1h1cI1vg4I9g2RqOUQ",
+  "auto_approved": true
+}

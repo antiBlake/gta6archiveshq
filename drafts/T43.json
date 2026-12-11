@@ -1,0 +1,128 @@
+{
+  "id": "T43",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-12-11T09:00:00+01:00",
+  "credit": "Hazard",
+  "category": "guide",
+  "media": "media/edits/T43.mp4",
+  "media_x": "media/edits/T43_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_T43.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_T43_x.mp4",
+  "hook": "How to teleport stolen cars across the map in GTA 6",
+  "captions": {
+    "x": "Hazard shows how to bypass the long drive to Randy's fence. This trick saves so much time 🚕\n⚠️ Mission spoilers\n\n🎥 Hazard on YouTube",
+    "tiktok": "Hazard shows how to bypass the long drive to Randy's fence. This trick saves so much time 🚕\n⚠️ Mission spoilers 🎥 Hazard on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "Hazard shows how to bypass the long drive to Randy's fence. This trick saves so much time 🚕\n⚠️ Mission spoilers 🎥 Hazard on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "Hazard shows how to bypass the long drive to Randy's fence. This trick saves so much time 🚕\n⚠️ Mission spoilers\n\n🎥 Hazard on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 9,
+    "confidence": 1,
+    "reasons": [],
+    "what": "Hazard demonstrates a trick using the RydeMe taxi skip and the partner follow command to instantly transport a stolen vehicle to the fence.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 68.7,
+        "end": 69.7,
+        "text": "I told my partner to get"
+      },
+      {
+        "start": 69.7,
+        "end": 70.8,
+        "text": "into that stolen vehicle"
+      },
+      {
+        "start": 70.8,
+        "end": 71.8,
+        "text": "but I myself am ordering"
+      },
+      {
+        "start": 71.8,
+        "end": 72.8,
+        "text": "a RydeMe with the destination"
+      },
+      {
+        "start": 72.8,
+        "end": 74.6,
+        "text": "set to Randy's fence."
+      },
+      {
+        "start": 74.6,
+        "end": 75.5,
+        "text": "Now, I just get into"
+      },
+      {
+        "start": 75.5,
+        "end": 76.4,
+        "text": "that taxi like this"
+      },
+      {
+        "start": 76.4,
+        "end": 77.4,
+        "text": "and I tell my partner"
+      },
+      {
+        "start": 77.4,
+        "end": 78.4,
+        "text": "to follow me."
+      },
+      {
+        "start": 78.4,
+        "end": 80.2,
+        "text": "But instead of driving there,"
+      },
+      {
+        "start": 80.2,
+        "end": 81.2,
+        "text": "what I can do is"
+      },
+      {
+        "start": 81.2,
+        "end": 82.5,
+        "text": "hit the skip ride option for"
+      },
+      {
+        "start": 82.5,
+        "end": 83.5,
+        "text": "100 bucks and boom, we're"
+      },
+      {
+        "start": 83.5,
+        "end": 84.5,
+        "text": "instantly in front of Randy's fence."
+      },
+      {
+        "start": 84.5,
+        "end": 86.5,
+        "text": "That's how you teleport"
+      },
+      {
+        "start": 86.5,
+        "end": 87.8,
+        "text": "a stolen car across the map."
+      }
+    ],
+    "file": "media/raw/T43_9vh7Q6rX1yo.mp4",
+    "start": 68.7,
+    "end": 87.8,
+    "credit": "Hazard",
+    "caption": "Instant car delivery tip",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=9vh7Q6rX1yo&t=110s"
+  },
+  "notes": "quality 9/10. Hazard demonstrates a trick using the RydeMe taxi skip and the partner follow command to instantly transport a stolen vehicle to the fence. From Hazard: https://youtu.be/9vh7Q6rX1yo?t=110 (found by search). Change the on-screen hook with: hook T43: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCI1-J45WXprOQQ_m9pmfW9A",
+  "auto_approved": true
+}

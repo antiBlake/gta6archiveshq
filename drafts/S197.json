@@ -1,0 +1,87 @@
+{
+  "id": "S197",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-11T20:00:00+01:00",
+  "credit": "scopic_tv",
+  "category": "streamer",
+  "media": "media/edits/S197.mp4",
+  "media_x": "media/edits/S197_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S197.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S197_x.mp4",
+  "hook": "This GTA 6 mission took an unexpected turn",
+  "captions": {
+    "x": "scopic_tv gets completely wiped out mid-mission in GTA 6 💥\n\n🎥 scopic_tv on Twitch",
+    "tiktok": "scopic_tv gets completely wiped out mid-mission in GTA 6 💥 🎥 scopic_tv on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "scopic_tv gets completely wiped out mid-mission in GTA 6 💥 🎥 scopic_tv on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "scopic_tv gets completely wiped out mid-mission in GTA 6 💥\n\n🎥 scopic_tv on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Sudden Highway Crash During Mission in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 6,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "A streamer drives down the highway during a phone mission in GTA 6 and violently crashes into a truck.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 10,
+        "end": 12.5,
+        "text": "Get them crackheads back onto repeat business."
+      },
+      {
+        "start": 12.5,
+        "end": 14.5,
+        "text": "Gotta handle it, alright?"
+      },
+      {
+        "start": 14.5,
+        "end": 16.5,
+        "text": "Find that lab, light that s*** up."
+      },
+      {
+        "start": 20,
+        "end": 22,
+        "text": "Yeah, okay. I'll take care of it."
+      },
+      {
+        "start": 22,
+        "end": 23.5,
+        "text": "Call me when you're there."
+      },
+      {
+        "start": 25,
+        "end": 27,
+        "text": "I think I win if I post this up."
+      }
+    ],
+    "file": "media/raw/tw_SuspiciousDarlingRaccoonStrawBeary--_H4wKoEAEI-Uq6J.mp4",
+    "start": 9.7,
+    "end": 27.8,
+    "credit": "twitch.tv/scopic_tv",
+    "caption": "Pay attention to the road",
+    "url": "https://www.twitch.tv/scopic_tv/clip/SuspiciousDarlingRaccoonStrawBeary--_H4wKoEAEI-Uq6J",
+    "twitch": "scopic_tv",
+    "views": 401,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.3,
+        "w": 0.2,
+        "x": 0.65,
+        "y": 0.7
+      }
+    }
+  },
+  "notes": "quality 6/10. A streamer drives down the highway during a phone mission in GTA 6 and violently crashes into a truck. Source: https://www.twitch.tv/scopic_tv/clip/SuspiciousDarlingRaccoonStrawBeary--_H4wKoEAEI-Uq6J (401 views). Change the on-screen hook with: hook S197: NEW TEXT"
+}

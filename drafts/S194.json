@@ -91,5 +91,8 @@
       }
     }
   },
-  "notes": "quality 8/10. Samwitch steals a truck to transport a giant apple and repeatedly apologizes while fighting the NPCs. Source: https://www.twitch.tv/samwitch/clip/VibrantPrettySquirrelWoofer-RVMiR8W-KV9IHTs6 (367 views). Change the on-screen hook with: hook S194: NEW TEXT"
+  "notes": "quality 8/10. Samwitch steals a truck to transport a giant apple and repeatedly apologizes while fighting the NPCs. Source: https://www.twitch.tv/samwitch/clip/VibrantPrettySquirrelWoofer-RVMiR8W-KV9IHTs6 (367 views). Change the on-screen hook with: hook S194: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

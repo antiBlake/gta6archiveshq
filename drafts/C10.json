@@ -54,5 +54,9 @@
   },
   "notes": "quality 8/10. A player character drives a motorcycle modified with a full-sized kitchen grill down a scenic highway. From Red Arcade: https://youtu.be/vr5S0Yxp-pE?t=394 (found by search). Change the on-screen hook with: hook C10: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCHZZo1h1cI1vg4I9g2RqOUQ",
-  "auto_approved": true
+  "auto_approved": true,
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

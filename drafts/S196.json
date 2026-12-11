@@ -1,0 +1,77 @@
+{
+  "id": "S196",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-11T18:00:00+01:00",
+  "credit": "Alyska",
+  "category": "streamer",
+  "media": "media/edits/S196.mp4",
+  "media_x": "media/edits/S196_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S196.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S196_x.mp4",
+  "hook": "Alyska trying to escape with Jason in GTA 6 is pure chaos",
+  "captions": {
+    "x": "Alyska had the most chaotic getaway drive trying to escape with Jason in GTA 6 🚗\n\n🎥 Alyska on Twitch",
+    "tiktok": "Alyska had the most chaotic getaway drive trying to escape with Jason in GTA 6 🚗 🎥 Alyska on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Alyska had the most chaotic getaway drive trying to escape with Jason in GTA 6 🚗 🎥 Alyska on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Alyska had the most chaotic getaway drive trying to escape with Jason in GTA 6 🚗\n\n🎥 Alyska on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Alyska hilarious GTA 6 getaway attempt",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.92,
+    "reasons": [],
+    "what": "Alyska gets into a getaway car and yells at Jason to hurry up before speeding off through chaotic traffic and losing the car hood.",
+    "model": "gemini-3.5-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5.2,
+        "end": 7.2,
+        "text": "Jason get the f***ing car!"
+      },
+      {
+        "start": 8.1,
+        "end": 10,
+        "text": "Oh he is the worst!"
+      },
+      {
+        "start": 15,
+        "end": 16.5,
+        "text": "Jason!"
+      },
+      {
+        "start": 32,
+        "end": 33,
+        "text": "Oh my god!"
+      }
+    ],
+    "file": "media/raw/tw_CogentEncouragingMangetoutShadyLulu-vwSNDOw0Dx5zco92.mp4",
+    "start": 3.7,
+    "end": 33,
+    "credit": "twitch.tv/alyska",
+    "caption": "Get in the car Jason",
+    "url": "https://www.twitch.tv/alyska/clip/CogentEncouragingMangetoutShadyLulu-vwSNDOw0Dx5zco92",
+    "twitch": "alyska",
+    "views": 370,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.35,
+        "w": 0.22,
+        "x": 0.75,
+        "y": 0.12
+      }
+    }
+  },
+  "notes": "quality 8/10. Alyska gets into a getaway car and yells at Jason to hurry up before speeding off through chaotic traffic and losing the car hood. Source: https://www.twitch.tv/alyska/clip/CogentEncouragingMangetoutShadyLulu-vwSNDOw0Dx5zco92 (370 views). Change the on-screen hook with: hook S196: NEW TEXT"
+}

@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "CohhCarnage comments on how normal a side mission seems right before being suddenly knocked out and kidnapped by the NPC he was helping.",
     "model": "gemini-3-flash-preview",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": true,
+    "complete_why": "The video shows a clip from GTA 6 where helping someone turns out to be a trap, perfectly matching the premise of having trust issues in the game."
   },
   "source": {
     "subs": [

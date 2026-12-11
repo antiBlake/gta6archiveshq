@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "Lucia gets into an intense shootout with the police and SWAT team before getting killed.",
     "model": "gemini-3-flash-preview",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": true,
+    "complete_why": "The video shows a complete clip of a streamer playing a game and getting wasted by tough police officers, fulfilling the promise of the on-screen text naturally."
   },
   "source": {
     "subs": [

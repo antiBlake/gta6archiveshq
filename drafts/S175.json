@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "CohhCarnage crashes a motorcycle and is immediately pinned by a flying police cruiser before being shot.",
     "model": "gemini-3-flash-preview",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": true,
+    "complete_why": "The video shows a funny GTA 6 gameplay clip with a complete reaction and ending."
   },
   "source": {
     "subs": [

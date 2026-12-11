@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "A streamer gets jump-scared by an alligator while walking along the beach at night in GTA 6.",
     "model": "gemini-3-flash-preview",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": true,
+    "complete_why": "The video successfully shows the streamer reacting to a terrifying GTA wildlife encounter from beginning to end."
   },
   "source": {
     "subs": [

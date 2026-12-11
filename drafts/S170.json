@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "MissMikkaa gets spooked by a ghost in a dark cave in GTA 6 and falls down a deep hole.",
     "model": "gemini-flash-lite-latest",
-    "layout": "full"
+    "layout": "full",
+    "complete": true,
+    "complete_why": "The video successfully delivers the promised ghost encounter and concludes naturally with the wasted screen."
   },
   "source": {
     "subs": [

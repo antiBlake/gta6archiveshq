@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "Aryssa614 accidentally activates a camera filter just as an NPC falls off a building, creating a funny cinematic effect.",
     "model": "gemini-3-flash-preview",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": true,
+    "complete_why": "The video shows a funny GTA clip and explains the cinematic filter twist to conclusion."
   },
   "source": {
     "subs": [

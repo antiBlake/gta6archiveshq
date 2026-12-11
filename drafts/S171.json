@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "A streamer's setup loses power and their stream goes offline right after they talk about a paranormal spirit in GTA 6.",
     "model": "gemini-flash-lite-latest",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": true,
+    "complete_why": "The video shows the streamer's full reaction to the ghost event in GTA 6 as promised by the text."
   },
   "source": {
     "subs": [

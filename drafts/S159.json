@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "Lucia falls from a high billboard onto the concrete road and survives with minimal damage, leaving the streamer confused.",
     "model": "gemini-3-flash-preview",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": true,
+    "complete_why": "The video shows the streamer reacting to the exact gameplay clip promised in the text and concludes naturally."
   },
   "source": {
     "subs": [

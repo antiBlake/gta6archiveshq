@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "DarkViperAU skips four days of sleep in GTA 6 to check out the weather transition over Vice City.",
     "model": "gemini-flash-lite-latest",
-    "layout": "full"
+    "layout": "full",
+    "complete": true,
+    "complete_why": "The video shows the full narrative from sleeping four days to discovering it breaks the streak, complete with a punchline."
   },
   "source": {
     "subs": [

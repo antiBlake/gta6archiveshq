@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "The streamer julien celebrates completing a mural challenge on top of a skyscraper before jumping off and immediately dying on a ledge.",
     "model": "gemini-3-flash-preview",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": true,
+    "complete_why": "The video successfully delivers the promised comedic sequence of celebrating early in GTA and suffering the consequences."
   },
   "source": {
     "subs": [

@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "MissMikkaa crashes her motorcycle on a highway bridge in GTA 6, causing her and her passenger to fall to their deaths.",
     "model": "gemini-3-flash-preview",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": true,
+    "complete_why": "The video shows a complete gameplay clip where the character crashes a motorcycle and gets wasted, delivering on the hook and finishing with a clear conclusion."
   },
   "source": {
     "subs": [

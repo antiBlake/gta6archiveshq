@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "TypicalGamer gets into a street fight and performs a rare suplex animation on an NPC in GTA 6.",
     "model": "gemini-3-flash-preview",
-    "layout": "full"
+    "layout": "full",
+    "complete": true,
+    "complete_why": "The video shows the full gameplay clip and reaction of the streamer executing a suplex animation as promised by the text."
   },
   "source": {
     "subs": [

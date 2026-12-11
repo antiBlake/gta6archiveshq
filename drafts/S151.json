@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "BobbyPoffGaming is playing GTA 6 and crashes his taxi repeatedly into pillars and signs while talking to his passenger.",
     "model": "gemini-flash-lite-latest",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": true,
+    "complete_why": "The video starts with a passenger requesting a ride and ends after the player repeatedly crashes the taxi, fulfilling the title of being the worst taxi driver."
   },
   "source": {
     "subs": [

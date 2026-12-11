@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "incomplete",
   "auto_approved": true,
   "slot": "2026-12-08T11:00:00+01:00",
   "credit": "ashswag",
@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "Streamer ashswag plays a bank robbery mission in GTA 6 where an NPC tries to grab the character and gets knocked down.",
     "model": "gemini-flash-lite-latest",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": false,
+    "complete_why": "The video ends abruptly right as the robbery goes wrong without showing the full consequence or reaction."
   },
   "source": {
     "subs": [

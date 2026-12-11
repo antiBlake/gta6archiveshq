@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "A motorcycle stunt in GTA 6 ends in a massive explosion and crash, shocking the streamer Aryssa614.",
     "model": "gemini-3-flash-preview",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": true,
+    "complete_why": "The video shows the stuntman crashing and the streamer's full reaction to it naturally."
   },
   "source": {
     "subs": [

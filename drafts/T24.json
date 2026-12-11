@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "incomplete",
   "slot": "2026-12-07T14:00:00+00:00",
   "credit": "Arekkz Gaming",
   "category": "guide",
@@ -27,7 +27,9 @@
     "reasons": [],
     "what": "The narrator explains how to store cash under floorboards in Jason's house to avoid losing it when dying or getting arrested.",
     "model": "gemini-3-flash-preview",
-    "layout": "full"
+    "layout": "full",
+    "complete": false,
+    "complete_why": "only 10 s"
   },
   "source": {
     "subs": [

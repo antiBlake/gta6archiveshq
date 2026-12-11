@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "TypicalGamer opens a garage door while carrying a body and is immediately attacked by a tiger.",
     "model": "gemini-3-flash-preview",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": true,
+    "complete_why": "The video shows a player opening a garage door to find a tiger, capturing the full reaction and punchline naturally."
   },
   "source": {
     "subs": [

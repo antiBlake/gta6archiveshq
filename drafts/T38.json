@@ -27,7 +27,9 @@
     "reasons": [],
     "what": "BennyCentral explains how to check the cargo value of delivery trucks in GTA 6 to sell them for up to $25,000.",
     "model": "gemini-3-flash-preview",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": true,
+    "complete_why": "The video starts with a clear hook about GTA 6 delivery trucks, shows the gameplay mechanics of robbing them, and delivers the full explanation and conclusion."
   },
   "source": {
     "subs": [

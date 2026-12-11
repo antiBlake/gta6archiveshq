@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "Jason eats a sandwich while standing over a toilet in a public restroom, leading the streamer hanner to joke about what he's eating.",
     "model": "gemini-3-flash-preview",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": true,
+    "complete_why": "The video delivers on its hook by showing gameplay where a character eats out of a toilet in GTA 6, and it concludes naturally with a humorous reaction."
   },
   "source": {
     "subs": [

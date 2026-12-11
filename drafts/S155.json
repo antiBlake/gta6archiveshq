@@ -28,7 +28,9 @@
     "reasons": [],
     "what": "Samwitch watches as Jason gets into a fistfight by the pool during a photoshoot in GTA 6.",
     "model": "gemini-flash-lite-latest",
-    "layout": "stack"
+    "layout": "stack",
+    "complete": true,
+    "complete_why": "The video shows a complete comedic scene of Jason avoiding a street fight in GTA 6 with a clear beginning, middle, and end."
   },
   "source": {
     "subs": [

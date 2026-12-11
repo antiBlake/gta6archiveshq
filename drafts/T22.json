@@ -27,7 +27,9 @@
     "reasons": [],
     "what": "Jason uses his teeth to open a bag of chips because he is holding a pack of beer in his other hand.",
     "model": "gemini-3-flash-preview",
-    "layout": "full"
+    "layout": "full",
+    "complete": true,
+    "complete_why": "The video clearly shows and explains the GTA 6 detail promised in the hook from start to finish."
   },
   "source": {
     "subs": [

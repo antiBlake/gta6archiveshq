@@ -27,7 +27,9 @@
     "reasons": [],
     "what": "Hazard explains how to permanently store weapons and cash in GTA 6 to avoid losing them when busted or wasted.",
     "model": "gemini-flash-lite-latest",
-    "layout": "full"
+    "layout": "full",
+    "complete": true,
+    "complete_why": "The video successfully explains how to keep weapons in GTA 6 without cutting off."
   },
   "source": {
     "subs": [

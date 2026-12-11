@@ -1,0 +1,95 @@
+{
+  "id": "S194",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-11T11:00:00+01:00",
+  "credit": "Samwitch",
+  "category": "streamer",
+  "media": "media/edits/S194.mp4",
+  "media_x": "media/edits/S194_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S194.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S194_x.mp4",
+  "hook": "Samwitch is actually the nicest GTA 6 player ever",
+  "captions": {
+    "x": "Samwitch really didn't want to do that to those poor NPCs 🍎\n\n🎥 Samwitch on Twitch",
+    "tiktok": "Samwitch really didn't want to do that to those poor NPCs 🍎 🎥 Samwitch on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Samwitch really didn't want to do that to those poor NPCs 🍎 🎥 Samwitch on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Samwitch really didn't want to do that to those poor NPCs 🍎\n\n🎥 Samwitch on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Samwitch steals a truck to transport a giant apple and repeatedly apologizes while fighting the NPCs.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 14.5,
+        "end": 15.5,
+        "text": "I like your truck."
+      },
+      {
+        "start": 15.5,
+        "end": 16.5,
+        "text": "I have to have it."
+      },
+      {
+        "start": 16.5,
+        "end": 18.5,
+        "text": "I'm sorry. I'm sorry."
+      },
+      {
+        "start": 18.5,
+        "end": 20.5,
+        "text": "I'm sorry. I'm sorry."
+      },
+      {
+        "start": 20.5,
+        "end": 22.5,
+        "text": "It's what needs to happen."
+      },
+      {
+        "start": 22.5,
+        "end": 24.5,
+        "text": "I'm sorry. I'm sorry."
+      },
+      {
+        "start": 24.5,
+        "end": 25.5,
+        "text": "I don't condone this."
+      },
+      {
+        "start": 25.5,
+        "end": 26.5,
+        "text": "I'm not happy about it."
+      }
+    ],
+    "file": "media/raw/tw_VibrantPrettySquirrelWoofer-RVMiR8W-KV9IHTs6.mp4",
+    "start": 14.5,
+    "end": 26.5,
+    "credit": "twitch.tv/samwitch",
+    "caption": "She felt so bad for them",
+    "url": "https://www.twitch.tv/samwitch/clip/VibrantPrettySquirrelWoofer-RVMiR8W-KV9IHTs6",
+    "twitch": "samwitch",
+    "views": 367,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.28,
+        "w": 0.16,
+        "x": 0.83,
+        "y": 0.21
+      }
+    }
+  },
+  "notes": "quality 8/10. Samwitch steals a truck to transport a giant apple and repeatedly apologizes while fighting the NPCs. Source: https://www.twitch.tv/samwitch/clip/VibrantPrettySquirrelWoofer-RVMiR8W-KV9IHTs6 (367 views). Change the on-screen hook with: hook S194: NEW TEXT"
+}

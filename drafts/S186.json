@@ -81,5 +81,10 @@
       }
     }
   },
-  "notes": "quality 8/10. MissMikkaa crashes her motorcycle on a highway bridge in GTA 6, causing her and her passenger to fall to their deaths. Source: https://www.twitch.tv/missmikkaa/clip/SilkySarcasticJaguarDancingBanana-o7pw4yPZJQkVCAvG (432 views). Change the on-screen hook with: hook S186: NEW TEXT"
+  "notes": "quality 8/10. MissMikkaa crashes her motorcycle on a highway bridge in GTA 6, causing her and her passenger to fall to their deaths. Source: https://www.twitch.tv/missmikkaa/clip/SilkySarcasticJaguarDancingBanana-o7pw4yPZJQkVCAvG (432 views). Change the on-screen hook with: hook S186: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "youtube",
+    "instagram"
+  ]
 }

@@ -1,0 +1,85 @@
+{
+  "id": "S192",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-11T09:00:00+01:00",
+  "credit": "Samwitch",
+  "category": "streamer",
+  "media": "media/edits/S192.mp4",
+  "media_x": "media/edits/S192_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S192.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S192_x.mp4",
+  "hook": "The ghost cars are back in GTA 6 and they are terrifying",
+  "captions": {
+    "x": "Samwitch found the legendary ghost truck and it was out for blood 👻\n\n🎥 Samwitch on Twitch",
+    "tiktok": "Samwitch found the legendary ghost truck and it was out for blood 👻 🎥 Samwitch on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Samwitch found the legendary ghost truck and it was out for blood 👻 🎥 Samwitch on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Samwitch found the legendary ghost truck and it was out for blood 👻\n\n🎥 Samwitch on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Samwitch encounters a haunted ghost truck in GTA 6 that tries to run her over with no driver inside.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 49.5,
+        "end": 51,
+        "text": "This car's trying to"
+      },
+      {
+        "start": 51,
+        "end": 52,
+        "text": "run me over"
+      },
+      {
+        "start": 52,
+        "end": 54,
+        "text": "and there's nobody inside of it!"
+      },
+      {
+        "start": 54,
+        "end": 56,
+        "text": "This car keeps trying to"
+      },
+      {
+        "start": 56,
+        "end": 57.5,
+        "text": "run me over!"
+      },
+      {
+        "start": 57.5,
+        "end": 59.5,
+        "text": "What the hell is going on?"
+      }
+    ],
+    "file": "media/raw/tw_FuriousNaiveAntDAESuppy-MACy8RXQa2jzFmag.mp4",
+    "start": 49.5,
+    "end": 59.5,
+    "credit": "twitch.tv/samwitch",
+    "caption": "Haunted truck in GTA 6",
+    "url": "https://www.twitch.tv/samwitch/clip/FuriousNaiveAntDAESuppy-MACy8RXQa2jzFmag",
+    "twitch": "samwitch",
+    "views": 440,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.23,
+        "w": 0.19,
+        "x": 0.805,
+        "y": 0.28
+      }
+    }
+  },
+  "notes": "quality 8/10. Samwitch encounters a haunted ghost truck in GTA 6 that tries to run her over with no driver inside. Source: https://www.twitch.tv/samwitch/clip/FuriousNaiveAntDAESuppy-MACy8RXQa2jzFmag (440 views). Change the on-screen hook with: hook S192: NEW TEXT"
+}

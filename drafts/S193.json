@@ -1,0 +1,85 @@
+{
+  "id": "S193",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-11T10:00:00+01:00",
+  "credit": "Samwitch",
+  "category": "streamer",
+  "media": "media/edits/S193.mp4",
+  "media_x": "media/edits/S193_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S193.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S193_x.mp4",
+  "hook": "Samwitch found a haunted truck in the middle of nowhere",
+  "captions": {
+    "x": "Samwitch got a little more than she bargained for with this haunted truck 👻\n\n🎥 Samwitch on Twitch",
+    "tiktok": "Samwitch got a little more than she bargained for with this haunted truck 👻 🎥 Samwitch on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Samwitch got a little more than she bargained for with this haunted truck 👻 🎥 Samwitch on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Samwitch got a little more than she bargained for with this haunted truck 👻\n\n🎥 Samwitch on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Samwitch is chased by a driverless truck and an aggressive dog in a rural area of GTA 6.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 4.5,
+        "end": 6,
+        "text": "This car's trying to run"
+      },
+      {
+        "start": 6,
+        "end": 7.5,
+        "text": "me over and there's nobody"
+      },
+      {
+        "start": 7.5,
+        "end": 9,
+        "text": "inside of it!"
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "text": "This car keeps trying"
+      },
+      {
+        "start": 11,
+        "end": 12.5,
+        "text": "to run me over."
+      },
+      {
+        "start": 12.5,
+        "end": 15,
+        "text": "What the h*** is going on?"
+      }
+    ],
+    "file": "media/raw/tw_InventiveColdbloodedKoalaKappaWealth-2i4YnfMaIyJJSHgL.mp4",
+    "start": 4.5,
+    "end": 15,
+    "credit": "twitch.tv/samwitch",
+    "caption": "The truck is driving itself",
+    "url": "https://www.twitch.tv/samwitch/clip/InventiveColdbloodedKoalaKappaWealth-2i4YnfMaIyJJSHgL",
+    "twitch": "samwitch",
+    "views": 424,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.38,
+        "w": 0.17,
+        "x": 0.81,
+        "y": 0.08
+      }
+    }
+  },
+  "notes": "quality 8/10. Samwitch is chased by a driverless truck and an aggressive dog in a rural area of GTA 6. Source: https://www.twitch.tv/samwitch/clip/InventiveColdbloodedKoalaKappaWealth-2i4YnfMaIyJJSHgL (424 views). Change the on-screen hook with: hook S193: NEW TEXT"
+}

@@ -109,5 +109,15 @@
     "type": "creator",
     "youtube": "https://www.youtube.com/@GameV/videos",
     "handles": {}
+  },
+  {
+    "name": "GTA 5 vs GTA 6",
+    "type": "comparison",
+    "search": "GTA 6 vs GTA 5 comparison physics details"
+  },
+  {
+    "name": "GTA 5 vs GTA 6 details",
+    "type": "comparison",
+    "search": "GTA 5 vs GTA 6 gameplay side by side no commentary"
   }
 ]

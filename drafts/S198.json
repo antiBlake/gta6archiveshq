@@ -1,0 +1,87 @@
+{
+  "id": "S198",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-12T08:00:00+01:00",
+  "credit": "vanillamace",
+  "category": "streamer",
+  "media": "media/edits/S198.mp4",
+  "media_x": "media/edits/S198_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S198.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S198_x.mp4",
+  "hook": "GTA 6 wildlife is actually terrifying",
+  "captions": {
+    "x": "vanillamace found out the hard way that the wildlife in GTA 6 doesn't play around. 🦌\n\n🎥 vanillamace on Twitch",
+    "tiktok": "vanillamace found out the hard way that the wildlife in GTA 6 doesn't play around. 🦌 🎥 vanillamace on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "vanillamace found out the hard way that the wildlife in GTA 6 doesn't play around. 🦌 🎥 vanillamace on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "vanillamace found out the hard way that the wildlife in GTA 6 doesn't play around. 🦌\n\n🎥 vanillamace on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 deer attack gameplay",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 1,
+    "reasons": [],
+    "what": "A player running through a field in GTA 6 gets unexpectedly knocked over by a deer.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1,
+        "end": 3,
+        "text": "This one's got to be the one."
+      },
+      {
+        "start": 5.5,
+        "end": 6.5,
+        "text": "Oh, hey guys."
+      },
+      {
+        "start": 6.5,
+        "end": 7.5,
+        "text": "Maybe one of these ones?"
+      },
+      {
+        "start": 7.5,
+        "end": 8.5,
+        "text": "Ow!"
+      },
+      {
+        "start": 14,
+        "end": 15.5,
+        "text": "How the f*** did that"
+      },
+      {
+        "start": 15.5,
+        "end": 16.5,
+        "text": "even happen?"
+      }
+    ],
+    "file": "media/raw/tw_OilyRespectfulDotterelTheRinger-JH0t9buDu1ZWEmJa.mp4",
+    "start": 0,
+    "end": 17.8,
+    "credit": "twitch.tv/vanillamace",
+    "caption": "Watch out for the deer",
+    "url": "https://www.twitch.tv/vanillamace/clip/OilyRespectfulDotterelTheRinger-JH0t9buDu1ZWEmJa",
+    "twitch": "vanillamace",
+    "views": 321,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.235,
+        "w": 0.228,
+        "x": 0.007,
+        "y": 0.008
+      }
+    }
+  },
+  "notes": "quality 7/10. A player running through a field in GTA 6 gets unexpectedly knocked over by a deer. Source: https://www.twitch.tv/vanillamace/clip/OilyRespectfulDotterelTheRinger-JH0t9buDu1ZWEmJa (321 views). Change the on-screen hook with: hook S198: NEW TEXT"
+}

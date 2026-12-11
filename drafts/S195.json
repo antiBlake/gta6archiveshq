@@ -1,0 +1,85 @@
+{
+  "id": "S195",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-11T12:00:00+01:00",
+  "credit": "Swagg",
+  "category": "streamer",
+  "media": "media/edits/S195.mp4",
+  "media_x": "media/edits/S195_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S195.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S195_x.mp4",
+  "hook": "This is why you never backseat drive in GTA 6",
+  "captions": {
+    "x": "Swagg could not stop giving driving advice until the crash happened 😭\n\n🎥 Swagg on Twitch",
+    "tiktok": "Swagg could not stop giving driving advice until the crash happened 😭 🎥 Swagg on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Swagg could not stop giving driving advice until the crash happened 😭 🎥 Swagg on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Swagg could not stop giving driving advice until the crash happened 😭\n\n🎥 Swagg on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "Swagg tries to backseat drive while his girlfriend races, causing her to crash into a wall and snap at him.",
+    "model": "gemini-flash-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 44.1,
+        "end": 46,
+        "text": "Click the left analog stick."
+      },
+      {
+        "start": 46.2,
+        "end": 47.4,
+        "text": "Please, please, please."
+      },
+      {
+        "start": 47.6,
+        "end": 49.3,
+        "text": "Just press down on it."
+      },
+      {
+        "start": 49.4,
+        "end": 50.8,
+        "text": "You don't got to think too much."
+      },
+      {
+        "start": 51,
+        "end": 53.6,
+        "text": "Babe, can you please stop f***ing talking?!"
+      },
+      {
+        "start": 53.8,
+        "end": 54.8,
+        "text": "What?"
+      }
+    ],
+    "file": "media/raw/tw_BoredRelentlessKiwiKevinTurtle-2VPLQ1Xo1ApIvhxo.mp4",
+    "start": 44,
+    "end": 55,
+    "credit": "twitch.tv/swagg",
+    "caption": "Worst time to backseat drive",
+    "url": "https://www.twitch.tv/swagg/clip/BoredRelentlessKiwiKevinTurtle-2VPLQ1Xo1ApIvhxo",
+    "twitch": "swagg",
+    "views": 358,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.29,
+        "w": 0.27,
+        "x": 0.72,
+        "y": 0.31
+      }
+    }
+  },
+  "notes": "quality 8/10. Swagg tries to backseat drive while his girlfriend races, causing her to crash into a wall and snap at him. Source: https://www.twitch.tv/swagg/clip/BoredRelentlessKiwiKevinTurtle-2VPLQ1Xo1ApIvhxo (358 views). Change the on-screen hook with: hook S195: NEW TEXT"
+}

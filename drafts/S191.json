@@ -1,0 +1,70 @@
+{
+  "id": "S191",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-11T08:00:00+01:00",
+  "credit": "Chloe__IRL",
+  "category": "streamer",
+  "media": "media/edits/S191.mp4",
+  "media_x": "media/edits/S191_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S191.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-11_S191_x.mp4",
+  "hook": "This is why you check the pool in GTA 6 first",
+  "captions": {
+    "x": "Chloe__IRL was definitely not expecting this Florida pool visitor in GTA 6 🐊\n\n🎥 Chloe__IRL on Twitch",
+    "tiktok": "Chloe__IRL was definitely not expecting this Florida pool visitor in GTA 6 🐊 🎥 Chloe__IRL on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Chloe__IRL was definitely not expecting this Florida pool visitor in GTA 6 🐊 🎥 Chloe__IRL on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Chloe__IRL was definitely not expecting this Florida pool visitor in GTA 6 🐊\n\n🎥 Chloe__IRL on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "quality": 8,
+    "confidence": 0.92,
+    "reasons": [],
+    "what": "While pulling an old mattress out of an abandoned pool, an alligator suddenly lunges out of the murky water and attacks.",
+    "model": "gemini-flash-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 21,
+        "end": 22.2,
+        "text": "Yeah baby, we did it!"
+      },
+      {
+        "start": 22.3,
+        "end": 24,
+        "text": "[screams]"
+      },
+      {
+        "start": 26.8,
+        "end": 28.8,
+        "text": "What the f***?!"
+      }
+    ],
+    "file": "media/raw/tw_CuteCulturedApeKappaClaus-2c2xTfJUrgtGY_bD.mp4",
+    "start": 21,
+    "end": 29.2,
+    "credit": "twitch.tv/chloe__irl",
+    "caption": "Never trust a Vice City pool",
+    "url": "https://www.twitch.tv/chloe__irl/clip/CuteCulturedApeKappaClaus-2c2xTfJUrgtGY_bD",
+    "twitch": "chloe__irl",
+    "views": 560,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.31,
+        "w": 0.23,
+        "x": 0.01,
+        "y": 0.36
+      }
+    }
+  },
+  "notes": "quality 8/10. While pulling an old mattress out of an abandoned pool, an alligator suddenly lunges out of the murky water and attacks. Source: https://www.twitch.tv/chloe__irl/clip/CuteCulturedApeKappaClaus-2c2xTfJUrgtGY_bD (560 views). Change the on-screen hook with: hook S191: NEW TEXT"
+}

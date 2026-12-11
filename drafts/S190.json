@@ -70,5 +70,8 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. TypicalGamer gets into a street fight and performs a rare suplex animation on an NPC in GTA 6. Source: https://www.twitch.tv/typicalgamer/clip/DeadHomelyCattleHumbleLife-kLn2jUvxmV1jxQQl (323 views). Change the on-screen hook with: hook S190: NEW TEXT"
+  "notes": "quality 8/10. TypicalGamer gets into a street fight and performs a rare suplex animation on an NPC in GTA 6. Source: https://www.twitch.tv/typicalgamer/clip/DeadHomelyCattleHumbleLife-kLn2jUvxmV1jxQQl (323 views). Change the on-screen hook with: hook S190: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

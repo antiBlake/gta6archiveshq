@@ -2,7 +2,6 @@
   "id": "S149",
   "platforms": [
     "x",
-    "tiktok",
     "youtube",
     "instagram"
   ],
@@ -86,5 +85,9 @@
   "notes": "quality 8/10. Jason eats a sandwich while standing over a toilet in a public restroom, leading the streamer hanner to joke about what he's eating. Source: https://www.twitch.tv/hanner/clip/PhilanthropicFunWolfDogFace-XQt8m5Hl6vPMEq9B (311 views). Change the on-screen hook with: hook S149: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "tiktok_studio": {
+    "scheduled": "2026-12-14T14:00:00+01:00",
+    "by": "Claude via TikTok Studio (Buffer API limit)"
+  }
 }

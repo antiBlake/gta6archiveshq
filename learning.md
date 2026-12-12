@@ -158,3 +158,11 @@
 - Length: 21-35s 13.06× (13), >50s 1× (7), ≤20s 0.62× (14)
 - Best hours (WAT): 14 91.81× (4), 8 1× (8), 9 0.71× (5), 10 0.58× (3), 11 0.5× (3)
 - Top hooks: "Don't waste money on car upgrades in GTA 6 yet" (youtube 8529 views); "GTA 6 horses have the exact same physics as RDR2" (youtube 6240 views); "You can actually take your dog on a jet ski in GTA 6" (youtube 2711 views); "The NPC density on Vice Beach is actually insane" (youtube 1459 views); "This underwater stash in GTA 6 is free money" (youtube 1637 views)
+
+### 2026-12-12 — 236 posts scored
+- Streamers: ohnePixel 126.09× (8), Vinesauce 101.63× (5), Dahlia 93.57× (4), Stormfall33 93.57× (4), SypherPK 91.5× (3), TheBurntPeanut 77.5× (3), Aryssa614 72× (3), MissMikkaa 1.52× (6), Maximilian_DOOD 1.52× (6), HutchMF 1.18× (3), Ludwig 1× (7), Lacy 1× (9), DarkViperAU 0.71× (3), CohhCarnage 0.64× (8), Kai Cenat 0.5× (3), HasanAbi 0.5× (3), vanillamace 0.5× (3), Tminnzy 0.5× (3), Quin69 0.5× (3), PatStaresAt 0.43× (4), sashagrey 0.38× (5), Joe_Bartolozzi 0.33× (6), Ryvandal 0.33× (6), NickEh30 0.27× (8), CaseOh 0.14× (18)
+- Source types: guide 80.55× (30), creator 72.2× (12), viral 0.21× (11), streamer 0.02× (181)
+- Hook styles: setup-payoff 96.8× (7), tip 43.55× (22), all-caps 5.58× (33), statement 0.02× (174)
+- Length: 21-35s 1× (70), 36-50s 0.17× (15), >50s 0.1× (26), ≤20s 0.09× (117)
+- Best hours (WAT): 18 104.6× (12), 3 97.5× (3), 22 96.2× (12), 21 64.85× (10), 17 8.5× (15), 9 1.19× (19), 10 1× (16), 16 1× (8), 20 1× (9), 15 0.57× (18), 8 0.56× (22), 13 0.25× (9), 12 0.21× (11), 19 0.2× (12), 23 0.2× (12), 11 0.13× (21), 14 0.12× (23)
+- Top hooks: "PatStaresAt exploring the back of a liquor store" (instagram 1844 views); "Don't waste money on car upgrades in GTA 6 yet" (youtube 8529 views); "This GTA 6 mission failure is a classic reference" (tiktok 677 views); "GTA 6 horses have the exact same physics as RDR2" (youtube 6248 views); "Lucia really hates robocallers in GTA 6" (tiktok 418 views)

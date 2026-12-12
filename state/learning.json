@@ -1,220 +1,420 @@
 {
-  "updated": "2026-12-11T10:07:03.475Z",
-  "posts": 35,
+  "updated": "2026-12-12T10:29:49.488Z",
+  "posts": 236,
   "platforms": {
+    "tiktok": {
+      "median_engagement": 2,
+      "posts": 74
+    },
+    "instagram": {
+      "median_engagement": 1,
+      "posts": 126
+    },
     "youtube": {
-      "median_engagement": 13,
-      "posts": 35
+      "median_engagement": 14,
+      "posts": 36
     }
   },
   "streamer": {
-    "MissMikkaa": {
-      "n": 1,
-      "score": 1.23
-    },
-    "DarkViperAU": {
-      "n": 1,
-      "score": 0.87
-    },
-    "sashagrey": {
-      "n": 1,
-      "score": 0.75
-    },
-    "Ludwig": {
-      "n": 1,
-      "score": 24.75
-    },
-    "Lacy": {
-      "n": 1,
-      "score": 37.87
-    },
-    "CaseOh": {
-      "n": 3,
-      "score": 0.54
-    },
-    "CohhCarnage": {
-      "n": 1,
-      "score": 0.79
-    },
-    "ohnePixel": {
-      "n": 1,
-      "score": 0.79
-    },
-    "Kai Cenat": {
-      "n": 1,
-      "score": 0.77
-    },
-    "HutchMF": {
-      "n": 1,
-      "score": 1.12
-    },
-    "vanillamace": {
-      "n": 1,
-      "score": 1
-    },
-    "NickEh30": {
-      "n": 1,
-      "score": 1.08
-    },
-    "Tminnzy": {
-      "n": 1,
-      "score": 0.75
-    },
-    "Maximilian_DOOD": {
+    "xQc": {
       "n": 2,
-      "score": 1.37
+      "score": 34.2
     },
-    "SypherPK": {
-      "n": 1,
-      "score": 0.75
+    "QuarterJade": {
+      "n": 2,
+      "score": 0.6
     },
     "Vinesauce": {
-      "n": 1,
-      "score": 0.85
+      "n": 5,
+      "score": 101.63
+    },
+    "Saiiren": {
+      "n": 2,
+      "score": 85.6
     },
     "Joe_Bartolozzi": {
+      "n": 6,
+      "score": 0.33
+    },
+    "ohnePixel": {
+      "n": 8,
+      "score": 126.09
+    },
+    "carmen": {
+      "n": 1,
+      "score": 31.25
+    },
+    "kyootbot": {
+      "n": 1,
+      "score": 0.75
+    },
+    "Yoon_Froggy": {
+      "n": 1,
+      "score": 0.75
+    },
+    "Aryssa614": {
+      "n": 3,
+      "score": 72
+    },
+    "MissMikkaa": {
+      "n": 6,
+      "score": 1.52
+    },
+    "DarkViperAU": {
+      "n": 3,
+      "score": 0.71
+    },
+    "Dahlia": {
+      "n": 4,
+      "score": 93.57
+    },
+    "CohhCarnage": {
+      "n": 8,
+      "score": 0.64
+    },
+    "Ryvandal": {
+      "n": 6,
+      "score": 0.33
+    },
+    "Swagg": {
+      "n": 1,
+      "score": 0.75
+    },
+    "saber2080": {
+      "n": 2,
+      "score": 67
+    },
+    "Stormfall33": {
+      "n": 4,
+      "score": 93.57
+    },
+    "CaseOh": {
+      "n": 18,
+      "score": 0.14
+    },
+    "Marzzzzy": {
+      "n": 1,
+      "score": 0.75
+    },
+    "RomiRain": {
+      "n": 1,
+      "score": 0.75
+    },
+    "sashagrey": {
+      "n": 5,
+      "score": 0.38
+    },
+    "AdrianaChechik_": {
+      "n": 2,
+      "score": 1
+    },
+    "Juicy_Tao": {
+      "n": 1,
+      "score": 0.75
+    },
+    "Saruei": {
+      "n": 2,
+      "score": 81.8
+    },
+    "notandierhoe": {
+      "n": 1,
+      "score": 0.75
+    },
+    "Zearxy": {
+      "n": 1,
+      "score": 34.5
+    },
+    "Ludwig": {
+      "n": 7,
+      "score": 1
+    },
+    "Lacy": {
+      "n": 9,
+      "score": 1
+    },
+    "IShowSpeed": {
+      "n": 2,
+      "score": 33.8
+    },
+    "PatStaresAt": {
+      "n": 4,
+      "score": 0.43
+    },
+    "Jynxzi": {
+      "n": 2,
+      "score": 55.8
+    },
+    "Kai Cenat": {
+      "n": 3,
+      "score": 0.5
+    },
+    "lilypichu": {
+      "n": 2,
+      "score": 0.6
+    },
+    "BruceGreene": {
+      "n": 2,
+      "score": 0.6
+    },
+    "NickEh30": {
+      "n": 8,
+      "score": 0.27
+    },
+    "HutchMF": {
+      "n": 3,
+      "score": 1.18
+    },
+    "HasanAbi": {
+      "n": 3,
+      "score": 0.5
+    },
+    "TheBurntPeanut": {
+      "n": 3,
+      "score": 77.5
+    },
+    "vanillamace": {
+      "n": 3,
+      "score": 0.5
+    },
+    "Tminnzy": {
+      "n": 3,
+      "score": 0.5
+    },
+    "Maximilian_DOOD": {
+      "n": 6,
+      "score": 1.52
+    },
+    "SypherPK": {
+      "n": 3,
+      "score": 91.5
+    },
+    "Jerma985": {
+      "n": 2,
+      "score": 87.8
+    },
+    "Syndicate": {
+      "n": 2,
+      "score": 97.8
+    },
+    "DizzyKitten": {
+      "n": 1,
+      "score": 38.5
+    },
+    "ironmouse": {
+      "n": 1,
+      "score": 0.75
+    },
+    "MrSavage": {
+      "n": 1,
+      "score": 0.75
+    },
+    "Loserfruit": {
+      "n": 2,
+      "score": 57.8
+    },
+    "Apollolol": {
+      "n": 1,
+      "score": 55
+    },
+    "parkenharbor": {
+      "n": 2,
+      "score": 120.6
+    },
+    "Elina": {
+      "n": 1,
+      "score": 0.75
+    },
+    "luality": {
       "n": 1,
       "score": 0.75
     },
     "Quin69": {
+      "n": 3,
+      "score": 0.5
+    },
+    "BanksAtkin": {
+      "n": 1,
+      "score": 0.75
+    },
+    "Chloeyummyyy": {
+      "n": 1,
+      "score": 37
+    },
+    "krysttl": {
+      "n": 1,
+      "score": 31
+    },
+    "wayneradiotv": {
       "n": 1,
       "score": 0.75
     }
   },
   "source": {
+    "creator": {
+      "n": 12,
+      "score": 72.2
+    },
+    "compilation": {
+      "n": 2,
+      "score": 1
+    },
     "streamer": {
-      "n": 21,
-      "score": 0.26
+      "n": 181,
+      "score": 0.02
     },
     "guide": {
-      "n": 11,
-      "score": 17.98
+      "n": 30,
+      "score": 80.55
     },
     "viral": {
-      "n": 3,
-      "score": 157.85
+      "n": 11,
+      "score": 0.21
     }
   },
   "hookStyle": {
+    "all-caps": {
+      "n": 33,
+      "score": 5.58
+    },
     "statement": {
-      "n": 26,
-      "score": 0.52
+      "n": 174,
+      "score": 0.02
     },
     "setup-payoff": {
-      "n": 1,
-      "score": 37.87
+      "n": 7,
+      "score": 96.8
     },
     "tip": {
-      "n": 7,
-      "score": 11.39
-    },
-    "all-caps": {
-      "n": 1,
-      "score": 9.63
+      "n": 22,
+      "score": 43.55
     }
   },
   "length": {
     "≤20s": {
-      "n": 14,
-      "score": 0.62
+      "n": 117,
+      "score": 0.09
     },
     "21-35s": {
-      "n": 13,
-      "score": 13.06
-    },
-    ">50s": {
-      "n": 7,
+      "n": 70,
       "score": 1
     },
+    ">50s": {
+      "n": 26,
+      "score": 0.1
+    },
     "36-50s": {
-      "n": 1,
-      "score": 10.71
+      "n": 15,
+      "score": 0.17
     }
   },
   "hour": {
+    "0": {
+      "n": 2,
+      "score": 67.4
+    },
+    "1": {
+      "n": 2,
+      "score": 0.6
+    },
     "3": {
-      "n": 1,
-      "score": 1.23
+      "n": 3,
+      "score": 97.5
     },
     "8": {
+      "n": 22,
+      "score": 0.56
+    },
+    "9": {
+      "n": 19,
+      "score": 1.19
+    },
+    "10": {
+      "n": 16,
+      "score": 1
+    },
+    "11": {
+      "n": 21,
+      "score": 0.13
+    },
+    "12": {
+      "n": 11,
+      "score": 0.21
+    },
+    "13": {
+      "n": 9,
+      "score": 0.25
+    },
+    "14": {
+      "n": 23,
+      "score": 0.12
+    },
+    "15": {
+      "n": 18,
+      "score": 0.57
+    },
+    "16": {
       "n": 8,
       "score": 1
     },
-    "9": {
-      "n": 5,
-      "score": 0.71
-    },
-    "10": {
-      "n": 3,
-      "score": 0.58
-    },
-    "11": {
-      "n": 3,
-      "score": 0.5
-    },
-    "12": {
-      "n": 1,
-      "score": 0.77
-    },
-    "14": {
-      "n": 4,
-      "score": 91.81
-    },
-    "15": {
-      "n": 2,
-      "score": 126.48
-    },
     "17": {
-      "n": 2,
-      "score": 311.37
+      "n": 15,
+      "score": 8.5
     },
     "18": {
-      "n": 2,
-      "score": 16.54
+      "n": 12,
+      "score": 104.6
     },
     "19": {
-      "n": 2,
-      "score": 60.2
+      "n": 12,
+      "score": 0.2
     },
     "20": {
-      "n": 1,
-      "score": 35.9
+      "n": 9,
+      "score": 1
     },
     "21": {
-      "n": 1,
-      "score": 6.4
+      "n": 10,
+      "score": 64.85
+    },
+    "22": {
+      "n": 12,
+      "score": 96.2
+    },
+    "23": {
+      "n": 12,
+      "score": 0.2
     }
   },
   "best_hooks": [
     {
+      "hook": "PatStaresAt exploring the back of a liquor store",
+      "platform": "instagram",
+      "views": 1844,
+      "score": 1944
+    },
+    {
       "hook": "Don't waste money on car upgrades in GTA 6 yet",
       "platform": "youtube",
       "views": 8529,
-      "score": 809.9
+      "score": 752.1
+    },
+    {
+      "hook": "This GTA 6 mission failure is a classic reference",
+      "platform": "tiktok",
+      "views": 677,
+      "score": 728.5
     },
     {
       "hook": "GTA 6 horses have the exact same physics as RDR2",
       "platform": "youtube",
-      "views": 6240,
-      "score": 776.9
+      "views": 6248,
+      "score": 722
     },
     {
-      "hook": "You can actually take your dog on a jet ski in GTA 6",
-      "platform": "youtube",
-      "views": 2711,
-      "score": 314.7
-    },
-    {
-      "hook": "The NPC density on Vice Beach is actually insane",
-      "platform": "youtube",
-      "views": 1459,
-      "score": 159.9
-    },
-    {
-      "hook": "This underwater stash in GTA 6 is free money",
-      "platform": "youtube",
-      "views": 1637,
-      "score": 149
+      "hook": "Lucia really hates robocallers in GTA 6",
+      "platform": "tiktok",
+      "views": 418,
+      "score": 619
     }
   ]
 }

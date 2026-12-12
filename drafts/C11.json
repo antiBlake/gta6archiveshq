@@ -81,5 +81,13 @@
   },
   "notes": "quality 8/10. A paranoid NPC approaches the player talking about conspiracies right before gunshots ring out and he runs away. From Sonny Evans: https://youtu.be/AIvSTjArIZo?t=467 (found by search). Change the on-screen hook with: hook C11: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCn4JrFLNPAXRd9Tpk7DcsLA",
-  "auto_approved": true
+  "auto_approved": true,
+  "buffer": {
+    "youtube": {
+      "direct": true,
+      "videoId": "wSUWiBytiFg",
+      "url": "https://www.youtube.com/shorts/wSUWiBytiFg",
+      "dueAt": "2026-12-12T16:00:00.000Z"
+    }
+  }
 }

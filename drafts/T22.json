@@ -2,7 +2,6 @@
   "id": "T22",
   "platforms": [
     "x",
-    "tiktok",
     "youtube",
     "instagram"
   ],
@@ -92,5 +91,9 @@
   "publish_platforms": [
     "tiktok",
     "instagram"
-  ]
+  ],
+  "tiktok_studio": {
+    "scheduled": "2026-12-16T21:00:00+01:00",
+    "by": "Claude via TikTok Studio (Buffer API limit)"
+  }
 }

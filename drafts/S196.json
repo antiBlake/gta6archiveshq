@@ -2,7 +2,6 @@
   "id": "S196",
   "platforms": [
     "x",
-    "tiktok",
     "youtube",
     "instagram"
   ],
@@ -73,5 +72,9 @@
       }
     }
   },
-  "notes": "quality 8/10. Alyska gets into a getaway car and yells at Jason to hurry up before speeding off through chaotic traffic and losing the car hood. Source: https://www.twitch.tv/alyska/clip/CogentEncouragingMangetoutShadyLulu-vwSNDOw0Dx5zco92 (370 views). Change the on-screen hook with: hook S196: NEW TEXT"
+  "notes": "quality 8/10. Alyska gets into a getaway car and yells at Jason to hurry up before speeding off through chaotic traffic and losing the car hood. Source: https://www.twitch.tv/alyska/clip/CogentEncouragingMangetoutShadyLulu-vwSNDOw0Dx5zco92 (370 views). Change the on-screen hook with: hook S196: NEW TEXT",
+  "tiktok_studio": {
+    "scheduled": "2026-12-16T18:00:00+01:00",
+    "by": "Claude via TikTok Studio (Buffer API limit)"
+  }
 }

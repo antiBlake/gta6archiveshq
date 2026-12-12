@@ -2,7 +2,6 @@
   "id": "S161",
   "platforms": [
     "x",
-    "tiktok",
     "youtube",
     "instagram"
   ],
@@ -96,5 +95,9 @@
   "notes": "quality 8/10. A motorcycle stunt in GTA 6 ends in a massive explosion and crash, shocking the streamer Aryssa614. Source: https://www.twitch.tv/aryssa614/clip/SuaveExpensiveDootHeyGuys-wwzgbNIGW89Ygehc (304 views). Change the on-screen hook with: hook S161: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "tiktok_studio": {
+    "scheduled": "2026-12-17T18:00:00+01:00",
+    "by": "Claude via TikTok Studio (Buffer API limit)"
+  }
 }

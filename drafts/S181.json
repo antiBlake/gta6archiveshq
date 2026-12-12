@@ -2,7 +2,6 @@
   "id": "S181",
   "platforms": [
     "x",
-    "tiktok",
     "youtube",
     "instagram"
   ],
@@ -106,5 +105,9 @@
   "notes": "quality 8/10. Lucia gets into an intense shootout with the police and SWAT team before getting killed. Source: https://www.twitch.tv/swagg/clip/BraveObeseOysterFailFish-BA7iyDJYN1GufIDz (721 views). Change the on-screen hook with: hook S181: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "tiktok_studio": {
+    "scheduled": "2026-12-17T14:00:00+01:00",
+    "by": "Claude via TikTok Studio (Buffer API limit)"
+  }
 }

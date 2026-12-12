@@ -2,7 +2,6 @@
   "id": "S159",
   "platforms": [
     "x",
-    "tiktok",
     "youtube",
     "instagram"
   ],
@@ -76,5 +75,9 @@
   "notes": "quality 8/10. Lucia falls from a high billboard onto the concrete road and survives with minimal damage, leaving the streamer confused. Source: https://www.twitch.tv/aryssa614/clip/UnusualEmpathicSandstormCeilingCat-S6UlpQA4sR4l2qS1 (418 views). Change the on-screen hook with: hook S159: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "tiktok_studio": {
+    "scheduled": "2026-12-17T10:00:00+01:00",
+    "by": "Claude via TikTok Studio (Buffer API limit)"
+  }
 }

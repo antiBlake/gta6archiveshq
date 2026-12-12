@@ -2,7 +2,6 @@
   "id": "G1",
   "platforms": [
     "x",
-    "tiktok",
     "youtube",
     "instagram"
   ],
@@ -89,5 +88,9 @@
     ]
   },
   "channel_url": "https://www.youtube.com/channel/UCFTjC8OaMv_kP5frj9UU1Rw",
-  "notes": "GTA 5 vs GTA 6 comparison, footage from ENXGMA: https://www.youtube.com/watch?v=dr1509lSEs4"
+  "notes": "GTA 5 vs GTA 6 comparison, footage from ENXGMA: https://www.youtube.com/watch?v=dr1509lSEs4",
+  "tiktok_studio": {
+    "scheduled": "2026-12-13T21:00:00+01:00",
+    "by": "Claude via TikTok Studio (Buffer API limit)"
+  }
 }

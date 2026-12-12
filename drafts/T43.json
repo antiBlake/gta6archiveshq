@@ -2,7 +2,6 @@
   "id": "T43",
   "platforms": [
     "x",
-    "tiktok",
     "youtube",
     "instagram"
   ],
@@ -139,5 +138,9 @@
       "url": "https://www.youtube.com/shorts/ULQ2zXDOLrc",
       "dueAt": "2026-12-11T16:00:00.000Z"
     }
+  },
+  "tiktok_studio": {
+    "scheduled": "2026-12-12T21:00:00+01:00",
+    "by": "Claude via TikTok Studio (Buffer API limit)"
   }
 }

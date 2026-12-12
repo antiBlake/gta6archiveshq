@@ -1,0 +1,72 @@
+{
+  "id": "S204",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-13T08:00:00+01:00",
+  "credit": "Vinesauce",
+  "category": "streamer",
+  "media": "media/edits/S204.mp4",
+  "media_x": "media/edits/S204_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-12_S204.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-12_S204_x.mp4",
+  "hook": "Vinesauce learned not to kick scooters in GTA 6",
+  "captions": {
+    "x": "Vinesauce kicked a rental scooter and paid the ultimate price 💀\n\n🎥 Vinesauce on Twitch",
+    "tiktok": "Vinesauce kicked a rental scooter and paid the ultimate price 💀 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Vinesauce kicked a rental scooter and paid the ultimate price 💀 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Vinesauce kicked a rental scooter and paid the ultimate price 💀\n\n🎥 Vinesauce on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Kicking rental scooters in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Vinesauce repeatedly kicks a parked rental scooter until its physics violently fling him across the pavement into the bushes, killing him instantly.",
+    "model": "gemini-3.7-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 14.5,
+        "end": 15.4,
+        "text": "What?"
+      },
+      {
+        "start": 15.4,
+        "end": 16.2,
+        "text": "Is he dead?"
+      },
+      {
+        "start": 16.2,
+        "end": 17,
+        "text": "Oh my god."
+      }
+    ],
+    "file": "media/raw/tw_EagerAgileRabbitGingerPower-PQSfernAT7a66IVg.mp4",
+    "start": 0,
+    "end": 17,
+    "credit": "twitch.tv/vinesauce",
+    "caption": "Instant karma from a scooter",
+    "url": "https://www.twitch.tv/vinesauce/clip/EagerAgileRabbitGingerPower-PQSfernAT7a66IVg",
+    "twitch": "vinesauce",
+    "views": 323,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.2,
+        "w": 0.155,
+        "x": 0.015,
+        "y": 0.55
+      }
+    }
+  },
+  "notes": "quality 8/10. Vinesauce repeatedly kicks a parked rental scooter until its physics violently fling him across the pavement into the bushes, killing him instantly. Source: https://www.twitch.tv/vinesauce/clip/EagerAgileRabbitGingerPower-PQSfernAT7a66IVg (323 views). Change the on-screen hook with: hook S204: NEW TEXT"
+}

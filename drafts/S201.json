@@ -1,0 +1,77 @@
+{
+  "id": "S201",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-12T18:00:00+01:00",
+  "credit": "Rainhoe",
+  "category": "streamer",
+  "media": "media/edits/S201.mp4",
+  "media_x": "media/edits/S201_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-12_S201.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-12_S201_x.mp4",
+  "hook": "Rainhoe learned about GTA 6 karma the hard way",
+  "captions": {
+    "x": "Rainhoe thought she had the race won until GTA 6 physics intervened 🚗\n\n🎥 Rainhoe on Twitch",
+    "tiktok": "Rainhoe thought she had the race won until GTA 6 physics intervened 🚗 🎥 Rainhoe on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Rainhoe thought she had the race won until GTA 6 physics intervened 🚗 🎥 Rainhoe on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Rainhoe thought she had the race won until GTA 6 physics intervened 🚗\n\n🎥 Rainhoe on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Rainhoe Gets Instant Karma While Racing in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "Rainhoe brags that no racer can catch up to her, only to immediately get rammed and flipped into the trees.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 12.5,
+        "end": 15.5,
+        "text": "There's just no way you catch up on me"
+      },
+      {
+        "start": 17,
+        "end": 18.5,
+        "text": "But I hear him"
+      },
+      {
+        "start": 20,
+        "end": 21.5,
+        "text": "F***! Like what?!"
+      },
+      {
+        "start": 22.2,
+        "end": 23.8,
+        "text": "F***er can't drive?"
+      }
+    ],
+    "file": "media/raw/tw_DoubtfulIcyCoffeeFeelsBadMan-JlJgO3yFhthzXzn-.mp4",
+    "start": 11.7,
+    "end": 24.8,
+    "credit": "twitch.tv/rainhoe",
+    "caption": "Instant karma in GTA 6",
+    "url": "https://www.twitch.tv/rainhoe/clip/DoubtfulIcyCoffeeFeelsBadMan-JlJgO3yFhthzXzn-",
+    "twitch": "rainhoe",
+    "views": 362,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.47,
+        "w": 0.31,
+        "x": 0.67,
+        "y": 0.53
+      }
+    }
+  },
+  "notes": "quality 7/10. Rainhoe brags that no racer can catch up to her, only to immediately get rammed and flipped into the trees. Source: https://www.twitch.tv/rainhoe/clip/DoubtfulIcyCoffeeFeelsBadMan-JlJgO3yFhthzXzn- (362 views). Change the on-screen hook with: hook S201: NEW TEXT"
+}

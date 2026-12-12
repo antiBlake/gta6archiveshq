@@ -2,7 +2,6 @@
   "id": "S199",
   "platforms": [
     "x",
-    "tiktok",
     "youtube",
     "instagram"
   ],
@@ -82,5 +81,9 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. Streamer twaimzzz encounters a player or fan on top of a radio tower in GTA 6 and aggressively shoots them off. Source: https://www.twitch.tv/twaimzzz/clip/JoyousFurryLlamaPipeHype-Oui-Bt0B_a4lWGjE (300 views). Change the on-screen hook with: hook S199: NEW TEXT"
+  "notes": "quality 8/10. Streamer twaimzzz encounters a player or fan on top of a radio tower in GTA 6 and aggressively shoots them off. Source: https://www.twitch.tv/twaimzzz/clip/JoyousFurryLlamaPipeHype-Oui-Bt0B_a4lWGjE (300 views). Change the on-screen hook with: hook S199: NEW TEXT",
+  "tiktok_studio": {
+    "scheduled": "2026-12-18T10:00:00+01:00",
+    "by": "Claude via TikTok Studio (Buffer API limit)"
+  }
 }

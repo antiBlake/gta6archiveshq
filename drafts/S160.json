@@ -2,7 +2,6 @@
   "id": "S160",
   "platforms": [
     "x",
-    "tiktok",
     "youtube",
     "instagram"
   ],
@@ -76,5 +75,9 @@
   "notes": "quality 8/10. fanfan gets emotional and starts crying after petting a small dog in GTA 6. Source: https://www.twitch.tv/fanfan/clip/TiredDullCardPraiseIt-o5DhvrdNxoF9zwnv (336 views). Change the on-screen hook with: hook S160: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "tiktok_studio": {
+    "scheduled": "2026-12-18T14:00:00+01:00",
+    "by": "Claude via TikTok Studio (Buffer API limit)"
+  }
 }

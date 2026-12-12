@@ -2,7 +2,6 @@
   "id": "S171",
   "platforms": [
     "x",
-    "tiktok",
     "youtube",
     "instagram"
   ],
@@ -81,5 +80,9 @@
   "notes": "quality 8/10. A streamer's setup loses power and their stream goes offline right after they talk about a paranormal spirit in GTA 6. Source: https://www.twitch.tv/twaimzzz/clip/DullRockyButterANELE-Rm99BzAcBn1TreNi (314 views). Change the on-screen hook with: hook S171: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "tiktok_studio": {
+    "scheduled": "2026-12-18T18:00:00+01:00",
+    "by": "Claude via TikTok Studio (Buffer API limit)"
+  }
 }

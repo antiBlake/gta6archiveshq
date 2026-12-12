@@ -2,7 +2,6 @@
   "id": "S184",
   "platforms": [
     "x",
-    "tiktok",
     "youtube",
     "instagram"
   ],
@@ -96,5 +95,9 @@
   "notes": "quality 8/10. Aryssa614 accidentally activates a camera filter just as an NPC falls off a building, creating a funny cinematic effect. Source: https://www.twitch.tv/aryssa614/clip/NurturingElegantAirGuitarVoteNay-hD8BgMHy7lDwoM2q (316 views). Change the on-screen hook with: hook S184: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "tiktok_studio": {
+    "scheduled": "2026-12-18T21:00:00+01:00",
+    "by": "Claude via TikTok Studio (Buffer API limit)"
+  }
 }

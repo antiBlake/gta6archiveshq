@@ -2,7 +2,6 @@
   "id": "S190",
   "platforms": [
     "x",
-    "tiktok",
     "youtube",
     "instagram"
   ],
@@ -75,5 +74,9 @@
   "notes": "quality 8/10. TypicalGamer gets into a street fight and performs a rare suplex animation on an NPC in GTA 6. Source: https://www.twitch.tv/typicalgamer/clip/DeadHomelyCattleHumbleLife-kLn2jUvxmV1jxQQl (323 views). Change the on-screen hook with: hook S190: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "tiktok_studio": {
+    "scheduled": "2026-12-15T10:00:00+01:00",
+    "by": "Claude via TikTok Studio (Buffer API limit)"
+  }
 }

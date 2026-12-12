@@ -2,7 +2,6 @@
   "id": "T38",
   "platforms": [
     "x",
-    "tiktok",
     "youtube",
     "instagram"
   ],
@@ -95,5 +94,9 @@
   "auto_approved": true,
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "tiktok_studio": {
+    "scheduled": "2026-12-15T21:00:00+01:00",
+    "by": "Claude via TikTok Studio (Buffer API limit)"
+  }
 }

@@ -1,0 +1,66 @@
+{
+  "id": "S200",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-12T15:00:00+01:00",
+  "credit": "schpood",
+  "category": "streamer",
+  "media": "media/edits/S200.mp4",
+  "media_x": "media/edits/S200_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-12_S200.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-12_S200_x.mp4",
+  "hook": "He was admiring his car until this happened in GTA 6",
+  "captions": {
+    "x": "schpood took his eyes off the highway for just one second. 😭\n\n🎥 schpood on Twitch",
+    "tiktok": "schpood took his eyes off the highway for just one second. 😭 🎥 schpood on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "schpood took his eyes off the highway for just one second. 😭 🎥 schpood on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "schpood took his eyes off the highway for just one second. 😭\n\n🎥 schpood on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 highway crash into motorcycle",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "While admiring his car and turning around on the freeway, the streamer collides head-on with a motorcycle, sending the rider flying over his roof as he panics.",
+    "model": "gemini-3.8-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5,
+        "end": 6.8,
+        "text": "I don't know, looks quite nice."
+      },
+      {
+        "start": 6.9,
+        "end": 8,
+        "text": "I don't know."
+      },
+      {
+        "start": 10.4,
+        "end": 12.6,
+        "text": "Drive! Drive! Drive! Drive!"
+      }
+    ],
+    "file": "media/raw/tw_HelpfulSassyWebRuleFive-QcyXDdYhavnhXvEW.mp4",
+    "start": 4.2,
+    "end": 14.8,
+    "credit": "twitch.tv/schpood",
+    "caption": "Keep your eyes on the road",
+    "url": "https://www.twitch.tv/schpood/clip/HelpfulSassyWebRuleFive-QcyXDdYhavnhXvEW",
+    "twitch": "schpood",
+    "views": 374,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. While admiring his car and turning around on the freeway, the streamer collides head-on with a motorcycle, sending the rider flying over his roof as he panics. Source: https://www.twitch.tv/schpood/clip/HelpfulSassyWebRuleFive-QcyXDdYhavnhXvEW (374 views). Change the on-screen hook with: hook S200: NEW TEXT"
+}

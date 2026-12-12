@@ -1,0 +1,86 @@
+{
+  "id": "S199",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-12T09:00:00+01:00",
+  "credit": "twaimzzz",
+  "category": "streamer",
+  "media": "media/edits/S199.mp4",
+  "media_x": "media/edits/S199_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-12_S199.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-12_S199_x.mp4",
+  "hook": "Streamer meets a fan on top of a radio tower",
+  "captions": {
+    "x": "Twaimzzz had enough of this fan in GTA 6 💀\n\n🎥 twaimzzz on Twitch",
+    "tiktok": "Twaimzzz had enough of this fan in GTA 6 💀 🎥 twaimzzz on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Twaimzzz had enough of this fan in GTA 6 💀 🎥 twaimzzz on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Twaimzzz had enough of this fan in GTA 6 💀\n\n🎥 twaimzzz on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Twaimzzz meets fan on GTA 6 radio tower",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Streamer twaimzzz encounters a player or fan on top of a radio tower in GTA 6 and aggressively shoots them off.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 2.2,
+        "end": 3.42,
+        "text": "Fuck off! Fuck off!"
+      },
+      {
+        "start": 3.42,
+        "end": 8.04,
+        "text": "Fuck off, fuck off, fuck off, fuck off, fuck off, fuck off!"
+      },
+      {
+        "start": 12.04,
+        "end": 15.68,
+        "text": "Ugh, I hate meeting fans IRL..."
+      },
+      {
+        "start": 15.68,
+        "end": 17.62,
+        "text": "Fan!"
+      },
+      {
+        "start": 18.7,
+        "end": 20.36,
+        "text": "Could never be me, babe!"
+      },
+      {
+        "start": 21.68,
+        "end": 22.84,
+        "text": "Could never be a fan!"
+      },
+      {
+        "start": 24.58,
+        "end": 28.18,
+        "text": "Fuck off!"
+      }
+    ],
+    "file": "media/raw/tw_JoyousFurryLlamaPipeHype-Oui-Bt0B_a4lWGjE.mp4",
+    "start": 0,
+    "end": 29.3,
+    "credit": "twitch.tv/twaimzzz",
+    "caption": "I hate meeting fans IRL",
+    "url": "https://www.twitch.tv/twaimzzz/clip/JoyousFurryLlamaPipeHype-Oui-Bt0B_a4lWGjE",
+    "twitch": "twaimzzz",
+    "views": 300,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. Streamer twaimzzz encounters a player or fan on top of a radio tower in GTA 6 and aggressively shoots them off. Source: https://www.twitch.tv/twaimzzz/clip/JoyousFurryLlamaPipeHype-Oui-Bt0B_a4lWGjE (300 views). Change the on-screen hook with: hook S199: NEW TEXT"
+}

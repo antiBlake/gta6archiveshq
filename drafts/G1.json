@@ -1,0 +1,93 @@
+{
+  "id": "G1",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-12T17:00:00+01:00",
+  "credit": "ENXGMA",
+  "category": "comparison",
+  "media": "media/edits/G1.mp4",
+  "media_x": "media/edits/G1_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-12_G1.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-12_G1_x.mp4",
+  "hook": "Small details where GTA 6 completely destroys GTA 5",
+  "captions": {
+    "x": "Rockstar's attention to detail is truly unmatched. Which upgrade impressed you most? 🔥\n\n🎥 ENXGMA on YouTube",
+    "tiktok": "Rockstar's attention to detail is truly unmatched. Which upgrade impressed you most? 🔥 🎥 ENXGMA on YouTube #GTA6 #GTA5 #GTAVI #ViceCity",
+    "youtube": "Rockstar's attention to detail is truly unmatched. Which upgrade impressed you most? 🔥 🎥 ENXGMA on YouTube #GTA6 #GTA5 #GTAVI #ViceCity",
+    "instagram": "Rockstar's attention to detail is truly unmatched. Which upgrade impressed you most? 🔥\n\n🎥 ENXGMA on YouTube\n\n#GTA6 #GTA5 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "complete": true,
+    "quality": 9,
+    "what": "GTA 5 vs GTA 6: Car door in tight space; NPC dropping an item",
+    "model": "gemini-3.8-flash",
+    "layout": "comparison"
+  },
+  "source": {
+    "url": "https://www.youtube.com/watch?v=dr1509lSEs4",
+    "start": 0,
+    "end": 13,
+    "pairs": [
+      {
+        "feature": "Car door in tight space",
+        "label": "Tight parking physics",
+        "gta5": {
+          "start": 454,
+          "end": 459,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "what": "Franklin opens the car door in a tight parking spot and it clips straight through the neighboring vehicle"
+        },
+        "gta6": {
+          "start": 486,
+          "end": 491,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "what": "Jason opens the car door in a tight space and it stops naturally before hitting the adjacent car"
+        }
+      },
+      {
+        "feature": "NPC dropping an item",
+        "label": "Dropped NPC belongings",
+        "gta5": {
+          "start": 530,
+          "end": 536,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "what": "Franklin bumps into a pedestrian and the phone she was holding instantly disappears"
+        },
+        "gta6": {
+          "start": 558,
+          "end": 566,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "what": "Lucia bumps into a pedestrian who drops her phone, then turns around and picks it back up"
+        }
+      }
+    ]
+  },
+  "channel_url": "https://www.youtube.com/channel/UCFTjC8OaMv_kP5frj9UU1Rw",
+  "notes": "GTA 5 vs GTA 6 comparison, footage from ENXGMA: https://www.youtube.com/watch?v=dr1509lSEs4"
+}

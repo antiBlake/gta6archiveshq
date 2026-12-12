@@ -6,7 +6,8 @@
  },
  "JKOiX2OIFbQ": {
   "uses": 0,
-  "features": []
+  "features": [],
+  "bad": true
  },
  "2LySmj8f24U": {
   "uses": 0,
@@ -22,5 +23,13 @@
   "uses": 0,
   "features": [],
   "bad": true
+ },
+ "dr1509lSEs4": {
+  "uses": 1,
+  "features": [
+   "Car door in tight space",
+   "NPC dropping an item",
+   "Sand burnout deformation"
+  ]
  }
 }

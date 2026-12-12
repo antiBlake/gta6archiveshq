@@ -1,0 +1,112 @@
+{
+  "id": "S202",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-12T20:00:00+01:00",
+  "credit": "AdrianaChechik_",
+  "category": "streamer",
+  "media": "media/edits/S202.mp4",
+  "media_x": "media/edits/S202_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-12_S202.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-12_S202_x.mp4",
+  "hook": "AdrianaChechik_ tried hiding from dogs in GTA 6",
+  "captions": {
+    "x": "AdrianaChechik_ thought she was safe hiding at the top of the tower 🐶\n\n🎥 AdrianaChechik_ on Twitch",
+    "tiktok": "AdrianaChechik_ thought she was safe hiding at the top of the tower 🐶 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "AdrianaChechik_ thought she was safe hiding at the top of the tower 🐶 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "AdrianaChechik_ thought she was safe hiding at the top of the tower 🐶\n\n🎥 AdrianaChechik_ on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "AdrianaChechik_ attacked by dogs in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "AdrianaChechik_ tries hiding on a wooden tower from enemies, but a guard dog rushes up the stairs and kills her.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 2,
+        "end": 3.2,
+        "text": "Can I just hide?"
+      },
+      {
+        "start": 3.3,
+        "end": 4.5,
+        "text": "Get her, boy!"
+      },
+      {
+        "start": 4.6,
+        "end": 5.4,
+        "text": "Sic her!"
+      },
+      {
+        "start": 5.5,
+        "end": 6.8,
+        "text": "I'm scared!"
+      },
+      {
+        "start": 7,
+        "end": 11.2,
+        "text": "You think you can stay up there forever?"
+      },
+      {
+        "start": 13.2,
+        "end": 15,
+        "text": "I do not allow cowardice!"
+      },
+      {
+        "start": 15.1,
+        "end": 18.2,
+        "text": "Stay up there long enough and I'll pop that collar!"
+      },
+      {
+        "start": 20.5,
+        "end": 22,
+        "text": "Go, boy, go! After her!"
+      },
+      {
+        "start": 22.1,
+        "end": 24,
+        "text": "Ah, you f***ing bitch!"
+      },
+      {
+        "start": 24.2,
+        "end": 27,
+        "text": "I'm never gonna make it out of there."
+      },
+      {
+        "start": 27.2,
+        "end": 29,
+        "text": "Oh my god, I was scared!"
+      }
+    ],
+    "file": "media/raw/tw_ExuberantHardBunny4Head-Uw42O9DJwfx01_hH.mp4",
+    "start": 1.7,
+    "end": 29.8,
+    "credit": "twitch.tv/adrianachechik_",
+    "caption": "Hiding from dogs in GTA 6",
+    "url": "https://www.twitch.tv/adrianachechik_/clip/ExuberantHardBunny4Head-Uw42O9DJwfx01_hH",
+    "twitch": "adrianachechik_",
+    "views": 315,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.5,
+        "w": 0.21,
+        "x": 0,
+        "y": 0.26
+      }
+    }
+  },
+  "notes": "quality 7/10. AdrianaChechik_ tries hiding on a wooden tower from enemies, but a guard dog rushes up the stairs and kills her. Source: https://www.twitch.tv/adrianachechik_/clip/ExuberantHardBunny4Head-Uw42O9DJwfx01_hH (315 views). Change the on-screen hook with: hook S202: NEW TEXT"
+}

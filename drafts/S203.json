@@ -1,0 +1,147 @@
+{
+  "id": "S203",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-12T22:00:00+01:00",
+  "credit": "parkenharbor",
+  "category": "streamer",
+  "media": "media/edits/S203.mp4",
+  "media_x": "media/edits/S203_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-12_S203.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-12_S203_x.mp4",
+  "hook": "Lucia's reaction to a phone scammer in GTA 6",
+  "captions": {
+    "x": "parkenharbor couldn't stop laughing when Lucia destroyed a phone scammer in GTA 6 😂\n\n🎥 parkenharbor on Twitch",
+    "tiktok": "parkenharbor couldn't stop laughing when Lucia destroyed a phone scammer in GTA 6 😂 🎥 parkenharbor on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "parkenharbor couldn't stop laughing when Lucia destroyed a phone scammer in GTA 6 😂 🎥 parkenharbor on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "parkenharbor couldn't stop laughing when Lucia destroyed a phone scammer in GTA 6 😂\n\n🎥 parkenharbor on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Lucia Scams The Phone Scammer in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Lucia takes a phone call from an automated scammer and ruthlessly insults him until he hangs up while parkenharbor cracks up.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 13.5,
+        "end": 15.5,
+        "text": "Oh okay, so you're the a*****e"
+      },
+      {
+        "start": 15.5,
+        "end": 17.5,
+        "text": "that's gotta use a computer"
+      },
+      {
+        "start": 17.5,
+        "end": 18.5,
+        "text": "to scam people."
+      },
+      {
+        "start": 21.8,
+        "end": 23.5,
+        "text": "Then go outside and scam people"
+      },
+      {
+        "start": 23.5,
+        "end": 25.5,
+        "text": "to their faces like a human being."
+      },
+      {
+        "start": 26.8,
+        "end": 29,
+        "text": "You're just giving life advice now."
+      },
+      {
+        "start": 29.8,
+        "end": 31.8,
+        "text": "Man, shut the f*** up"
+      },
+      {
+        "start": 31.8,
+        "end": 33.5,
+        "text": "about your anxiety, we all got anxiety b***h!"
+      },
+      {
+        "start": 33.8,
+        "end": 35.5,
+        "text": "You don't see me f***ing"
+      },
+      {
+        "start": 35.5,
+        "end": 37,
+        "text": "using a robot to rob old people."
+      },
+      {
+        "start": 37,
+        "end": 38.5,
+        "text": "Put the robot back on!"
+      },
+      {
+        "start": 38.5,
+        "end": 40.8,
+        "text": "Put the robot back on, I wasn't done with her."
+      },
+      {
+        "start": 41,
+        "end": 42.5,
+        "text": "Hello? Hello?"
+      },
+      {
+        "start": 43.5,
+        "end": 45.8,
+        "text": "Huh, couldn't even take a little feedback."
+      },
+      {
+        "start": 45.8,
+        "end": 47,
+        "text": "That's crazy."
+      },
+      {
+        "start": 47,
+        "end": 48.2,
+        "text": "So how'd that go?"
+      },
+      {
+        "start": 48.2,
+        "end": 49.8,
+        "text": "Nah, it was pretty good."
+      },
+      {
+        "start": 49.8,
+        "end": 51.5,
+        "text": "Think I made him cry."
+      }
+    ],
+    "file": "media/raw/tw_TolerantFriendlyPorcupineNotLikeThis-_viscvkCpy22qMK9.mp4",
+    "start": 13.2,
+    "end": 52.3,
+    "credit": "twitch.tv/parkenharbor",
+    "caption": "Lucia vs phone scammer",
+    "url": "https://www.twitch.tv/parkenharbor/clip/TolerantFriendlyPorcupineNotLikeThis-_viscvkCpy22qMK9",
+    "twitch": "parkenharbor",
+    "views": 359,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.51,
+        "w": 0.22,
+        "x": 0.77,
+        "y": 0.14
+      }
+    }
+  },
+  "notes": "quality 8/10. Lucia takes a phone call from an automated scammer and ruthlessly insults him until he hangs up while parkenharbor cracks up. Source: https://www.twitch.tv/parkenharbor/clip/TolerantFriendlyPorcupineNotLikeThis-_viscvkCpy22qMK9 (359 views). Change the on-screen hook with: hook S203: NEW TEXT"
+}

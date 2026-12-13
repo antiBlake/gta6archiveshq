@@ -1,0 +1,72 @@
+{
+  "id": "S205",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-13T09:00:00+01:00",
+  "credit": "vei",
+  "category": "streamer",
+  "media": "media/edits/S205.mp4",
+  "media_x": "media/edits/S205_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-13_S205.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-13_S205_x.mp4",
+  "hook": "Testing GTA 6 fire hydrant physics the hard way",
+  "captions": {
+    "x": "Vei decided to test the fire hydrant physics in GTA 6 🌊\n\n🎥 vei on Twitch",
+    "tiktok": "Vei decided to test the fire hydrant physics in GTA 6 🌊 🎥 vei on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Vei decided to test the fire hydrant physics in GTA 6 🌊 🎥 vei on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Vei decided to test the fire hydrant physics in GTA 6 🌊\n\n🎥 vei on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 Fire Hydrant Physics Test",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Vei gets out of her car to test if standing on a broken fire hydrant will launch her character, and the water pressure immediately blasts her into the air.",
+    "model": "gemini-3.7-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 4.5,
+        "end": 6.4,
+        "text": "What happens if I stand in it?"
+      },
+      {
+        "start": 6.4,
+        "end": 8.3,
+        "text": "Is it gonna like shoot me up?"
+      },
+      {
+        "start": 14.6,
+        "end": 16.8,
+        "text": "I didn't think that would work!"
+      }
+    ],
+    "file": "media/raw/tw_EnchantingBashfulSandpiperThisIsSparta-3jbnJZSRETvhBc0I.mp4",
+    "start": 3.7,
+    "end": 18,
+    "credit": "twitch.tv/vei",
+    "caption": "GTA 6 hydrant physics",
+    "url": "https://www.twitch.tv/vei/clip/EnchantingBashfulSandpiperThisIsSparta-3jbnJZSRETvhBc0I",
+    "twitch": "vei",
+    "views": 971,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.48,
+        "w": 0.23,
+        "x": 0.77,
+        "y": 0.52
+      }
+    }
+  },
+  "notes": "quality 8/10. Vei gets out of her car to test if standing on a broken fire hydrant will launch her character, and the water pressure immediately blasts her into the air. Source: https://www.twitch.tv/vei/clip/EnchantingBashfulSandpiperThisIsSparta-3jbnJZSRETvhBc0I (971 views). Change the on-screen hook with: hook S205: NEW TEXT"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "S207",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-13T13:00:00+01:00",
+  "credit": "Max_Fewtrell",
+  "category": "streamer",
+  "media": "media/edits/S207.mp4",
+  "media_x": "media/edits/S207_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-13_S207.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-13_S207_x.mp4",
+  "hook": "Max Fewtrell found out how GTA 6 crash physics work",
+  "captions": {
+    "x": "Max_Fewtrell took highway driving a bit too seriously in GTA 6 🚗\n\n🎥 Max_Fewtrell on Twitch",
+    "tiktok": "Max_Fewtrell took highway driving a bit too seriously in GTA 6 🚗 🎥 Max_Fewtrell on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Max_Fewtrell took highway driving a bit too seriously in GTA 6 🚗 🎥 Max_Fewtrell on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Max_Fewtrell took highway driving a bit too seriously in GTA 6 🚗\n\n🎥 Max_Fewtrell on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Insane Highway Crash Physics in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Max_Fewtrell speeds down the highway before clipping a concrete barrier and launching high into the air, causing a massive rollover crash.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [],
+    "file": "media/raw/tw_TalentedHeartlessHerbsOptimizePrime-H6KeAc8lw3Bf2lGx.mp4",
+    "start": 27.7,
+    "end": 51.8,
+    "credit": "twitch.tv/max_fewtrell",
+    "caption": "GTA 6 crash physics are wild",
+    "url": "https://www.twitch.tv/max_fewtrell/clip/TalentedHeartlessHerbsOptimizePrime-H6KeAc8lw3Bf2lGx",
+    "twitch": "max_fewtrell",
+    "views": 414,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.23,
+        "w": 0.24,
+        "x": 0.02,
+        "y": 0.03
+      }
+    }
+  },
+  "notes": "quality 8/10. Max_Fewtrell speeds down the highway before clipping a concrete barrier and launching high into the air, causing a massive rollover crash. Source: https://www.twitch.tv/max_fewtrell/clip/TalentedHeartlessHerbsOptimizePrime-H6KeAc8lw3Bf2lGx (414 views). Change the on-screen hook with: hook S207: NEW TEXT"
+}

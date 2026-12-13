@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T10:29:49.488Z",
-  "posts": 236,
+  "updated": "2026-12-13T08:28:09.766Z",
+  "posts": 237,
   "platforms": {
     "tiktok": {
       "median_engagement": 2,
@@ -11,8 +11,8 @@
       "posts": 126
     },
     "youtube": {
-      "median_engagement": 14,
-      "posts": 36
+      "median_engagement": 13,
+      "posts": 37
     }
   },
   "streamer": {
@@ -58,11 +58,11 @@
     },
     "MissMikkaa": {
       "n": 6,
-      "score": 1.52
+      "score": 1.62
     },
     "DarkViperAU": {
       "n": 3,
-      "score": 0.71
+      "score": 0.73
     },
     "Dahlia": {
       "n": 4,
@@ -162,7 +162,7 @@
     },
     "HutchMF": {
       "n": 3,
-      "score": 1.18
+      "score": 1.23
     },
     "HasanAbi": {
       "n": 3,
@@ -182,7 +182,7 @@
     },
     "Maximilian_DOOD": {
       "n": 6,
-      "score": 1.52
+      "score": 1.62
     },
     "SypherPK": {
       "n": 3,
@@ -251,8 +251,8 @@
   },
   "source": {
     "creator": {
-      "n": 12,
-      "score": 72.2
+      "n": 13,
+      "score": 1
     },
     "compilation": {
       "n": 2,
@@ -277,22 +277,22 @@
       "score": 5.58
     },
     "statement": {
-      "n": 174,
+      "n": 175,
       "score": 0.02
     },
     "setup-payoff": {
       "n": 7,
-      "score": 96.8
+      "score": 104.22
     },
     "tip": {
       "n": 22,
-      "score": 43.55
+      "score": 47.71
     }
   },
   "length": {
     "≤20s": {
-      "n": 117,
-      "score": 0.09
+      "n": 118,
+      "score": 0.17
     },
     "21-35s": {
       "n": 70,
@@ -326,7 +326,7 @@
     },
     "9": {
       "n": 19,
-      "score": 1.19
+      "score": 1.27
     },
     "10": {
       "n": 16,
@@ -357,8 +357,8 @@
       "score": 1
     },
     "17": {
-      "n": 15,
-      "score": 8.5
+      "n": 16,
+      "score": 8.58
     },
     "18": {
       "n": 12,
@@ -396,19 +396,19 @@
       "hook": "Don't waste money on car upgrades in GTA 6 yet",
       "platform": "youtube",
       "views": 8529,
-      "score": 752.1
+      "score": 809.9
+    },
+    {
+      "hook": "GTA 6 horses have the exact same physics as RDR2",
+      "platform": "youtube",
+      "views": 6265,
+      "score": 778.8
     },
     {
       "hook": "This GTA 6 mission failure is a classic reference",
       "platform": "tiktok",
       "views": 677,
       "score": 728.5
-    },
-    {
-      "hook": "GTA 6 horses have the exact same physics as RDR2",
-      "platform": "youtube",
-      "views": 6248,
-      "score": 722
     },
     {
       "hook": "Lucia really hates robocallers in GTA 6",

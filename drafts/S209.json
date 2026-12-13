@@ -1,0 +1,132 @@
+{
+  "id": "S209",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-13T19:00:00+01:00",
+  "credit": "Maximilian_DOOD",
+  "category": "streamer",
+  "media": "media/edits/S209.mp4",
+  "media_x": "media/edits/S209_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-13_S209.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-13_S209_x.mp4",
+  "hook": "Maximilian Dood tried the oldest distraction trick in GTA 6",
+  "captions": {
+    "x": "Maximilian_DOOD spells his way out of trouble during this GTA 6 distraction gone wrong. 😂\n\n🎥 Maximilian_DOOD on Twitch",
+    "tiktok": "Maximilian_DOOD spells his way out of trouble during this GTA 6 distraction gone wrong. 😂 🎥 Maximilian_DOOD on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Maximilian_DOOD spells his way out of trouble during this GTA 6 distraction gone wrong. 😂 🎥 Maximilian_DOOD on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Maximilian_DOOD spells his way out of trouble during this GTA 6 distraction gone wrong. 😂\n\n🎥 Maximilian_DOOD on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Maximilian_DOOD Distraction Trick in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Maximilian_DOOD creates a distraction by slowly spelling out a fake name to steal keys, sparking a chaotic escape down the stairs.",
+    "model": "gemini-3.7-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5.5,
+        "end": 7.5,
+        "text": "It's not actually for me,"
+      },
+      {
+        "start": 7.5,
+        "end": 9,
+        "text": "it's for my nephew."
+      },
+      {
+        "start": 9,
+        "end": 11.5,
+        "text": "Theo... uh, Theodopulous."
+      },
+      {
+        "start": 12,
+        "end": 14,
+        "text": "That's his name?"
+      },
+      {
+        "start": 14,
+        "end": 16.5,
+        "text": "Theo Theodopulous?"
+      },
+      {
+        "start": 16.5,
+        "end": 18,
+        "text": "Okay."
+      },
+      {
+        "start": 18,
+        "end": 20,
+        "text": "Aight, I will make it out to him."
+      },
+      {
+        "start": 20,
+        "end": 22,
+        "text": "But how you spell that?"
+      },
+      {
+        "start": 22,
+        "end": 24.5,
+        "text": "It's uh... T-H..."
+      },
+      {
+        "start": 25,
+        "end": 26.5,
+        "text": "E-O..."
+      },
+      {
+        "start": 29.5,
+        "end": 31.5,
+        "text": "Where the f*** you running to, b****?"
+      },
+      {
+        "start": 31.5,
+        "end": 33,
+        "text": "Yo, bro just took off with my s***!"
+      },
+      {
+        "start": 33,
+        "end": 35.5,
+        "text": "The slow... the slow f***ing..."
+      },
+      {
+        "start": 36.5,
+        "end": 38.5,
+        "text": "Oh s***! Oh god damn!"
+      },
+      {
+        "start": 38.5,
+        "end": 40.5,
+        "text": "Get this guy the f*** off me!"
+      }
+    ],
+    "file": "media/raw/tw_SquareSpunkyLlamaTheRinger-CRO107CjbMO9y5NY.mp4",
+    "start": 5.2,
+    "end": 41,
+    "credit": "twitch.tv/maximilian_dood",
+    "caption": "Distraction level 100",
+    "url": "https://www.twitch.tv/maximilian_dood/clip/SquareSpunkyLlamaTheRinger-CRO107CjbMO9y5NY",
+    "twitch": "maximilian_dood",
+    "views": 426,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.24,
+        "w": 0.24,
+        "x": 0.015,
+        "y": 0.74
+      }
+    }
+  },
+  "notes": "quality 8/10. Maximilian_DOOD creates a distraction by slowly spelling out a fake name to steal keys, sparking a chaotic escape down the stairs. Source: https://www.twitch.tv/maximilian_dood/clip/SquareSpunkyLlamaTheRinger-CRO107CjbMO9y5NY (426 views). Change the on-screen hook with: hook S209: NEW TEXT"
+}

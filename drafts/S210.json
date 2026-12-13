@@ -1,0 +1,87 @@
+{
+  "id": "S210",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-14T08:00:00+01:00",
+  "credit": "AdrianaChechik_",
+  "category": "streamer",
+  "media": "media/edits/S210.mp4",
+  "media_x": "media/edits/S210_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-13_S210.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-13_S210_x.mp4",
+  "hook": "Jason really couldn't resist the GTA 6 flamingo pond",
+  "captions": {
+    "x": "Jason decided the flamingo enclosure was the perfect spot for a quick dip. 🦩\n\n🎥 AdrianaChechik_ on Twitch",
+    "tiktok": "Jason decided the flamingo enclosure was the perfect spot for a quick dip. 🦩 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Jason decided the flamingo enclosure was the perfect spot for a quick dip. 🦩 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Jason decided the flamingo enclosure was the perfect spot for a quick dip. 🦩\n\n🎥 AdrianaChechik_ on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Jason jumps in flamingo pond in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "While Lucia is talking on the phone near a zoo exhibit in GTA 6, Jason suddenly vaults over the rail into the flamingo pond, startling streamer AdrianaChechik_.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 15,
+        "end": 17,
+        "text": "That's amazing."
+      },
+      {
+        "start": 17,
+        "end": 19.5,
+        "text": "I mean freaking cute, Lucia."
+      },
+      {
+        "start": 19.5,
+        "end": 23,
+        "text": "And you did this from selling that Solerica sh*t?"
+      },
+      {
+        "start": 23,
+        "end": 25,
+        "text": "Yes! It's so great, I'm so happy."
+      },
+      {
+        "start": 25,
+        "end": 27.5,
+        "text": "Jason! What the f***!"
+      },
+      {
+        "start": 27.5,
+        "end": 29.5,
+        "text": "Get the f*** out of there!"
+      }
+    ],
+    "file": "media/raw/tw_FunEncouragingIcecreamSuperVinlin-OqcyfjIkuMF0IAI3.mp4",
+    "start": 14.7,
+    "end": 30,
+    "credit": "twitch.tv/adrianachechik_",
+    "caption": "Jason what are you doing",
+    "url": "https://www.twitch.tv/adrianachechik_/clip/FunEncouragingIcecreamSuperVinlin-OqcyfjIkuMF0IAI3",
+    "twitch": "adrianachechik_",
+    "views": 764,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.36,
+        "w": 0.27,
+        "x": 0,
+        "y": 0.44
+      }
+    }
+  },
+  "notes": "quality 8/10. While Lucia is talking on the phone near a zoo exhibit in GTA 6, Jason suddenly vaults over the rail into the flamingo pond, startling streamer AdrianaChechik_. Source: https://www.twitch.tv/adrianachechik_/clip/FunEncouragingIcecreamSuperVinlin-OqcyfjIkuMF0IAI3 (764 views). Change the on-screen hook with: hook S210: NEW TEXT"
+}

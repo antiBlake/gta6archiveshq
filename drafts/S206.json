@@ -1,0 +1,97 @@
+{
+  "id": "S206",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-13T11:00:00+01:00",
+  "credit": "vei",
+  "category": "streamer",
+  "media": "media/edits/S206.mp4",
+  "media_x": "media/edits/S206_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-13_S206.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-13_S206_x.mp4",
+  "hook": "When GTA 6 street racers refuse to let you pass",
+  "captions": {
+    "x": "The NPC drivers in GTA 6 have zero chill when you try to win 💀\n\n🎥 vei on Twitch",
+    "tiktok": "The NPC drivers in GTA 6 have zero chill when you try to win 💀 🎥 vei on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "The NPC drivers in GTA 6 have zero chill when you try to win 💀 🎥 vei on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "The NPC drivers in GTA 6 have zero chill when you try to win 💀\n\n🎥 vei on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 street race aggressive AI crash",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Vei is leading a street race in GTA 6 until an aggressive rival driver pins her car against the curb and rams her into a wall.",
+    "model": "gemini-3.7-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 13,
+        "end": 14.5,
+        "text": "Ricky: No more games!"
+      },
+      {
+        "start": 13.8,
+        "end": 15.3,
+        "text": "Oh, I'm f***ing first!"
+      },
+      {
+        "start": 18,
+        "end": 20.5,
+        "text": "No! No! No!"
+      },
+      {
+        "start": 21,
+        "end": 23,
+        "text": "You've got to turn, bro!"
+      },
+      {
+        "start": 23,
+        "end": 24.5,
+        "text": "You've got to turn!"
+      },
+      {
+        "start": 25.5,
+        "end": 26.5,
+        "text": "Jason: Don't sweat it."
+      },
+      {
+        "start": 26.5,
+        "end": 28.5,
+        "text": "You f***ing idiot!"
+      },
+      {
+        "start": 28.5,
+        "end": 29.8,
+        "text": "Ricky: Nice driving!"
+      }
+    ],
+    "file": "media/raw/tw_AltruisticAthleticTurnipTinyFace-CjgIBaNJev16EAwq.mp4",
+    "start": 12.7,
+    "end": 30.6,
+    "credit": "twitch.tv/vei",
+    "caption": "Street racing in GTA 6 is brutal",
+    "url": "https://www.twitch.tv/vei/clip/AltruisticAthleticTurnipTinyFace-CjgIBaNJev16EAwq",
+    "twitch": "vei",
+    "views": 770,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.44,
+        "w": 0.22,
+        "x": 0.77,
+        "y": 0.55
+      }
+    }
+  },
+  "notes": "quality 8/10. Vei is leading a street race in GTA 6 until an aggressive rival driver pins her car against the curb and rams her into a wall. Source: https://www.twitch.tv/vei/clip/AltruisticAthleticTurnipTinyFace-CjgIBaNJev16EAwq (770 views). Change the on-screen hook with: hook S206: NEW TEXT"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "S217",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-15T09:00:00+01:00",
+  "credit": "Dahlia",
+  "category": "streamer",
+  "media": "media/edits/S217.mp4",
+  "media_x": "media/edits/S217_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-14_S217.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-14_S217_x.mp4",
+  "hook": "These GTA 6 cops take minor accidents way too personally",
+  "captions": {
+    "x": "Dahlia learned the hard way that bumping into cops in GTA 6 has immediate consequences 💀\n\n🎥 Dahlia on Twitch",
+    "tiktok": "Dahlia learned the hard way that bumping into cops in GTA 6 has immediate consequences 💀 🎥 Dahlia on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Dahlia learned the hard way that bumping into cops in GTA 6 has immediate consequences 💀 🎥 Dahlia on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Dahlia learned the hard way that bumping into cops in GTA 6 has immediate consequences 💀\n\n🎥 Dahlia on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 Police NPC Reaction to Scooter Crash",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "While riding an electric scooter through the city, Dahlia crashes into a police cruiser and gets kicked in the back by an angry cop before sprinting away.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3.8,
+        "end": 5.5,
+        "text": "Just walk around with friends"
+      },
+      {
+        "start": 5.5,
+        "end": 6.8,
+        "text": "really nice..."
+      },
+      {
+        "start": 8.5,
+        "end": 10.5,
+        "text": "No, no, don't arrest me!"
+      },
+      {
+        "start": 10.5,
+        "end": 11.8,
+        "text": "Ow!"
+      },
+      {
+        "start": 11.8,
+        "end": 14,
+        "text": "That's crazy! That is crazy!"
+      },
+      {
+        "start": 15.5,
+        "end": 17.5,
+        "text": "You saw me on a scooter!"
+      },
+      {
+        "start": 18.5,
+        "end": 20.5,
+        "text": "That's crazy behavior."
+      },
+      {
+        "start": 21,
+        "end": 22.5,
+        "text": "Come on, yeah."
+      },
+      {
+        "start": 22.8,
+        "end": 25.5,
+        "text": "That was literally police brutality there."
+      },
+      {
+        "start": 26,
+        "end": 27.5,
+        "text": "He kicked me in the back"
+      },
+      {
+        "start": 27.5,
+        "end": 29.5,
+        "text": "for bumping into his car with the scooter!"
+      }
+    ],
+    "file": "media/raw/tw_DaintyAgitatedDonutTwitchRaid-4aoGPvhAEbd2Et-X.mp4",
+    "start": 3.2,
+    "end": 30,
+    "credit": "twitch.tv/dahlia",
+    "caption": "GTA 6 police have zero chill",
+    "url": "https://www.twitch.tv/dahlia/clip/DaintyAgitatedDonutTwitchRaid-4aoGPvhAEbd2Et-X",
+    "twitch": "dahlia",
+    "views": 360,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.27,
+        "w": 0.18,
+        "x": 0.81,
+        "y": 0.54
+      }
+    }
+  },
+  "notes": "quality 8/10. While riding an electric scooter through the city, Dahlia crashes into a police cruiser and gets kicked in the back by an angry cop before sprinting away. Source: https://www.twitch.tv/dahlia/clip/DaintyAgitatedDonutTwitchRaid-4aoGPvhAEbd2Et-X (360 views). Change the on-screen hook with: hook S217: NEW TEXT"
+}

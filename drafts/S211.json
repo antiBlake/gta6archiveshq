@@ -1,0 +1,67 @@
+{
+  "id": "S211",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-14T12:00:00+01:00",
+  "credit": "vei",
+  "category": "streamer",
+  "media": "media/edits/S211.mp4",
+  "media_x": "media/edits/S211_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-14_S211.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-14_S211_x.mp4",
+  "hook": "Testing fire physics in GTA 6 went a bit too far",
+  "captions": {
+    "x": "Vei tested out the fire physics in GTA 6 and barely survived. 🏊\n\n🎥 vei on Twitch",
+    "tiktok": "Vei tested out the fire physics in GTA 6 and barely survived. 🏊 🎥 vei on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Vei tested out the fire physics in GTA 6 and barely survived. 🏊 🎥 vei on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Vei tested out the fire physics in GTA 6 and barely survived. 🏊\n\n🎥 vei on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 Fire Physics Test Reaction",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.88,
+    "reasons": [],
+    "what": "Vei accidentally sets her character on fire after stepping into a fire pit and dashes into the water just in time to extinguish it.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 15.8,
+        "end": 16.9,
+        "text": "Close one."
+      },
+      {
+        "start": 16.9,
+        "end": 18,
+        "text": "Plus one?"
+      }
+    ],
+    "file": "media/raw/tw_NastyHomelyPoultryTF2John-RcnHwat6tCjCoJ-S.mp4",
+    "start": 0,
+    "end": 18,
+    "credit": "twitch.tv/vei",
+    "caption": "Testing GTA 6 fire physics",
+    "url": "https://www.twitch.tv/vei/clip/NastyHomelyPoultryTF2John-RcnHwat6tCjCoJ-S",
+    "twitch": "vei",
+    "views": 561,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.45,
+        "w": 0.23,
+        "x": 0,
+        "y": 0.55
+      }
+    }
+  },
+  "notes": "quality 7/10. Vei accidentally sets her character on fire after stepping into a fire pit and dashes into the water just in time to extinguish it. Source: https://www.twitch.tv/vei/clip/NastyHomelyPoultryTF2John-RcnHwat6tCjCoJ-S (561 views). Change the on-screen hook with: hook S211: NEW TEXT"
+}

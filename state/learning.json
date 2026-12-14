@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T08:28:09.766Z",
-  "posts": 237,
+  "updated": "2026-12-14T08:57:35.274Z",
+  "posts": 238,
   "platforms": {
     "tiktok": {
       "median_engagement": 2,
@@ -12,7 +12,7 @@
     },
     "youtube": {
       "median_engagement": 13,
-      "posts": 37
+      "posts": 38
     }
   },
   "streamer": {
@@ -102,7 +102,7 @@
     },
     "sashagrey": {
       "n": 5,
-      "score": 0.38
+      "score": 0.47
     },
     "AdrianaChechik_": {
       "n": 2,
@@ -254,6 +254,10 @@
       "n": 13,
       "score": 1
     },
+    "comparison": {
+      "n": 1,
+      "score": 0.77
+    },
     "compilation": {
       "n": 2,
       "score": 1
@@ -277,7 +281,7 @@
       "score": 5.58
     },
     "statement": {
-      "n": 175,
+      "n": 176,
       "score": 0.02
     },
     "setup-payoff": {
@@ -286,12 +290,12 @@
     },
     "tip": {
       "n": 22,
-      "score": 47.71
+      "score": 50.82
     }
   },
   "length": {
     "≤20s": {
-      "n": 118,
+      "n": 119,
       "score": 0.17
     },
     "21-35s": {
@@ -357,8 +361,8 @@
       "score": 1
     },
     "17": {
-      "n": 16,
-      "score": 8.58
+      "n": 17,
+      "score": 0.48
     },
     "18": {
       "n": 12,
@@ -395,14 +399,14 @@
     {
       "hook": "Don't waste money on car upgrades in GTA 6 yet",
       "platform": "youtube",
-      "views": 8529,
-      "score": 809.9
+      "views": 8531,
+      "score": 810.1
     },
     {
       "hook": "GTA 6 horses have the exact same physics as RDR2",
       "platform": "youtube",
-      "views": 6265,
-      "score": 778.8
+      "views": 6289,
+      "score": 780.7
     },
     {
       "hook": "This GTA 6 mission failure is a classic reference",

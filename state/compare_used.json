@@ -30,7 +30,8 @@
    "Car door in tight space",
    "NPC dropping an item",
    "Sand burnout deformation"
-  ]
+  ],
+  "bad": true
  },
  "xrMJEamkr70": {
   "uses": 0,
@@ -53,11 +54,16 @@
  },
  "vYRKqXzEZXM": {
   "uses": 0,
-  "features": []
+  "features": [],
+  "bad": true
  },
  "GLZP4bhvBrs": {
   "uses": 0,
   "features": [],
   "bad": true
+ },
+ "sJ8KmQi2wN8": {
+  "uses": 0,
+  "features": []
  }
 }

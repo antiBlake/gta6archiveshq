@@ -1,0 +1,112 @@
+{
+  "id": "S215",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-14T22:00:00+01:00",
+  "credit": "T10Nat",
+  "category": "streamer",
+  "media": "media/edits/S215.mp4",
+  "media_x": "media/edits/S215_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-14_S215.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-14_S215_x.mp4",
+  "hook": "T10Nat tried playing GTA 6 with her feet",
+  "captions": {
+    "x": "T10Nat takes gym workouts in GTA 6 to a whole new level using foot controls! 🎮\n\n🎥 T10Nat on Twitch",
+    "tiktok": "T10Nat takes gym workouts in GTA 6 to a whole new level using foot controls! 🎮 🎥 T10Nat on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "T10Nat takes gym workouts in GTA 6 to a whole new level using foot controls! 🎮 🎥 T10Nat on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "T10Nat takes gym workouts in GTA 6 to a whole new level using foot controls! 🎮\n\n🎥 T10Nat on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "T10Nat plays GTA 6 gym minigame with her feet",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "Streamer T10Nat plays the GTA 6 gym minigame using her feet to operate the controller.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 35,
+        "end": 37,
+        "text": "Wait, can I do this"
+      },
+      {
+        "start": 37.1,
+        "end": 39.5,
+        "text": "how would I hold the controller though?"
+      },
+      {
+        "start": 40,
+        "end": 42,
+        "text": "Okay, let's hit it. You ready?"
+      },
+      {
+        "start": 42.1,
+        "end": 43.8,
+        "text": "Hey, put legs down."
+      },
+      {
+        "start": 44,
+        "end": 45.2,
+        "text": "Let's get after it."
+      },
+      {
+        "start": 45.3,
+        "end": 47,
+        "text": "Looking good! Oh, yeah."
+      },
+      {
+        "start": 47.1,
+        "end": 49.5,
+        "text": "How else am I meant to hold the controller?"
+      },
+      {
+        "start": 50,
+        "end": 53,
+        "text": "I think a lot of girls hold the controllers"
+      },
+      {
+        "start": 53.1,
+        "end": 56,
+        "text": "up near their chest,"
+      },
+      {
+        "start": 56.1,
+        "end": 58,
+        "text": "or lean forward for their pelvis."
+      },
+      {
+        "start": 58.1,
+        "end": 60,
+        "text": "I don't even know how to hold this."
+      }
+    ],
+    "file": "media/raw/tw_GlutenFreeBreakableTapirBCWarrior-SZ2dvCbVuASl9vMb.mp4",
+    "start": 34.7,
+    "end": 60,
+    "credit": "twitch.tv/t10nat",
+    "caption": "GTA 6 foot controller workout",
+    "url": "https://www.twitch.tv/t10nat/clip/GlutenFreeBreakableTapirBCWarrior-SZ2dvCbVuASl9vMb",
+    "twitch": "t10nat",
+    "views": 449,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.45,
+        "w": 0.23,
+        "x": 0.77,
+        "y": 0.55
+      }
+    }
+  },
+  "notes": "quality 7/10. Streamer T10Nat plays the GTA 6 gym minigame using her feet to operate the controller. Source: https://www.twitch.tv/t10nat/clip/GlutenFreeBreakableTapirBCWarrior-SZ2dvCbVuASl9vMb (449 views). Change the on-screen hook with: hook S215: NEW TEXT"
+}

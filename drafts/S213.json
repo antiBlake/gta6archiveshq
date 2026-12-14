@@ -1,0 +1,81 @@
+{
+  "id": "S213",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-14T17:00:00+01:00",
+  "credit": "fuslie",
+  "category": "streamer",
+  "media": "media/edits/S213.mp4",
+  "media_x": "media/edits/S213_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-14_S213.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-14_S213_x.mp4",
+  "hook": "Fuslie trying to survive her first GTA 6 shootout",
+  "captions": {
+    "x": "Fuslie's GTA 6 escape plan did not go as expected 💀\n\n🎥 fuslie on Twitch",
+    "tiktok": "Fuslie's GTA 6 escape plan did not go as expected 💀 🎥 fuslie on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Fuslie's GTA 6 escape plan did not go as expected 💀 🎥 fuslie on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Fuslie's GTA 6 escape plan did not go as expected 💀\n\n🎥 fuslie on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Fuslie panics during police shootout in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Streamer fuslie frantically runs away from the police as Lucia in GTA 6, panicking while trying to escape.",
+    "model": "gemini-3.5-flash-lite",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3.2,
+        "end": 3.9,
+        "text": "We're moving!"
+      },
+      {
+        "start": 6.8,
+        "end": 7.8,
+        "text": "Okay, I'm out of here."
+      },
+      {
+        "start": 21,
+        "end": 22.8,
+        "text": "Go! Run, run, run!"
+      },
+      {
+        "start": 23.5,
+        "end": 25.8,
+        "text": "Lu, c'mon! We're almost there."
+      },
+      {
+        "start": 38.6,
+        "end": 39.8,
+        "text": "What's the heal button?"
+      },
+      {
+        "start": 39.8,
+        "end": 42.5,
+        "text": "What is the heal button? I think I need"
+      }
+    ],
+    "file": "media/raw/tw_ExquisiteHardPepperPartyTime-Sz1ENIHGYz3Md-XE.mp4",
+    "start": 2.9,
+    "end": 35.8,
+    "credit": "twitch.tv/fuslie",
+    "caption": "What is the heal button?!",
+    "url": "https://www.twitch.tv/fuslie/clip/ExquisiteHardPepperPartyTime-Sz1ENIHGYz3Md-XE",
+    "twitch": "fuslie",
+    "views": 491,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. Streamer fuslie frantically runs away from the police as Lucia in GTA 6, panicking while trying to escape. Source: https://www.twitch.tv/fuslie/clip/ExquisiteHardPepperPartyTime-Sz1ENIHGYz3Md-XE (491 views). Change the on-screen hook with: hook S213: NEW TEXT"
+}

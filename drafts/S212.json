@@ -1,0 +1,107 @@
+{
+  "id": "S212",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-14T14:00:00+01:00",
+  "credit": "vei",
+  "category": "streamer",
+  "media": "media/edits/S212.mp4",
+  "media_x": "media/edits/S212_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-14_S212.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-14_S212_x.mp4",
+  "hook": "Vei discovers GTA 6 trailer physics the hard way",
+  "captions": {
+    "x": "vei found out that sitting on a moving boat trailer is a bad idea in GTA 6 💀\n\n🎥 vei on Twitch",
+    "tiktok": "vei found out that sitting on a moving boat trailer is a bad idea in GTA 6 💀 🎥 vei on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "vei found out that sitting on a moving boat trailer is a bad idea in GTA 6 💀 🎥 vei on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "vei found out that sitting on a moving boat trailer is a bad idea in GTA 6 💀\n\n🎥 vei on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 boat trailer physics fail with vei",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Lucia tries to ride on a boat trailer while Jason drives, but she eventually falls off and gets run over, leading to a wasted screen.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 17.2,
+        "end": 18.5,
+        "text": "Jason!"
+      },
+      {
+        "start": 21.8,
+        "end": 23.5,
+        "text": "Dude, he can keep up"
+      },
+      {
+        "start": 23.5,
+        "end": 25,
+        "text": "with the car."
+      },
+      {
+        "start": 29.5,
+        "end": 31.5,
+        "text": "Ah! Oh! Oh!"
+      },
+      {
+        "start": 32.5,
+        "end": 34,
+        "text": "My a**!"
+      },
+      {
+        "start": 34,
+        "end": 35.5,
+        "text": "My a**!"
+      },
+      {
+        "start": 36,
+        "end": 37.5,
+        "text": "Ah!"
+      },
+      {
+        "start": 40,
+        "end": 42,
+        "text": "Oh! Oh!"
+      },
+      {
+        "start": 46.5,
+        "end": 48.5,
+        "text": "Yo, that's f***ed up."
+      },
+      {
+        "start": 49,
+        "end": 50,
+        "text": "Ouch."
+      }
+    ],
+    "file": "media/raw/tw_JollyYummyOryxPupper-xq7cgBaXqkA76Gy6.mp4",
+    "start": 16.7,
+    "end": 50.8,
+    "credit": "twitch.tv/vei",
+    "caption": "Trailer physics are brutal",
+    "url": "https://www.twitch.tv/vei/clip/JollyYummyOryxPupper-xq7cgBaXqkA76Gy6",
+    "twitch": "vei",
+    "views": 356,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.42,
+        "w": 0.22,
+        "x": 0,
+        "y": 0.58
+      }
+    }
+  },
+  "notes": "quality 8/10. Lucia tries to ride on a boat trailer while Jason drives, but she eventually falls off and gets run over, leading to a wasted screen. Source: https://www.twitch.tv/vei/clip/JollyYummyOryxPupper-xq7cgBaXqkA76Gy6 (356 views). Change the on-screen hook with: hook S212: NEW TEXT"
+}

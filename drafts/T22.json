@@ -86,7 +86,14 @@
   "notes": "quality 8/10. Jason uses his teeth to open a bag of chips because he is holding a pack of beer in his other hand. From Arekkz Gaming: https://youtu.be/Qpb3yf2kEsU?t=109 (found by search). Change the on-screen hook with: hook T22: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UC-zjH-e5XBzMpy_VtwIGRxQ",
   "auto_approved": true,
-  "buffer": {},
+  "buffer": {
+    "youtube": {
+      "direct": true,
+      "videoId": "VAV5nr2hM_I",
+      "url": "https://www.youtube.com/shorts/VAV5nr2hM_I",
+      "dueAt": "2026-12-14T16:00:00.000Z"
+    }
+  },
   "x_status": "pending",
   "publish_platforms": [
     "tiktok",

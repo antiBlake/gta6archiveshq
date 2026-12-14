@@ -1,0 +1,117 @@
+{
+  "id": "S214",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-14T18:00:00+01:00",
+  "credit": "parkenharbor",
+  "category": "streamer",
+  "media": "media/edits/S214.mp4",
+  "media_x": "media/edits/S214_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-14_S214.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-14_S214_x.mp4",
+  "hook": "parkenharbor accidentally sinks her boat in GTA 6",
+  "captions": {
+    "x": "Parkenharbor recreated the Titanic scene in GTA 6 🚢\n\n🎥 parkenharbor on Twitch",
+    "tiktok": "Parkenharbor recreated the Titanic scene in GTA 6 🚢 🎥 parkenharbor on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Parkenharbor recreated the Titanic scene in GTA 6 🚢 🎥 parkenharbor on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Parkenharbor recreated the Titanic scene in GTA 6 🚢\n\n🎥 parkenharbor on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "parkenharbor sinks boat in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A streamer accidentally drives her boat completely underwater in GTA 6, causing it to sink like the Titanic while she laughs.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0.16,
+        "end": 1.48,
+        "text": "what just happened"
+      },
+      {
+        "start": 10.96,
+        "end": 13.06,
+        "text": "This boat is supposed to be like half underwater."
+      },
+      {
+        "start": 13.06,
+        "end": 14.16,
+        "text": "Is this normal?"
+      },
+      {
+        "start": 17.06,
+        "end": 18.5,
+        "text": "Wait, is this normal?"
+      },
+      {
+        "start": 25.12,
+        "end": 26.6,
+        "text": "Oh shit. Heads up."
+      },
+      {
+        "start": 26.6,
+        "end": 27.68,
+        "text": "They're turning around."
+      },
+      {
+        "start": 27.88,
+        "end": 29.24,
+        "text": "Aw fuck, they wanna fight."
+      },
+      {
+        "start": 29.56,
+        "end": 30.56,
+        "text": "Stay cool."
+      },
+      {
+        "start": 30.56,
+        "end": 31.36,
+        "text": "Take 'em out."
+      },
+      {
+        "start": 31.36,
+        "end": 31.96,
+        "text": "You got this."
+      },
+      {
+        "start": 34.62,
+        "end": 36.32,
+        "text": "Oh my god, it just drowned."
+      },
+      {
+        "start": 37.8,
+        "end": 39.1,
+        "text": "Good. Keep on 'em."
+      }
+    ],
+    "file": "media/raw/tw_CarelessCrunchyShrewYee-UjvWV2DH-kjWVm_D.mp4",
+    "start": 0,
+    "end": 44,
+    "credit": "twitch.tv/parkenharbor",
+    "caption": "Titanic boat moment",
+    "url": "https://www.twitch.tv/parkenharbor/clip/CarelessCrunchyShrewYee-UjvWV2DH-kjWVm_D",
+    "twitch": "parkenharbor",
+    "views": 517,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.4259,
+        "w": 0.1604,
+        "x": 0.8172,
+        "y": 0.1704
+      }
+    }
+  },
+  "notes": "quality 8/10. A streamer accidentally drives her boat completely underwater in GTA 6, causing it to sink like the Titanic while she laughs. Source: https://www.twitch.tv/parkenharbor/clip/CarelessCrunchyShrewYee-UjvWV2DH-kjWVm_D (517 views). Change the on-screen hook with: hook S214: NEW TEXT"
+}

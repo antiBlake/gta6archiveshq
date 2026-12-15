@@ -1,0 +1,66 @@
+{
+  "id": "S218",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-15T10:00:00+01:00",
+  "credit": "Dahlia",
+  "category": "streamer",
+  "media": "media/edits/S218.mp4",
+  "media_x": "media/edits/S218_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S218.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S218_x.mp4",
+  "hook": "Dahlia jamming to the radio before crashing in GTA 6",
+  "captions": {
+    "x": "Dahlia was having the time of her life jamming to the radio until a sudden crash sent her straight into the river 🌊\n\n🎥 Dahlia on Twitch",
+    "tiktok": "Dahlia was having the time of her life jamming to the radio until a sudden crash sent her straight into the river 🌊 🎥 Dahlia on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Dahlia was having the time of her life jamming to the radio until a sudden crash sent her straight into the river 🌊 🎥 Dahlia on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Dahlia was having the time of her life jamming to the radio until a sudden crash sent her straight into the river 🌊\n\n🎥 Dahlia on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 motorcycle crash into river funny moment",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Streamer Dahlia jams to the GTA 6 radio on a motorcycle before crashing into a bridge wall and falling into Pelican River.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 15.5,
+        "end": 17,
+        "text": "I can't help it, it was a banger."
+      },
+      {
+        "start": 17,
+        "end": 18.5,
+        "text": "Oh god!"
+      },
+      {
+        "start": 27,
+        "end": 29,
+        "text": "Short-lived party."
+      }
+    ],
+    "file": "media/raw/tw_ZanyArtisticDiscKappaWealth-qIlUeFOZF1oQbrww.mp4",
+    "start": 5.7,
+    "end": 29.8,
+    "credit": "twitch.tv/dahlia",
+    "caption": "Radio vibe check failed",
+    "url": "https://www.twitch.tv/dahlia/clip/ZanyArtisticDiscKappaWealth-qIlUeFOZF1oQbrww",
+    "twitch": "dahlia",
+    "views": 301,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 7/10. Streamer Dahlia jams to the GTA 6 radio on a motorcycle before crashing into a bridge wall and falling into Pelican River. Source: https://www.twitch.tv/dahlia/clip/ZanyArtisticDiscKappaWealth-qIlUeFOZF1oQbrww (301 views). Change the on-screen hook with: hook S218: NEW TEXT"
+}

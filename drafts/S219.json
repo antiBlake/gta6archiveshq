@@ -1,0 +1,77 @@
+{
+  "id": "S219",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-15T12:00:00+01:00",
+  "credit": "Dahlia",
+  "category": "streamer",
+  "media": "media/edits/S219.mp4",
+  "media_x": "media/edits/S219_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S219.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S219_x.mp4",
+  "hook": "Dahlia found the smoothest way to hitchhike in GTA 6",
+  "captions": {
+    "x": "Dahlia accidentally discovered the easiest way to catch a free ride in GTA 6 😂\n\n🎥 Dahlia on Twitch",
+    "tiktok": "Dahlia accidentally discovered the easiest way to catch a free ride in GTA 6 😂 🎥 Dahlia on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Dahlia accidentally discovered the easiest way to catch a free ride in GTA 6 😂 🎥 Dahlia on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Dahlia accidentally discovered the easiest way to catch a free ride in GTA 6 😂\n\n🎥 Dahlia on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 Motorcycle Crash Landing in Truck Bed",
+  "judge": {
+    "complete": true,
+    "quality": 9,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Dahlia crashes her motorcycle into the back of a pickup truck and perfectly lands inside the truck bed.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 21,
+        "end": 23.4,
+        "text": "Get off the car, dude! Come on!"
+      },
+      {
+        "start": 24.2,
+        "end": 26.8,
+        "text": "I said get the f*** down!"
+      },
+      {
+        "start": 29.8,
+        "end": 31.8,
+        "text": "What? That's crazy!"
+      },
+      {
+        "start": 32.5,
+        "end": 34,
+        "text": "Okay..."
+      }
+    ],
+    "file": "media/raw/tw_RealAveragePanSeemsGood-KpTY2LnokejsK3A8.mp4",
+    "start": 0,
+    "end": 34.8,
+    "credit": "twitch.tv/dahlia",
+    "caption": "Smoothest crash in GTA 6",
+    "url": "https://www.twitch.tv/dahlia/clip/RealAveragePanSeemsGood-KpTY2LnokejsK3A8",
+    "twitch": "dahlia",
+    "views": 316,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.43,
+        "w": 0.19,
+        "x": 0.8,
+        "y": 0.53
+      }
+    }
+  },
+  "notes": "quality 9/10. Dahlia crashes her motorcycle into the back of a pickup truck and perfectly lands inside the truck bed. Source: https://www.twitch.tv/dahlia/clip/RealAveragePanSeemsGood-KpTY2LnokejsK3A8 (316 views). Change the on-screen hook with: hook S219: NEW TEXT"
+}

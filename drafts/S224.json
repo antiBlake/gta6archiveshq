@@ -1,0 +1,72 @@
+{
+  "id": "S224",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-16T08:00:00+01:00",
+  "credit": "kyootbot",
+  "category": "streamer",
+  "media": "media/edits/S224.mp4",
+  "media_x": "media/edits/S224_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S224.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S224_x.mp4",
+  "hook": "Kyootbot forgot what game she was playing in GTA 6",
+  "captions": {
+    "x": "Kyootbot needed health potions after getting ambushed in GTA 6. 💊\n\n🎥 kyootbot on Twitch",
+    "tiktok": "Kyootbot needed health potions after getting ambushed in GTA 6. 💊 🎥 kyootbot on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Kyootbot needed health potions after getting ambushed in GTA 6. 💊 🎥 kyootbot on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Kyootbot needed health potions after getting ambushed in GTA 6. 💊\n\n🎥 kyootbot on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Kyootbot asking for health potions in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 6,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "Kyootbot gets shot down in GTA 6 after begging an enemy to chill and complains that she needs health potions.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1.8,
+        "end": 3.5,
+        "text": "Chill chill chill."
+      },
+      {
+        "start": 3.8,
+        "end": 4.9,
+        "text": "No!"
+      },
+      {
+        "start": 6.5,
+        "end": 9.2,
+        "text": "I need more health potions."
+      }
+    ],
+    "file": "media/raw/tw_PlausibleHappyTapirThunBeast-sqXQtNXy7KaTqhyF.mp4",
+    "start": 0,
+    "end": 10.8,
+    "credit": "twitch.tv/kyootbot",
+    "caption": "She asked for health potions",
+    "url": "https://www.twitch.tv/kyootbot/clip/PlausibleHappyTapirThunBeast-sqXQtNXy7KaTqhyF",
+    "twitch": "kyootbot",
+    "views": 611,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.52,
+        "w": 0.3,
+        "x": 0.7,
+        "y": 0.48
+      }
+    }
+  },
+  "notes": "quality 6/10. Kyootbot gets shot down in GTA 6 after begging an enemy to chill and complains that she needs health potions. Source: https://www.twitch.tv/kyootbot/clip/PlausibleHappyTapirThunBeast-sqXQtNXy7KaTqhyF (611 views). Change the on-screen hook with: hook S224: NEW TEXT"
+}

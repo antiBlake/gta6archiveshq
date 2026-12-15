@@ -1,0 +1,72 @@
+{
+  "id": "S223",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-15T21:00:00+01:00",
+  "credit": "Samwitch",
+  "category": "streamer",
+  "media": "media/edits/S223.mp4",
+  "media_x": "media/edits/S223_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S223.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S223_x.mp4",
+  "hook": "Samwitch tried base jumping in GTA 6 and this happened",
+  "captions": {
+    "x": "Samwitch tried to land a smooth base jump in GTA 6 but clipped the building corner. 🪂\n\n🎥 Samwitch on Twitch",
+    "tiktok": "Samwitch tried to land a smooth base jump in GTA 6 but clipped the building corner. 🪂 🎥 Samwitch on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Samwitch tried to land a smooth base jump in GTA 6 but clipped the building corner. 🪂 🎥 Samwitch on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Samwitch tried to land a smooth base jump in GTA 6 but clipped the building corner. 🪂\n\n🎥 Samwitch on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Samwitch Base Jump Fail in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Samwitch base jumps off a skyscraper in GTA 6, but clips the edge of a rooftop and dies instantly.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1,
+        "end": 2.5,
+        "text": "Woah!"
+      },
+      {
+        "start": 12.8,
+        "end": 15,
+        "text": "It was like the corner,"
+      },
+      {
+        "start": 15,
+        "end": 17,
+        "text": "the corner of it."
+      }
+    ],
+    "file": "media/raw/tw_NimbleAgileRingSuperVinlin-W_mItDSiHAN8dAid.mp4",
+    "start": 0,
+    "end": 17,
+    "credit": "twitch.tv/samwitch",
+    "caption": "GTA 6 base jump gone wrong",
+    "url": "https://www.twitch.tv/samwitch/clip/NimbleAgileRingSuperVinlin-W_mItDSiHAN8dAid",
+    "twitch": "samwitch",
+    "views": 982,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.33,
+        "w": 0.2,
+        "x": 0.78,
+        "y": 0.23
+      }
+    }
+  },
+  "notes": "quality 7/10. Samwitch base jumps off a skyscraper in GTA 6, but clips the edge of a rooftop and dies instantly. Source: https://www.twitch.tv/samwitch/clip/NimbleAgileRingSuperVinlin-W_mItDSiHAN8dAid (982 views). Change the on-screen hook with: hook S223: NEW TEXT"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "S222",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-15T19:00:00+01:00",
+  "credit": "Dahlia",
+  "category": "streamer",
+  "media": "media/edits/S222.mp4",
+  "media_x": "media/edits/S222_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S222.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S222_x.mp4",
+  "hook": "Dahlia made it all the way to the top of the tower in GTA 6",
+  "captions": {
+    "x": "Dahlia climbed all the way to the top of the tower just to fall right back down. 💀\n\n🎥 Dahlia on Twitch",
+    "tiktok": "Dahlia climbed all the way to the top of the tower just to fall right back down. 💀 🎥 Dahlia on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Dahlia climbed all the way to the top of the tower just to fall right back down. 💀 🎥 Dahlia on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Dahlia climbed all the way to the top of the tower just to fall right back down. 💀\n\n🎥 Dahlia on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Dahlia falls off a tower in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.92,
+    "reasons": [],
+    "what": "Dahlia climbs to the top of a tall tower in GTA 6 while exploring, only to fall off the edge to her death.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 2.2,
+        "text": "This location is unveiled for me on the map."
+      },
+      {
+        "start": 3.2,
+        "end": 5.7,
+        "text": "Isn't that if you take a thingy with your phone?"
+      },
+      {
+        "start": 5.8,
+        "end": 7,
+        "text": "That's what happens?"
+      },
+      {
+        "start": 17,
+        "end": 18.3,
+        "text": "This is the top."
+      },
+      {
+        "start": 19.8,
+        "end": 20.8,
+        "text": "All right."
+      }
+    ],
+    "file": "media/raw/tw_SeductiveFragileLyrebirdSaltBae-b8EZSzcb5ch4d8QA.mp4",
+    "start": 0,
+    "end": 29.3,
+    "credit": "twitch.tv/dahlia",
+    "caption": "That ended quickly",
+    "url": "https://www.twitch.tv/dahlia/clip/SeductiveFragileLyrebirdSaltBae-b8EZSzcb5ch4d8QA",
+    "twitch": "dahlia",
+    "views": 307,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.43,
+        "w": 0.17,
+        "x": 0.81,
+        "y": 0.52
+      }
+    }
+  },
+  "notes": "quality 7/10. Dahlia climbs to the top of a tall tower in GTA 6 while exploring, only to fall off the edge to her death. Source: https://www.twitch.tv/dahlia/clip/SeductiveFragileLyrebirdSaltBae-b8EZSzcb5ch4d8QA (307 views). Change the on-screen hook with: hook S222: NEW TEXT"
+}

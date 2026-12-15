@@ -98,5 +98,13 @@
   "tiktok_studio": {
     "scheduled": "2026-12-15T21:00:00+01:00",
     "by": "Claude via TikTok Studio (Buffer API limit)"
+  },
+  "buffer": {
+    "youtube": {
+      "direct": true,
+      "videoId": "MoPfnTnxwus",
+      "url": "https://www.youtube.com/shorts/MoPfnTnxwus",
+      "dueAt": "2026-12-16T16:00:00.000Z"
+    }
   }
 }

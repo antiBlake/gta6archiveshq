@@ -1,0 +1,77 @@
+{
+  "id": "S220",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-15T14:00:00+01:00",
+  "credit": "fuslie",
+  "category": "streamer",
+  "media": "media/edits/S220.mp4",
+  "media_x": "media/edits/S220_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S220.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S220_x.mp4",
+  "hook": "Fuslie tried escaping the cops in GTA 6",
+  "captions": {
+    "x": "Fuslie tried escaping the police in GTA 6 but ended up making things much worse. 😅\n\n🎥 fuslie on Twitch",
+    "tiktok": "Fuslie tried escaping the police in GTA 6 but ended up making things much worse. 😅 🎥 fuslie on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Fuslie tried escaping the police in GTA 6 but ended up making things much worse. 😅 🎥 fuslie on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Fuslie tried escaping the police in GTA 6 but ended up making things much worse. 😅\n\n🎥 fuslie on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Fuslie GTA 6 Cop Escape Fail",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Fuslie tries to escape a intense police shootout in GTA 6 by running into the water, but gets shot and wasted while climbing back onto the dock.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 10.5,
+        "end": 12,
+        "text": "I'm genuinely hitting the truck."
+      },
+      {
+        "start": 12.5,
+        "end": 14.5,
+        "text": "Okay, I'm out of here."
+      },
+      {
+        "start": 26,
+        "end": 28.5,
+        "text": "Go, go, go! Run, run, run!"
+      },
+      {
+        "start": 30.5,
+        "end": 32,
+        "text": "We're almost there."
+      }
+    ],
+    "file": "media/raw/tw_QuaintHelpfulBatteryHoneyBadger-iU2hi7yYWCJBpY-A.mp4",
+    "start": 9.7,
+    "end": 43.8,
+    "credit": "twitch.tv/fuslie",
+    "caption": "Fuslie GTA 6 escape fail",
+    "url": "https://www.twitch.tv/fuslie/clip/QuaintHelpfulBatteryHoneyBadger-iU2hi7yYWCJBpY-A",
+    "twitch": "fuslie",
+    "views": 1019,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.33,
+        "w": 0.16,
+        "x": 0.02,
+        "y": 0.03
+      }
+    }
+  },
+  "notes": "quality 8/10. Fuslie tries to escape a intense police shootout in GTA 6 by running into the water, but gets shot and wasted while climbing back onto the dock. Source: https://www.twitch.tv/fuslie/clip/QuaintHelpfulBatteryHoneyBadger-iU2hi7yYWCJBpY-A (1019 views). Change the on-screen hook with: hook S220: NEW TEXT"
+}

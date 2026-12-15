@@ -1,0 +1,96 @@
+{
+  "id": "S221",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-15T17:00:00+01:00",
+  "credit": "fuslie",
+  "category": "streamer",
+  "media": "media/edits/S221.mp4",
+  "media_x": "media/edits/S221_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S221.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S221_x.mp4",
+  "hook": "Fuslie found out what happens when you press ignite in GTA 6",
+  "captions": {
+    "x": "fuslie learned the hard way that pressing ignite next to a gas pump ends poorly in GTA 6 💥\n\n🎥 fuslie on Twitch",
+    "tiktok": "fuslie learned the hard way that pressing ignite next to a gas pump ends poorly in GTA 6 💥 🎥 fuslie on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "fuslie learned the hard way that pressing ignite next to a gas pump ends poorly in GTA 6 💥 🎥 fuslie on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "fuslie learned the hard way that pressing ignite next to a gas pump ends poorly in GTA 6 💥\n\n🎥 fuslie on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "fuslie presses ignite at gas station in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "fuslie presses the ignite prompt near a gas pump in GTA 6, causing a massive explosion that instantly kills her character.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 34,
+        "end": 35.5,
+        "text": "Ah, shut the f*** up!"
+      },
+      {
+        "start": 35.5,
+        "end": 37.5,
+        "text": "No, no, no, ignite is crazy."
+      },
+      {
+        "start": 37.5,
+        "end": 39,
+        "text": "Ignite is crazy."
+      },
+      {
+        "start": 39,
+        "end": 41.5,
+        "text": "F***ing robots tryna kill me..."
+      },
+      {
+        "start": 41.5,
+        "end": 43.5,
+        "text": "No, no, that's crazy."
+      },
+      {
+        "start": 43.5,
+        "end": 45,
+        "text": "I pressed it!"
+      },
+      {
+        "start": 45,
+        "end": 46.5,
+        "text": "I gotta get out of there!"
+      },
+      {
+        "start": 46.5,
+        "end": 48,
+        "text": "Nuh uh... Not today!"
+      },
+      {
+        "start": 56.5,
+        "end": 59,
+        "text": "Wow, you can die like that."
+      }
+    ],
+    "file": "media/raw/tw_OutstandingLazyBasenjiPunchTrees-NecG32LoUPr1kock.mp4",
+    "start": 33.2,
+    "end": 59.8,
+    "credit": "twitch.tv/fuslie",
+    "caption": "Testing the ignite prompt in GTA 6",
+    "url": "https://www.twitch.tv/fuslie/clip/OutstandingLazyBasenjiPunchTrees-NecG32LoUPr1kock",
+    "twitch": "fuslie",
+    "views": 869,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. fuslie presses the ignite prompt near a gas pump in GTA 6, causing a massive explosion that instantly kills her character. Source: https://www.twitch.tv/fuslie/clip/OutstandingLazyBasenjiPunchTrees-NecG32LoUPr1kock (869 views). Change the on-screen hook with: hook S221: NEW TEXT"
+}

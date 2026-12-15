@@ -1,0 +1,72 @@
+{
+  "id": "S225",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-16T09:00:00+01:00",
+  "credit": "TheTomcat_10",
+  "category": "streamer",
+  "media": "media/edits/S225.mp4",
+  "media_x": "media/edits/S225_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S225.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S225_x.mp4",
+  "hook": "He tried to do a cool ricochet throw in GTA 6",
+  "captions": {
+    "x": "TheTomcat_10 attempted a trick throw in GTA 6 but it immediately backfired with the funniest sound effect. 🎯\n\n🎥 TheTomcat_10 on Twitch",
+    "tiktok": "TheTomcat_10 attempted a trick throw in GTA 6 but it immediately backfired with the funniest sound effect. 🎯 🎥 TheTomcat_10 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "TheTomcat_10 attempted a trick throw in GTA 6 but it immediately backfired with the funniest sound effect. 🎯 🎥 TheTomcat_10 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "TheTomcat_10 attempted a trick throw in GTA 6 but it immediately backfired with the funniest sound effect. 🎯\n\n🎥 TheTomcat_10 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Trick throw backfires in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.92,
+    "reasons": [],
+    "what": "TheTomcat_10 throws a ball that ricochets directly back into his character's face, causing a hilarious scream and making him laugh uncontrollably.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 4,
+        "end": 5.8,
+        "text": "Ricochet, yeah."
+      },
+      {
+        "start": 17.5,
+        "end": 20.2,
+        "text": "Oh, she got George Bushed!"
+      },
+      {
+        "start": 22.5,
+        "end": 26,
+        "text": "The sound! Oh my God!"
+      }
+    ],
+    "file": "media/raw/tw_BlushingChillyHyenaRlyTho-9uGJa-jMocS8zk4N.mp4",
+    "start": 3.2,
+    "end": 28.3,
+    "credit": "twitch.tv/thetomcat_10",
+    "caption": "Instant ricochet karma",
+    "url": "https://www.twitch.tv/thetomcat_10/clip/BlushingChillyHyenaRlyTho-9uGJa-jMocS8zk4N",
+    "twitch": "thetomcat_10",
+    "views": 420,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.33,
+        "w": 0.26,
+        "x": 0.72,
+        "y": 0.35
+      }
+    }
+  },
+  "notes": "quality 8/10. TheTomcat_10 throws a ball that ricochets directly back into his character's face, causing a hilarious scream and making him laugh uncontrollably. Source: https://www.twitch.tv/thetomcat_10/clip/BlushingChillyHyenaRlyTho-9uGJa-jMocS8zk4N (420 views). Change the on-screen hook with: hook S225: NEW TEXT"
+}

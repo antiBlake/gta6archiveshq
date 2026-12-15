@@ -15,63 +15,62 @@
   "media_x": "media/edits/S220_x.mp4",
   "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S220.mp4",
   "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-15_S220_x.mp4",
-  "hook": "Fuslie tried escaping the cops in GTA 6",
+  "hook": "Fuslie tried her best to survive this GTA 6 shootout",
   "captions": {
-    "x": "Fuslie tried escaping the police in GTA 6 but ended up making things much worse. 😅\n\n🎥 fuslie on Twitch",
-    "tiktok": "Fuslie tried escaping the police in GTA 6 but ended up making things much worse. 😅 🎥 fuslie on Twitch #GTA6 #GTAVI #ViceCity",
-    "youtube": "Fuslie tried escaping the police in GTA 6 but ended up making things much worse. 😅 🎥 fuslie on Twitch #GTA6 #GTAVI #ViceCity",
-    "instagram": "Fuslie tried escaping the police in GTA 6 but ended up making things much worse. 😅\n\n🎥 fuslie on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+    "x": "Fuslie tried escaping the cops in GTA 6 but things did not go as planned. 😭\n\n🎥 fuslie on Twitch",
+    "tiktok": "Fuslie tried escaping the cops in GTA 6 but things did not go as planned. 😭 🎥 fuslie on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Fuslie tried escaping the cops in GTA 6 but things did not go as planned. 😭 🎥 fuslie on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Fuslie tried escaping the cops in GTA 6 but things did not go as planned. 😭\n\n🎥 fuslie on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
   },
-  "youtube_title": "Fuslie GTA 6 Cop Escape Fail",
+  "youtube_title": "Fuslie Fails Police Escape in GTA 6",
   "judge": {
     "complete": true,
     "quality": 8,
-    "confidence": 0.9,
+    "confidence": 0.95,
     "reasons": [],
-    "what": "Fuslie tries to escape a intense police shootout in GTA 6 by running into the water, but gets shot and wasted while climbing back onto the dock.",
+    "what": "Fuslie panics while running from the police in GTA 6, dives into the water to reach Jason, and gets wasted as she climbs onto the dock.",
     "model": "gemini-3.6-flash",
-    "layout": "stack"
+    "layout": "full"
   },
   "source": {
     "subs": [
       {
-        "start": 10.5,
-        "end": 12,
-        "text": "I'm genuinely hitting the truck."
+        "start": 17.5,
+        "end": 19.5,
+        "text": "To shoot back."
       },
       {
-        "start": 12.5,
-        "end": 14.5,
-        "text": "Okay, I'm out of here."
+        "start": 23.5,
+        "end": 25.5,
+        "text": "I'm actually so dead."
       },
       {
         "start": 26,
-        "end": 28.5,
-        "text": "Go, go, go! Run, run, run!"
+        "end": 29.5,
+        "text": "Go go go, run run run!"
       },
       {
-        "start": 30.5,
+        "start": 30,
         "end": 32,
-        "text": "We're almost there."
+        "text": "Jason, we're almost there!"
+      },
+      {
+        "start": 44.5,
+        "end": 46.5,
+        "text": "What's the heal button?"
       }
     ],
     "file": "media/raw/tw_QuaintHelpfulBatteryHoneyBadger-iU2hi7yYWCJBpY-A.mp4",
-    "start": 9.7,
-    "end": 43.8,
+    "start": 15.7,
+    "end": 47,
     "credit": "twitch.tv/fuslie",
-    "caption": "Fuslie GTA 6 escape fail",
+    "caption": "She almost made it",
     "url": "https://www.twitch.tv/fuslie/clip/QuaintHelpfulBatteryHoneyBadger-iU2hi7yYWCJBpY-A",
     "twitch": "fuslie",
-    "views": 1019,
+    "views": 1021,
     "layout": {
-      "layout": "stack",
-      "cam": {
-        "h": 0.33,
-        "w": 0.16,
-        "x": 0.02,
-        "y": 0.03
-      }
+      "layout": "full"
     }
   },
-  "notes": "quality 8/10. Fuslie tries to escape a intense police shootout in GTA 6 by running into the water, but gets shot and wasted while climbing back onto the dock. Source: https://www.twitch.tv/fuslie/clip/QuaintHelpfulBatteryHoneyBadger-iU2hi7yYWCJBpY-A (1019 views). Change the on-screen hook with: hook S220: NEW TEXT"
+  "notes": "quality 8/10. Fuslie panics while running from the police in GTA 6, dives into the water to reach Jason, and gets wasted as she climbs onto the dock. Source: https://www.twitch.tv/fuslie/clip/QuaintHelpfulBatteryHoneyBadger-iU2hi7yYWCJBpY-A (1021 views). Change the on-screen hook with: hook S220: NEW TEXT"
 }

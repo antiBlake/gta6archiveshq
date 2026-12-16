@@ -1,0 +1,77 @@
+{
+  "id": "S227",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-16T11:00:00+01:00",
+  "credit": "Loserfruit",
+  "category": "streamer",
+  "media": "media/edits/S227.mp4",
+  "media_x": "media/edits/S227_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_S227.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_S227_x.mp4",
+  "hook": "Loserfruit tried shortcutting out of a GTA 6 parking garage",
+  "captions": {
+    "x": "Loserfruit tried taking a leap of faith out of the parking garage in GTA 6 and found a new spot to park. 🚗\n\n🎥 Loserfruit on Twitch",
+    "tiktok": "Loserfruit tried taking a leap of faith out of the parking garage in GTA 6 and found a new spot to park. 🚗 🎥 Loserfruit on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Loserfruit tried taking a leap of faith out of the parking garage in GTA 6 and found a new spot to park. 🚗 🎥 Loserfruit on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Loserfruit tried taking a leap of faith out of the parking garage in GTA 6 and found a new spot to park. 🚗\n\n🎥 Loserfruit on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Loserfruit stunt drive gone wrong in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.92,
+    "reasons": [],
+    "what": "Loserfruit drives an Infernus off a parking garage ledge in GTA 6 and lands perfectly stuck on a train barrier.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 41.2,
+        "end": 43.5,
+        "text": "So we're doing like a sneak mission"
+      },
+      {
+        "start": 43.6,
+        "end": 45.5,
+        "text": "and the radio just blasted."
+      },
+      {
+        "start": 47,
+        "end": 49.5,
+        "text": "Cop: This is so stupid."
+      },
+      {
+        "start": 49.6,
+        "end": 51,
+        "text": "Cops: What the hell?"
+      }
+    ],
+    "file": "media/raw/tw_MildHelpfulBeefFutureMan-iZsOhwGVbf7ojGTV.mp4",
+    "start": 39.7,
+    "end": 58.8,
+    "credit": "twitch.tv/loserfruit",
+    "caption": "That's not how you park",
+    "url": "https://www.twitch.tv/loserfruit/clip/MildHelpfulBeefFutureMan-iZsOhwGVbf7ojGTV",
+    "twitch": "loserfruit",
+    "views": 601,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.37,
+        "w": 0.18,
+        "x": 0.78,
+        "y": 0.1
+      }
+    }
+  },
+  "notes": "quality 8/10. Loserfruit drives an Infernus off a parking garage ledge in GTA 6 and lands perfectly stuck on a train barrier. Source: https://www.twitch.tv/loserfruit/clip/MildHelpfulBeefFutureMan-iZsOhwGVbf7ojGTV (601 views). Change the on-screen hook with: hook S227: NEW TEXT"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "S230",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-16T18:00:00+01:00",
+  "credit": "Emiru",
+  "category": "streamer",
+  "media": "media/edits/S230.mp4",
+  "media_x": "media/edits/S230_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_S230.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_S230_x.mp4",
+  "hook": "Emiru found the nastiest bathroom in GTA 6",
+  "captions": {
+    "x": "Emiru decided to freshen up in the absolute worst spot in GTA 6. 💩\n\n🎥 Emiru on Twitch",
+    "tiktok": "Emiru decided to freshen up in the absolute worst spot in GTA 6. 💩 🎥 Emiru on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Emiru decided to freshen up in the absolute worst spot in GTA 6. 💩 🎥 Emiru on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Emiru decided to freshen up in the absolute worst spot in GTA 6. 💩\n\n🎥 Emiru on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Emiru uses a gross bathroom in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Emiru discovers a disgusting bathroom in GTA 6 and decides to freshen up in the filthy sink, receiving a focus buff.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 6.2,
+        "end": 8,
+        "text": "What the f***?"
+      },
+      {
+        "start": 14.1,
+        "end": 16,
+        "text": "Let's clean up a little bit in here."
+      },
+      {
+        "start": 16.2,
+        "end": 18,
+        "text": "Wow, that is..."
+      },
+      {
+        "start": 19,
+        "end": 20.4,
+        "text": "That is something."
+      }
+    ],
+    "file": "media/raw/tw_TangentialVastOpossumAMPTropPunch-qFKy6_3SY3jiP0FZ.mp4",
+    "start": 4.7,
+    "end": 21.3,
+    "credit": "twitch.tv/emiru",
+    "caption": "Freshening up in GTA 6",
+    "url": "https://www.twitch.tv/emiru/clip/TangentialVastOpossumAMPTropPunch-qFKy6_3SY3jiP0FZ",
+    "twitch": "emiru",
+    "views": 536,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 7/10. Emiru discovers a disgusting bathroom in GTA 6 and decides to freshen up in the filthy sink, receiving a focus buff. Source: https://www.twitch.tv/emiru/clip/TangentialVastOpossumAMPTropPunch-qFKy6_3SY3jiP0FZ (536 views). Change the on-screen hook with: hook S230: NEW TEXT"
+}

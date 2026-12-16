@@ -93,5 +93,17 @@
   "uses": 0,
   "features": [],
   "bad": true
+ },
+ "h5Ji6nWp4jE": {
+  "uses": 0,
+  "features": []
+ },
+ "q2l5pKwt9Lk": {
+  "uses": 1,
+  "features": [
+   "tire deflation",
+   "gas tank explosion",
+   "exiting moving car"
+  ]
  }
 }

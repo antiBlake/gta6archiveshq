@@ -1,0 +1,119 @@
+{
+  "id": "G2",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-16T15:00:00+01:00",
+  "credit": "Sanflix",
+  "category": "comparison",
+  "media": "media/edits/G2.mp4",
+  "media_x": "media/edits/G2_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_G2.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_G2_x.mp4",
+  "hook": "GTA 6 physics make GTA 5 look ancient",
+  "captions": {
+    "x": "The physics upgrade in GTA 6 is on another level. Which detail impressed you the most? 🚗\n\n🎥 Sanflix on YouTube",
+    "tiktok": "The physics upgrade in GTA 6 is on another level. Which detail impressed you the most? 🚗 🎥 Sanflix on YouTube #GTA6 #GTA5 #GTAVI #ViceCity",
+    "youtube": "The physics upgrade in GTA 6 is on another level. Which detail impressed you the most? 🚗 🎥 Sanflix on YouTube #GTA6 #GTA5 #GTAVI #ViceCity",
+    "instagram": "The physics upgrade in GTA 6 is on another level. Which detail impressed you the most? 🚗\n\n🎥 Sanflix on YouTube\n\n#GTA6 #GTA5 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "judge": {
+    "complete": true,
+    "quality": 9,
+    "what": "GTA 5 vs GTA 6: tire deflation; gas tank explosion; exiting moving car",
+    "model": "gemini-3.8-flash",
+    "layout": "comparison"
+  },
+  "source": {
+    "url": "https://www.youtube.com/watch?v=q2l5pKwt9Lk",
+    "start": 0,
+    "end": 17,
+    "pairs": [
+      {
+        "feature": "tire deflation",
+        "label": "Shooting a tire",
+        "gta5": {
+          "start": 401,
+          "end": 405,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "what": "Franklin shoots a truck tire and it pops instantly into a flat texture"
+        },
+        "gta6": {
+          "start": 392,
+          "end": 397,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "what": "Jason shoots a truck tire and air hisses as the tire gradually deflates"
+        }
+      },
+      {
+        "feature": "gas tank explosion",
+        "label": "Gas tank explosion",
+        "gta5": {
+          "start": 582,
+          "end": 586,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "what": "Shooting a gas tank causes a small puff of smoke and a charred tank"
+        },
+        "gta6": {
+          "start": 575,
+          "end": 581,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "what": "Shooting a gas tank triggers a massive fiery explosion with shockwave debris"
+        }
+      },
+      {
+        "feature": "exiting moving car",
+        "label": "Exiting moving car",
+        "gta5": {
+          "start": 534,
+          "end": 540,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "what": "Franklin bails out of a moving vehicle and immediately ragdolls across the road"
+        },
+        "gta6": {
+          "start": 526,
+          "end": 532,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "what": "Jason opens the door and smoothly exits on foot while the vehicle continues rolling"
+        }
+      }
+    ]
+  },
+  "channel_url": "https://www.youtube.com/channel/UCiK8I2p78pO9covHcrC5HSQ",
+  "notes": "GTA 5 vs GTA 6 comparison, footage from Sanflix: https://www.youtube.com/watch?v=q2l5pKwt9Lk"
+}

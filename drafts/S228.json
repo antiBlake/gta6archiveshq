@@ -1,0 +1,102 @@
+{
+  "id": "S228",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-16T14:00:00+01:00",
+  "credit": "Loserfruit",
+  "category": "streamer",
+  "media": "media/edits/S228.mp4",
+  "media_x": "media/edits/S228_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_S228.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_S228_x.mp4",
+  "hook": "Loserfruit thought the GTA 6 train would save her",
+  "captions": {
+    "x": "Loserfruit really thought the train was going to help her escape 😭\n\n🎥 Loserfruit on Twitch",
+    "tiktok": "Loserfruit really thought the train was going to help her escape 😭 🎥 Loserfruit on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Loserfruit really thought the train was going to help her escape 😭 🎥 Loserfruit on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Loserfruit really thought the train was going to help her escape 😭\n\n🎥 Loserfruit on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Loserfruit Train Escape Fail in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 9,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Loserfruit gets her car beached on a train track railing and hopes an oncoming train will bump her free, only for the train to stop right in front of her.",
+    "model": "gemini-3.7-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 23.5,
+        "end": 24.8,
+        "text": "Okay."
+      },
+      {
+        "start": 25,
+        "end": 27,
+        "text": "This is going to seem crazy,"
+      },
+      {
+        "start": 27,
+        "end": 28.8,
+        "text": "but that train is coming."
+      },
+      {
+        "start": 28.8,
+        "end": 30.5,
+        "text": "It's going to push us off,"
+      },
+      {
+        "start": 30.5,
+        "end": 32.8,
+        "text": "and then we get out and we're good."
+      },
+      {
+        "start": 43.5,
+        "end": 45.8,
+        "text": "Imagine if the train stops."
+      },
+      {
+        "start": 46,
+        "end": 47.5,
+        "text": "Train, please!"
+      },
+      {
+        "start": 47.5,
+        "end": 48.5,
+        "text": "Please!"
+      },
+      {
+        "start": 48.5,
+        "end": 50,
+        "text": "Please!"
+      }
+    ],
+    "file": "media/raw/tw_PowerfulMildMeerkat4Head-DPNFfJLZprsQifrQ.mp4",
+    "start": 22.7,
+    "end": 53.3,
+    "credit": "twitch.tv/loserfruit",
+    "caption": "Her master plan failed",
+    "url": "https://www.twitch.tv/loserfruit/clip/PowerfulMildMeerkat4Head-DPNFfJLZprsQifrQ",
+    "twitch": "loserfruit",
+    "views": 316,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.31,
+        "w": 0.18,
+        "x": 0.8,
+        "y": 0.21
+      }
+    }
+  },
+  "notes": "quality 9/10. Loserfruit gets her car beached on a train track railing and hopes an oncoming train will bump her free, only for the train to stop right in front of her. Source: https://www.twitch.tv/loserfruit/clip/PowerfulMildMeerkat4Head-DPNFfJLZprsQifrQ (316 views). Change the on-screen hook with: hook S228: NEW TEXT"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "S229",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-16T17:00:00+01:00",
+  "credit": "Aryssa614",
+  "category": "streamer",
+  "media": "media/edits/S229.mp4",
+  "media_x": "media/edits/S229_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_S229.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_S229_x.mp4",
+  "hook": "Streamer's hilarious reaction to failing a GTA 6 mission",
+  "captions": {
+    "x": "Aryssa614 could not believe she failed that mission so quickly. 💀\n\n🎥 Aryssa614 on Twitch",
+    "tiktok": "Aryssa614 could not believe she failed that mission so quickly. 💀 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Aryssa614 could not believe she failed that mission so quickly. 💀 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Aryssa614 could not believe she failed that mission so quickly. 💀\n\n🎥 Aryssa614 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Aryssa614 funny mission failure reaction in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Streamer Aryssa614 fails a mission in GTA 6 and reacts in frustration while playing as Lucia.",
+    "model": "gemini-flash-lite-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1,
+        "end": 2.5,
+        "text": "Oh!"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "text": "Every single time with this."
+      },
+      {
+        "start": 8,
+        "end": 9.5,
+        "text": "No! Stop, stop."
+      },
+      {
+        "start": 9.8,
+        "end": 12,
+        "text": "Not again, not again!"
+      }
+    ],
+    "file": "media/raw/tw_PoorAssiduousPidgeonAMPEnergyCherry-DHXSLVrtXwtkED1N.mp4",
+    "start": 0,
+    "end": 12.8,
+    "credit": "twitch.tv/aryssa614",
+    "caption": "Not again!",
+    "url": "https://www.twitch.tv/aryssa614/clip/PoorAssiduousPidgeonAMPEnergyCherry-DHXSLVrtXwtkED1N",
+    "twitch": "aryssa614",
+    "views": 313,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.537,
+        "w": 0.224,
+        "x": 0.031,
+        "y": 0.236
+      }
+    }
+  },
+  "notes": "quality 8/10. Streamer Aryssa614 fails a mission in GTA 6 and reacts in frustration while playing as Lucia. Source: https://www.twitch.tv/aryssa614/clip/PoorAssiduousPidgeonAMPEnergyCherry-DHXSLVrtXwtkED1N (313 views). Change the on-screen hook with: hook S229: NEW TEXT"
+}

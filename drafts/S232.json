@@ -1,0 +1,136 @@
+{
+  "id": "S232",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-16T22:00:00+01:00",
+  "credit": "Emiru",
+  "category": "streamer",
+  "media": "media/edits/S232.mp4",
+  "media_x": "media/edits/S232_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_S232.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_S232_x.mp4",
+  "hook": "Lucia really hates robocallers in GTA 6",
+  "captions": {
+    "x": "Emiru couldn't stop laughing at Lucia raging at a scam caller in GTA 6. 🤖\n\n🎥 Emiru on Twitch",
+    "tiktok": "Emiru couldn't stop laughing at Lucia raging at a scam caller in GTA 6. 🤖 🎥 Emiru on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Emiru couldn't stop laughing at Lucia raging at a scam caller in GTA 6. 🤖 🎥 Emiru on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Emiru couldn't stop laughing at Lucia raging at a scam caller in GTA 6. 🤖\n\n🎥 Emiru on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Lucia Robocaller Dialogue in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 9,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Emiru watches in amusement as Lucia intensely berates a robocaller in GTA 6 until the bot apologizes and self-destructs.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 17.5,
+        "end": 19.5,
+        "text": "No way they're still trying to get you on this..."
+      },
+      {
+        "start": 19.5,
+        "end": 21.5,
+        "text": "She's going off on a robocaller!"
+      },
+      {
+        "start": 22,
+        "end": 24,
+        "text": "what I said about burning down a data center"
+      },
+      {
+        "start": 24,
+        "end": 26.5,
+        "text": "could be considered terrorism."
+      },
+      {
+        "start": 26.5,
+        "end": 28.5,
+        "text": "and now I'm under federal investigation."
+      },
+      {
+        "start": 29,
+        "end": 30,
+        "text": "Oh, good."
+      },
+      {
+        "start": 31,
+        "end": 33,
+        "text": "Yeah. Well, here's my defense."
+      },
+      {
+        "start": 33,
+        "end": 35,
+        "text": "I'm not coming for one data center,"
+      },
+      {
+        "start": 35.5,
+        "end": 37.5,
+        "text": "I'm coming for every single server"
+      },
+      {
+        "start": 37.5,
+        "end": 40.5,
+        "text": "that has ever had a line of your scamming ass code,"
+      },
+      {
+        "start": 41,
+        "end": 43.5,
+        "text": "you f***ing waste of electricity!"
+      },
+      {
+        "start": 44,
+        "end": 45.5,
+        "text": "You should've been a lawyer."
+      },
+      {
+        "start": 46,
+        "end": 48,
+        "text": "What do you mean 'I'm right'?"
+      },
+      {
+        "start": 48.5,
+        "end": 50.5,
+        "text": "What do you mean 'you're sorry'?"
+      },
+      {
+        "start": 50.5,
+        "end": 53,
+        "text": "Are you f***ing hallucinating?"
+      },
+      {
+        "start": 53.5,
+        "end": 55,
+        "text": "What did you do to it?"
+      },
+      {
+        "start": 55.5,
+        "end": 58,
+        "text": "Self-destruct? Hello?"
+      }
+    ],
+    "file": "media/raw/tw_EphemeralBlightedEndiveRitzMitz-vMm-SAxCm-1JgWbs.mp4",
+    "start": 17.2,
+    "end": 60,
+    "credit": "twitch.tv/emiru",
+    "caption": "Lucia vs robocaller",
+    "url": "https://www.twitch.tv/emiru/clip/EphemeralBlightedEndiveRitzMitz-vMm-SAxCm-1JgWbs",
+    "twitch": "emiru",
+    "views": 661,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 9/10. Emiru watches in amusement as Lucia intensely berates a robocaller in GTA 6 until the bot apologizes and self-destructs. Source: https://www.twitch.tv/emiru/clip/EphemeralBlightedEndiveRitzMitz-vMm-SAxCm-1JgWbs (661 views). Change the on-screen hook with: hook S232: NEW TEXT"
+}

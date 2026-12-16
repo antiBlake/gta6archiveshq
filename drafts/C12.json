@@ -1,0 +1,75 @@
+{
+  "id": "C12",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "slot": "2026-12-16T12:00:00+01:00",
+  "credit": "Top Gaming Plays",
+  "category": "creator",
+  "media": "media/edits/C12.mp4",
+  "media_x": "media/edits/C12_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_C12.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_C12_x.mp4",
+  "hook": "She really thought GTA 6 wasn't a horror game",
+  "captions": {
+    "x": "Develique learned the hard way that GTA 6 has some terrifying locations 😱\n\n🎥 Top Gaming Plays on YouTube",
+    "tiktok": "Develique learned the hard way that GTA 6 has some terrifying locations 😱 🎥 Top Gaming Plays on YouTube #GTA6 #GTAVI #ViceCity",
+    "youtube": "Develique learned the hard way that GTA 6 has some terrifying locations 😱 🎥 Top Gaming Plays on YouTube #GTA6 #GTAVI #ViceCity",
+    "instagram": "Develique learned the hard way that GTA 6 has some terrifying locations 😱\n\n🎥 Top Gaming Plays on YouTube\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 Scary Easter Egg Jump Scare Reaction",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "A streamer explores a spooky hole in GTA 6 and gets suddenly jumpscared by an enemy.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 96.2,
+        "end": 97.2,
+        "text": "Ooh"
+      },
+      {
+        "start": 97.3,
+        "end": 99.1,
+        "text": "It's fine, I got a gun."
+      },
+      {
+        "start": 99.2,
+        "end": 100,
+        "text": "Hello?"
+      },
+      {
+        "start": 101.5,
+        "end": 102.8,
+        "text": "What? It's nothing."
+      },
+      {
+        "start": 103,
+        "end": 104,
+        "text": "F*** me!"
+      }
+    ],
+    "file": "media/raw/C12_Cd6LiqMkumU.mp4",
+    "start": 95.7,
+    "end": 104.8,
+    "credit": "Top Gaming Plays",
+    "caption": "GTA 6 jump scare",
+    "layout": {
+      "layout": "full"
+    },
+    "url": "https://www.youtube.com/watch?v=Cd6LiqMkumU&t=1332s"
+  },
+  "notes": "quality 8/10. A streamer explores a spooky hole in GTA 6 and gets suddenly jumpscared by an enemy. From Top Gaming Plays: https://youtu.be/Cd6LiqMkumU?t=1332 (found by search). Change the on-screen hook with: hook C12: NEW TEXT",
+  "channel_url": "https://www.youtube.com/channel/UCY-iLo3GF_KDoYbfZ0Dqg9Q",
+  "auto_approved": true
+}

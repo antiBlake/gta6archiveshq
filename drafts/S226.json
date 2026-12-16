@@ -1,0 +1,66 @@
+{
+  "id": "S226",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-16T10:00:00+01:00",
+  "credit": "chiblee",
+  "category": "streamer",
+  "media": "media/edits/S226.mp4",
+  "media_x": "media/edits/S226_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_S226.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-16_S226_x.mp4",
+  "hook": "Lucia's outfit got called a mom fit in GTA 6",
+  "captions": {
+    "x": "Chiblee had a quick response when chat questioned Lucia's outfit choice in GTA 6. 📱\n\n🎥 chiblee on Twitch",
+    "tiktok": "Chiblee had a quick response when chat questioned Lucia's outfit choice in GTA 6. 📱 🎥 chiblee on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Chiblee had a quick response when chat questioned Lucia's outfit choice in GTA 6. 📱 🎥 chiblee on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Chiblee had a quick response when chat questioned Lucia's outfit choice in GTA 6. 📱\n\n🎥 chiblee on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Chiblee Reacts to Lucia Outfit in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 6,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "Chiblee responds to a Twitch chat message calling Lucia's GTA 6 outfit a mom fit.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1.5,
+        "end": 3.8,
+        "text": "Why Lucia's in a mom fit?"
+      },
+      {
+        "start": 4.2,
+        "end": 7.5,
+        "text": "Your mom dresses like this, bro?"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "text": "Can I text her?"
+      }
+    ],
+    "file": "media/raw/tw_PiliableDistinctMochaRiPepperonis-44-iNPiqFHzxGHpZ.mp4",
+    "start": 0,
+    "end": 12.8,
+    "credit": "twitch.tv/chiblee",
+    "caption": "Lucia's outfit debate",
+    "url": "https://www.twitch.tv/chiblee/clip/PiliableDistinctMochaRiPepperonis-44-iNPiqFHzxGHpZ",
+    "twitch": "chiblee",
+    "views": 1638,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 6/10. Chiblee responds to a Twitch chat message calling Lucia's GTA 6 outfit a mom fit. Source: https://www.twitch.tv/chiblee/clip/PiliableDistinctMochaRiPepperonis-44-iNPiqFHzxGHpZ (1638 views). Change the on-screen hook with: hook S226: NEW TEXT"
+}

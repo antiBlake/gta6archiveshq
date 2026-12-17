@@ -1,0 +1,112 @@
+{
+  "id": "S240",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-17T23:00:00+01:00",
+  "credit": "Chloeyummyyy",
+  "category": "streamer",
+  "media": "media/edits/S240.mp4",
+  "media_x": "media/edits/S240_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S240.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S240_x.mp4",
+  "hook": "Chloeyummyyy was not ready for this GTA 6 fight",
+  "captions": {
+    "x": "Lucia shows off some serious combat skills in this intense encounter. Chloeyummyyy was definitely feeling the pressure! 👊\n\n🎥 Chloeyummyyy on Twitch",
+    "tiktok": "Lucia shows off some serious combat skills in this intense encounter. Chloeyummyyy was definitely feeling the pressure! 👊 🎥 Chloeyummyyy on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Lucia shows off some serious combat skills in this intense encounter. Chloeyummyyy was definitely feeling the pressure! 👊 🎥 Chloeyummyyy on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Lucia shows off some serious combat skills in this intense encounter. Chloeyummyyy was definitely feeling the pressure! 👊\n\n🎥 Chloeyummyyy on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Lucia intense hand to hand combat in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 6,
+    "confidence": 0.7,
+    "reasons": [],
+    "what": "Lucia fights for her life against an aggressive attacker in a construction site stairwell.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "You want to play..."
+      },
+      {
+        "start": 1.5,
+        "end": 2.5,
+        "text": "...with the big boys, b****?"
+      },
+      {
+        "start": 2.6,
+        "end": 4,
+        "text": "Oh my god!"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "text": "The party is over."
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "text": "You're not going to escape, b****"
+      },
+      {
+        "start": 12,
+        "end": 13.5,
+        "text": "You're dead"
+      },
+      {
+        "start": 13.5,
+        "end": 15,
+        "text": "Get the f*** off me!"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "text": "Huh?"
+      },
+      {
+        "start": 33,
+        "end": 34.5,
+        "text": "Kill him!"
+      },
+      {
+        "start": 40.5,
+        "end": 43,
+        "text": "Oh my god, what a crazy position!"
+      },
+      {
+        "start": 43,
+        "end": 45,
+        "text": "He got me!"
+      }
+    ],
+    "file": "media/raw/tw_AlertObliqueAardvarkBuddhaBar-fFt19-3FIwT0jXvn.mp4",
+    "start": 0,
+    "end": 45.8,
+    "credit": "twitch.tv/chloeyummyyy",
+    "caption": "Lucia is a beast",
+    "url": "https://www.twitch.tv/chloeyummyyy/clip/AlertObliqueAardvarkBuddhaBar-fFt19-3FIwT0jXvn",
+    "twitch": "chloeyummyyy",
+    "views": 519,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.38,
+        "w": 0.28,
+        "x": 0.68,
+        "y": 0.05
+      }
+    }
+  },
+  "notes": "quality 6/10. Lucia fights for her life against an aggressive attacker in a construction site stairwell. Source: https://www.twitch.tv/chloeyummyyy/clip/AlertObliqueAardvarkBuddhaBar-fFt19-3FIwT0jXvn (519 views). Change the on-screen hook with: hook S240: NEW TEXT"
+}

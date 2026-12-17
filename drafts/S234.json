@@ -1,0 +1,77 @@
+{
+  "id": "S234",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-17T09:00:00+01:00",
+  "credit": "Dunc",
+  "category": "streamer",
+  "media": "media/edits/S234.mp4",
+  "media_x": "media/edits/S234_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S234.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S234_x.mp4",
+  "hook": "Dunc learned the hard way not to ride at night in GTA 6",
+  "captions": {
+    "x": "Dunc found out why speeding down the highway at night in GTA 6 is dangerous 💥\n\n🎥 Dunc on Twitch",
+    "tiktok": "Dunc found out why speeding down the highway at night in GTA 6 is dangerous 💥 🎥 Dunc on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Dunc found out why speeding down the highway at night in GTA 6 is dangerous 💥 🎥 Dunc on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Dunc found out why speeding down the highway at night in GTA 6 is dangerous 💥\n\n🎥 Dunc on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 motorcycle highway crash with Dunc",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "Dunc speeds down a dark highway on a motorcycle in GTA 6, tries to squeeze between traffic, and violently crashes into a truck.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3.7,
+        "end": 5.4,
+        "text": "It's like watching a Jessica stream."
+      },
+      {
+        "start": 5.9,
+        "end": 6.8,
+        "text": "Oh no."
+      },
+      {
+        "start": 7.3,
+        "end": 8.7,
+        "text": "Just without that part."
+      },
+      {
+        "start": 9.5,
+        "end": 11.8,
+        "text": "Maybe I shouldn't do this at night, I can't really see at night."
+      }
+    ],
+    "file": "media/raw/tw_SpikyWittyClipsdadSaltBae-OpU_1-CVH6y8rmVH.mp4",
+    "start": 0,
+    "end": 12.7,
+    "credit": "twitch.tv/dunc",
+    "caption": "Night riding in GTA 6",
+    "url": "https://www.twitch.tv/dunc/clip/SpikyWittyClipsdadSaltBae-OpU_1-CVH6y8rmVH",
+    "twitch": "dunc",
+    "views": 2620,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.44,
+        "w": 0.21,
+        "x": 0.79,
+        "y": 0.55
+      }
+    }
+  },
+  "notes": "quality 7/10. Dunc speeds down a dark highway on a motorcycle in GTA 6, tries to squeeze between traffic, and violently crashes into a truck. Source: https://www.twitch.tv/dunc/clip/SpikyWittyClipsdadSaltBae-OpU_1-CVH6y8rmVH (2620 views). Change the on-screen hook with: hook S234: NEW TEXT"
+}

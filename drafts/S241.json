@@ -1,0 +1,82 @@
+{
+  "id": "S241",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-18T08:00:00+01:00",
+  "credit": "nyanners",
+  "category": "streamer",
+  "media": "media/edits/S241.mp4",
+  "media_x": "media/edits/S241_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S241.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S241_x.mp4",
+  "hook": "Nyanners claimed she was a pro driver in GTA 6",
+  "captions": {
+    "x": "Nyanners might need to retake her driving test after this one 🚗\n\n🎥 nyanners on Twitch",
+    "tiktok": "Nyanners might need to retake her driving test after this one 🚗 🎥 nyanners on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Nyanners might need to retake her driving test after this one 🚗 🎥 nyanners on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Nyanners might need to retake her driving test after this one 🚗\n\n🎥 nyanners on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Nyanners car chase fail in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.8,
+    "reasons": [],
+    "what": "Nyanners claims to be a great driver during a high-speed chase in GTA 6 before immediately crashing into a pole and a biker.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 7,
+        "end": 8.5,
+        "text": "Oh thank god, okay."
+      },
+      {
+        "start": 8.5,
+        "end": 10,
+        "text": "I'm in my element now."
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "text": "I'm a really good driver."
+      },
+      {
+        "start": 13.5,
+        "end": 14.5,
+        "text": "This is f***in' real, now?"
+      },
+      {
+        "start": 14.5,
+        "end": 16,
+        "text": "Guess we're gonna see."
+      }
+    ],
+    "file": "media/raw/tw_ExquisiteSpotlessLardAllenHuhu-cp4eCOQ8W_XlHO0d.mp4",
+    "start": 6.7,
+    "end": 24.8,
+    "credit": "twitch.tv/nyanners",
+    "caption": "Spoke too soon",
+    "url": "https://www.twitch.tv/nyanners/clip/ExquisiteSpotlessLardAllenHuhu-cp4eCOQ8W_XlHO0d",
+    "twitch": "nyanners",
+    "views": 671,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.5,
+        "w": 0.35,
+        "x": 0.65,
+        "y": 0.5
+      }
+    }
+  },
+  "notes": "quality 8/10. Nyanners claims to be a great driver during a high-speed chase in GTA 6 before immediately crashing into a pole and a biker. Source: https://www.twitch.tv/nyanners/clip/ExquisiteSpotlessLardAllenHuhu-cp4eCOQ8W_XlHO0d (671 views). Change the on-screen hook with: hook S241: NEW TEXT"
+}

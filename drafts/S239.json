@@ -1,0 +1,61 @@
+{
+  "id": "S239",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-17T22:00:00+01:00",
+  "credit": "fuslie",
+  "category": "streamer",
+  "media": "media/edits/S239.mp4",
+  "media_x": "media/edits/S239_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S239.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S239_x.mp4",
+  "hook": "Fuslie found a very wild video on the GTA 6 phone",
+  "captions": {
+    "x": "Fuslie checks out the in-game social media videos in GTA 6. 📱\n\n🎥 fuslie on Twitch",
+    "tiktok": "Fuslie checks out the in-game social media videos in GTA 6. 📱 🎥 fuslie on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Fuslie checks out the in-game social media videos in GTA 6. 📱 🎥 fuslie on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Fuslie checks out the in-game social media videos in GTA 6. 📱\n\n🎥 fuslie on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Fuslie looks at in-game phone posts in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 6,
+    "confidence": 0.8,
+    "reasons": [],
+    "what": "Fuslie looks at an in-game social media video on the smartphone in GTA 6 and sings along to the caption.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1.7,
+        "end": 3.4,
+        "text": "Getting high"
+      },
+      {
+        "start": 3.4,
+        "end": 5.9,
+        "text": "feels good!"
+      }
+    ],
+    "file": "media/raw/tw_WealthyOddChickpeaKreygasm-0Yin1VTZ5BNjDjtz.mp4",
+    "start": 0,
+    "end": 8,
+    "credit": "twitch.tv/fuslie",
+    "caption": "Fuslie reads GTA 6 phone posts",
+    "url": "https://www.twitch.tv/fuslie/clip/WealthyOddChickpeaKreygasm-0Yin1VTZ5BNjDjtz",
+    "twitch": "fuslie",
+    "views": 640,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 6/10. Fuslie looks at an in-game social media video on the smartphone in GTA 6 and sings along to the caption. Source: https://www.twitch.tv/fuslie/clip/WealthyOddChickpeaKreygasm-0Yin1VTZ5BNjDjtz (640 views). Change the on-screen hook with: hook S239: NEW TEXT"
+}

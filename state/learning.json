@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T01:22:24.397Z",
-  "posts": 240,
+  "updated": "2026-12-17T23:29:45.432Z",
+  "posts": 241,
   "platforms": {
     "tiktok": {
       "median_engagement": 2,
@@ -11,8 +11,8 @@
       "posts": 126
     },
     "youtube": {
-      "median_engagement": 15,
-      "posts": 40
+      "median_engagement": 13,
+      "posts": 41
     }
   },
   "streamer": {
@@ -58,11 +58,11 @@
     },
     "MissMikkaa": {
       "n": 6,
-      "score": 1.44
+      "score": 1.62
     },
     "DarkViperAU": {
       "n": 3,
-      "score": 0.7
+      "score": 0.73
     },
     "Dahlia": {
       "n": 4,
@@ -102,7 +102,7 @@
     },
     "sashagrey": {
       "n": 5,
-      "score": 0.46
+      "score": 0.47
     },
     "AdrianaChechik_": {
       "n": 2,
@@ -162,7 +162,7 @@
     },
     "HutchMF": {
       "n": 3,
-      "score": 1.13
+      "score": 1.23
     },
     "HasanAbi": {
       "n": 3,
@@ -182,7 +182,7 @@
     },
     "Maximilian_DOOD": {
       "n": 6,
-      "score": 1.44
+      "score": 1.62
     },
     "SypherPK": {
       "n": 3,
@@ -252,7 +252,7 @@
   "source": {
     "creator": {
       "n": 13,
-      "score": 1.32
+      "score": 1.5
     },
     "comparison": {
       "n": 1,
@@ -267,8 +267,8 @@
       "score": 0.02
     },
     "guide": {
-      "n": 32,
-      "score": 48.91
+      "n": 33,
+      "score": 32.66
     },
     "viral": {
       "n": 11,
@@ -281,22 +281,22 @@
       "score": 5.58
     },
     "statement": {
-      "n": 178,
+      "n": 179,
       "score": 0.02
     },
     "setup-payoff": {
       "n": 7,
-      "score": 90.37
+      "score": 104.22
     },
     "tip": {
       "n": 22,
-      "score": 47.11
+      "score": 54.54
     }
   },
   "length": {
     "≤20s": {
-      "n": 121,
-      "score": 0.15
+      "n": 122,
+      "score": 0.17
     },
     "21-35s": {
       "n": 70,
@@ -330,7 +330,7 @@
     },
     "9": {
       "n": 19,
-      "score": 1.12
+      "score": 1.27
     },
     "10": {
       "n": 16,
@@ -361,8 +361,8 @@
       "score": 1
     },
     "17": {
-      "n": 19,
-      "score": 1.35
+      "n": 20,
+      "score": 1.54
     },
     "18": {
       "n": 12,
@@ -397,22 +397,22 @@
       "score": 1944
     },
     {
-      "hook": "This GTA 6 mission failure is a classic reference",
-      "platform": "tiktok",
-      "views": 677,
-      "score": 728.5
-    },
-    {
       "hook": "Don't waste money on car upgrades in GTA 6 yet",
       "platform": "youtube",
-      "views": 8533,
-      "score": 702.2
+      "views": 8535,
+      "score": 810.4
     },
     {
       "hook": "GTA 6 horses have the exact same physics as RDR2",
       "platform": "youtube",
-      "views": 6340,
-      "score": 680
+      "views": 6351,
+      "score": 785.5
+    },
+    {
+      "hook": "This GTA 6 mission failure is a classic reference",
+      "platform": "tiktok",
+      "views": 677,
+      "score": 728.5
     },
     {
       "hook": "Lucia really hates robocallers in GTA 6",

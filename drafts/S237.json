@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "draft",
+  "status": "sent",
   "auto_approved": false,
   "slot": "2026-12-17T16:00:00+01:00",
   "credit": "Jerma985",
@@ -52,5 +52,7 @@
       }
     }
   },
-  "notes": "quality 9/10; text flags: glitch, exploit, mod or cheat. Lucia steps on a pile of electric scooters on the street and instantly gets launched into orbit, resulting in a funny Wasted screen while Jerma laughs. Source: https://www.twitch.tv/jerma985/clip/NaiveSparklyUdonFrankerZ-rpI4_iQmc8uEIRA4 (820 views). Change the on-screen hook with: hook S237: NEW TEXT"
+  "notes": "quality 9/10; text flags: glitch, exploit, mod or cheat. Lucia steps on a pile of electric scooters on the street and instantly gets launched into orbit, resulting in a funny Wasted screen while Jerma laughs. Source: https://www.twitch.tv/jerma985/clip/NaiveSparklyUdonFrankerZ-rpI4_iQmc8uEIRA4 (820 views). Change the on-screen hook with: hook S237: NEW TEXT",
+  "sent_at": "17/12/2026, 14:41:38 WAT",
+  "message_id": 225
 }

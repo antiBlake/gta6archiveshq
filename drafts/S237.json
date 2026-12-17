@@ -6,8 +6,8 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
-  "auto_approved": true,
+  "status": "draft",
+  "auto_approved": false,
   "slot": "2026-12-17T16:00:00+01:00",
   "credit": "Jerma985",
   "category": "streamer",
@@ -15,83 +15,42 @@
   "media_x": "media/edits/S237_x.mp4",
   "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S237.mp4",
   "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S237_x.mp4",
-  "hook": "Jerma decided to limit test the animals in GTA 6",
+  "hook": "Jerma found the funniest physics glitch in GTA 6",
   "captions": {
-    "x": "Jerma985 tested what happens when you interact with flamingos in GTA 6 and immediately regretted it. 🦩\n\n🎥 Jerma985 on Twitch",
-    "tiktok": "Jerma985 tested what happens when you interact with flamingos in GTA 6 and immediately regretted it. 🦩 🎥 Jerma985 on Twitch #GTA6 #GTAVI #ViceCity",
-    "youtube": "Jerma985 tested what happens when you interact with flamingos in GTA 6 and immediately regretted it. 🦩 🎥 Jerma985 on Twitch #GTA6 #GTAVI #ViceCity",
-    "instagram": "Jerma985 tested what happens when you interact with flamingos in GTA 6 and immediately regretted it. 🦩\n\n🎥 Jerma985 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+    "x": "Jerma985 stepped on a pile of electric scooters and immediately got launched into space 🚀\n\n🎥 Jerma985 on Twitch",
+    "tiktok": "Jerma985 stepped on a pile of electric scooters and immediately got launched into space 🚀 🎥 Jerma985 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Jerma985 stepped on a pile of electric scooters and immediately got launched into space 🚀 🎥 Jerma985 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Jerma985 stepped on a pile of electric scooters and immediately got launched into space 🚀\n\n🎥 Jerma985 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
   },
-  "youtube_title": "Jerma985 limit testing animals in GTA 6",
+  "youtube_title": "Jerma launches into orbit on a scooter in GTA 6",
   "judge": {
     "complete": true,
-    "quality": 8,
-    "confidence": 0.92,
+    "quality": 9,
+    "confidence": 0.95,
     "reasons": [],
-    "what": "Jerma985 jumps into a flamingo enclosure in GTA 6 to limit test animal interactions, kicks a flamingo, and immediately feels guilty.",
+    "what": "Lucia steps on a pile of electric scooters on the street and instantly gets launched into orbit, resulting in a funny Wasted screen while Jerma laughs.",
     "model": "gemini-3.6-flash",
     "layout": "stack"
   },
   "source": {
-    "subs": [
-      {
-        "start": 5,
-        "end": 7,
-        "text": "Alright I'm just limit testing."
-      },
-      {
-        "start": 7,
-        "end": 9.5,
-        "text": "I'm just limit testing."
-      },
-      {
-        "start": 9.5,
-        "end": 11.5,
-        "text": "I'm just limit testing."
-      },
-      {
-        "start": 25.5,
-        "end": 27,
-        "text": "Oh my god."
-      },
-      {
-        "start": 27,
-        "end": 29,
-        "text": "That felt so awful."
-      },
-      {
-        "start": 29,
-        "end": 31,
-        "text": "I hated that."
-      },
-      {
-        "start": 31,
-        "end": 33,
-        "text": "I hated that, dude."
-      },
-      {
-        "start": 33,
-        "end": 35.5,
-        "text": "I've beat up all my needs in this game."
-      }
-    ],
-    "file": "media/raw/tw_TsundereBoringEagleKippa-XGWvgbWgxYhHN-kV.mp4",
-    "start": 4.2,
-    "end": 36,
+    "subs": [],
+    "file": "media/raw/tw_NaiveSparklyUdonFrankerZ-rpI4_iQmc8uEIRA4.mp4",
+    "start": 0,
+    "end": 12,
     "credit": "twitch.tv/jerma985",
-    "caption": "Instant regret in GTA 6",
-    "url": "https://www.twitch.tv/jerma985/clip/TsundereBoringEagleKippa-XGWvgbWgxYhHN-kV",
+    "caption": "Scooter physics in GTA 6",
+    "url": "https://www.twitch.tv/jerma985/clip/NaiveSparklyUdonFrankerZ-rpI4_iQmc8uEIRA4",
     "twitch": "jerma985",
-    "views": 464,
+    "views": 820,
     "layout": {
       "layout": "stack",
       "cam": {
         "h": 0.25,
-        "w": 0.16,
-        "x": 0.01,
-        "y": 0.51
+        "w": 0.14,
+        "x": 0,
+        "y": 0.48
       }
     }
   },
-  "notes": "quality 8/10. Jerma985 jumps into a flamingo enclosure in GTA 6 to limit test animal interactions, kicks a flamingo, and immediately feels guilty. Source: https://www.twitch.tv/jerma985/clip/TsundereBoringEagleKippa-XGWvgbWgxYhHN-kV (464 views). Change the on-screen hook with: hook S237: NEW TEXT"
+  "notes": "quality 9/10; text flags: glitch, exploit, mod or cheat. Lucia steps on a pile of electric scooters on the street and instantly gets launched into orbit, resulting in a funny Wasted screen while Jerma laughs. Source: https://www.twitch.tv/jerma985/clip/NaiveSparklyUdonFrankerZ-rpI4_iQmc8uEIRA4 (820 views). Change the on-screen hook with: hook S237: NEW TEXT"
 }

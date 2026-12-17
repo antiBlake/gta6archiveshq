@@ -115,5 +115,13 @@
     ]
   },
   "channel_url": "https://www.youtube.com/channel/UCiK8I2p78pO9covHcrC5HSQ",
-  "notes": "GTA 5 vs GTA 6 comparison, footage from Sanflix: https://www.youtube.com/watch?v=q2l5pKwt9Lk"
+  "notes": "GTA 5 vs GTA 6 comparison, footage from Sanflix: https://www.youtube.com/watch?v=q2l5pKwt9Lk",
+  "buffer": {
+    "youtube": {
+      "direct": true,
+      "videoId": "B5ip8hMjIYE",
+      "url": "https://www.youtube.com/shorts/B5ip8hMjIYE",
+      "dueAt": "2026-12-17T16:00:00.000Z"
+    }
+  }
 }

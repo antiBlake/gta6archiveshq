@@ -71,5 +71,13 @@
   },
   "notes": "quality 8/10. A streamer explores a spooky hole in GTA 6 and gets suddenly jumpscared by an enemy. From Top Gaming Plays: https://youtu.be/Cd6LiqMkumU?t=1332 (found by search). Change the on-screen hook with: hook C12: NEW TEXT",
   "channel_url": "https://www.youtube.com/channel/UCY-iLo3GF_KDoYbfZ0Dqg9Q",
-  "auto_approved": true
+  "auto_approved": true,
+  "buffer": {
+    "youtube": {
+      "direct": true,
+      "videoId": "2TtCNFCrzQg",
+      "url": "https://www.youtube.com/shorts/2TtCNFCrzQg",
+      "dueAt": "2026-12-18T16:00:00.000Z"
+    }
+  }
 }

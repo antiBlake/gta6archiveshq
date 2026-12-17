@@ -1,0 +1,86 @@
+{
+  "id": "S236",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-17T14:00:00+01:00",
+  "credit": "Stormfall33",
+  "category": "streamer",
+  "media": "media/edits/S236.mp4",
+  "media_x": "media/edits/S236_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S236.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S236_x.mp4",
+  "hook": "This GTA 6 NPC abandoned his girlfriend instantly",
+  "captions": {
+    "x": "Stormfall33 couldn't believe how fast this GTA 6 NPC abandoned his girlfriend 🚗\n\n🎥 Stormfall33 on Twitch",
+    "tiktok": "Stormfall33 couldn't believe how fast this GTA 6 NPC abandoned his girlfriend 🚗 🎥 Stormfall33 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Stormfall33 couldn't believe how fast this GTA 6 NPC abandoned his girlfriend 🚗 🎥 Stormfall33 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Stormfall33 couldn't believe how fast this GTA 6 NPC abandoned his girlfriend 🚗\n\n🎥 Stormfall33 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 NPC Abandons Girlfriend After Fight",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.92,
+    "reasons": [],
+    "what": "After Jason knocks out a woman in GTA 6, her male companion begs to leave, jumps into his SUV, and drives away, leaving her on the street while streamer Stormfall33 laughs uncontrollably.",
+    "model": "gemini-3.5-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 14.16,
+        "end": 15.68,
+        "text": "Just let me leave..."
+      },
+      {
+        "start": 15.68,
+        "end": 17.64,
+        "text": "...and we can both walk away."
+      },
+      {
+        "start": 17.64,
+        "end": 19.34,
+        "text": "He's terrified!"
+      },
+      {
+        "start": 19.34,
+        "end": 22.86,
+        "text": "You're gonna leave your girl on the floor?!"
+      },
+      {
+        "start": 22.86,
+        "end": 26.24,
+        "text": "You're just gonna leave her?!"
+      },
+      {
+        "start": 26.84,
+        "end": 29,
+        "text": "Oh my god."
+      },
+      {
+        "start": 29,
+        "end": 31.86,
+        "text": "Sorry babe, I ain't taking that!"
+      }
+    ],
+    "file": "media/raw/tw_ScaryBoredAppleNononoCat-Qjk6rnx_eJS2LVOw.mp4",
+    "start": 13.7,
+    "end": 35.8,
+    "credit": "twitch.tv/stormfall33",
+    "caption": "He really left her behind",
+    "url": "https://www.twitch.tv/stormfall33/clip/ScaryBoredAppleNononoCat-Qjk6rnx_eJS2LVOw",
+    "twitch": "stormfall33",
+    "views": 328,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. After Jason knocks out a woman in GTA 6, her male companion begs to leave, jumps into his SUV, and drives away, leaving her on the street while streamer Stormfall33 laughs uncontrollably. Source: https://www.twitch.tv/stormfall33/clip/ScaryBoredAppleNononoCat-Qjk6rnx_eJS2LVOw (328 views). Change the on-screen hook with: hook S236: NEW TEXT"
+}

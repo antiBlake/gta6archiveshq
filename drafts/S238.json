@@ -1,0 +1,92 @@
+{
+  "id": "S238",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-17T20:00:00+01:00",
+  "credit": "Jerma985",
+  "category": "streamer",
+  "media": "media/edits/S238.mp4",
+  "media_x": "media/edits/S238_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S238.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S238_x.mp4",
+  "hook": "Jerma immediately regrets limit testing in GTA 6",
+  "captions": {
+    "x": "Jerma tried limit testing the GTA 6 wildlife and felt instant guilt 🦩\n\n🎥 Jerma985 on Twitch",
+    "tiktok": "Jerma tried limit testing the GTA 6 wildlife and felt instant guilt 🦩 🎥 Jerma985 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Jerma tried limit testing the GTA 6 wildlife and felt instant guilt 🦩 🎥 Jerma985 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Jerma tried limit testing the GTA 6 wildlife and felt instant guilt 🦩\n\n🎥 Jerma985 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Jerma985 tests GTA 6 animal physics",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Jerma jumps into a flamingo enclosure in GTA 6 to kick one, then immediately regrets it and runs away feeling awful.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5.2,
+        "end": 6.8,
+        "text": "Alright I'm just"
+      },
+      {
+        "start": 6.8,
+        "end": 8.5,
+        "text": "limit testing."
+      },
+      {
+        "start": 8.5,
+        "end": 10.5,
+        "text": "I'm just limit testing."
+      },
+      {
+        "start": 27,
+        "end": 28.2,
+        "text": "That felt so awful."
+      },
+      {
+        "start": 28.2,
+        "end": 30,
+        "text": "I hated that."
+      },
+      {
+        "start": 30,
+        "end": 32,
+        "text": "I hated that, dude."
+      },
+      {
+        "start": 32,
+        "end": 35,
+        "text": "I've beat up f***ing everything."
+      }
+    ],
+    "file": "media/raw/tw_TsundereBoringEagleKippa-XGWvgbWgxYhHN-kV.mp4",
+    "start": 4.2,
+    "end": 36,
+    "credit": "twitch.tv/jerma985",
+    "caption": "Instant regret in GTA 6",
+    "url": "https://www.twitch.tv/jerma985/clip/TsundereBoringEagleKippa-XGWvgbWgxYhHN-kV",
+    "twitch": "jerma985",
+    "views": 570,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.26,
+        "w": 0.16,
+        "x": 0.005,
+        "y": 0.55
+      }
+    }
+  },
+  "notes": "quality 8/10. Jerma jumps into a flamingo enclosure in GTA 6 to kick one, then immediately regrets it and runs away feeling awful. Source: https://www.twitch.tv/jerma985/clip/TsundereBoringEagleKippa-XGWvgbWgxYhHN-kV (570 views). Change the on-screen hook with: hook S238: NEW TEXT"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "S235",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-17T11:00:00+01:00",
+  "credit": "Jerma985",
+  "category": "streamer",
+  "media": "media/edits/S235.mp4",
+  "media_x": "media/edits/S235_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S235.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S235_x.mp4",
+  "hook": "Jerma could not handle this sudden GTA 6 explosion",
+  "captions": {
+    "x": "Jerma985 could not stop laughing after a simple pool fight turned into chaos in GTA 6. 💥\n\n🎥 Jerma985 on Twitch",
+    "tiktok": "Jerma985 could not stop laughing after a simple pool fight turned into chaos in GTA 6. 💥 🎥 Jerma985 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Jerma985 could not stop laughing after a simple pool fight turned into chaos in GTA 6. 💥 🎥 Jerma985 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Jerma985 could not stop laughing after a simple pool fight turned into chaos in GTA 6. 💥\n\n🎥 Jerma985 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Jerma985 insane GTA 6 pool explosion reaction",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Jerma985 gets into a pool brawl in GTA 6 that triggers an explosive propane tank explosion, sending him into hysterical laughter.",
+    "model": "gemini-3.5-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 4,
+        "end": 6,
+        "text": "She's grabbing the gun!"
+      },
+      {
+        "start": 18,
+        "end": 19.5,
+        "text": "Why did she shoot?"
+      },
+      {
+        "start": 20,
+        "end": 22,
+        "text": "Why did he shoot her?"
+      },
+      {
+        "start": 23,
+        "end": 24,
+        "text": "Why did he..."
+      }
+    ],
+    "file": "media/raw/tw_HelpfulPreciousGarageMoreCowbell-Uq69vs5ZjJkEIi3R.mp4",
+    "start": 2.7,
+    "end": 24,
+    "credit": "twitch.tv/jerma985",
+    "caption": "Jerma lost it at this explosion",
+    "url": "https://www.twitch.tv/jerma985/clip/HelpfulPreciousGarageMoreCowbell-Uq69vs5ZjJkEIi3R",
+    "twitch": "jerma985",
+    "views": 1141,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.28,
+        "w": 0.16,
+        "x": 0,
+        "y": 0.58
+      }
+    }
+  },
+  "notes": "quality 8/10. Jerma985 gets into a pool brawl in GTA 6 that triggers an explosive propane tank explosion, sending him into hysterical laughter. Source: https://www.twitch.tv/jerma985/clip/HelpfulPreciousGarageMoreCowbell-Uq69vs5ZjJkEIi3R (1141 views). Change the on-screen hook with: hook S235: NEW TEXT"
+}

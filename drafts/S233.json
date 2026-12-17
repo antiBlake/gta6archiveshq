@@ -1,0 +1,66 @@
+{
+  "id": "S233",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-17T08:00:00+01:00",
+  "credit": "DizzyKitten",
+  "category": "streamer",
+  "media": "media/edits/S233.mp4",
+  "media_x": "media/edits/S233_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S233.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-17_S233_x.mp4",
+  "hook": "DizzyKitten tried driving through Leaf Links in GTA 6",
+  "captions": {
+    "x": "DizzyKitten tried to drive through Leaf Links in GTA 6 but ended up in a pond 🚗\n\n🎥 DizzyKitten on Twitch",
+    "tiktok": "DizzyKitten tried to drive through Leaf Links in GTA 6 but ended up in a pond 🚗 🎥 DizzyKitten on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "DizzyKitten tried to drive through Leaf Links in GTA 6 but ended up in a pond 🚗 🎥 DizzyKitten on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "DizzyKitten tried to drive through Leaf Links in GTA 6 but ended up in a pond 🚗\n\n🎥 DizzyKitten on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "DizzyKitten Leaf Links crash in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "DizzyKitten crashes into another car near Leaf Links in GTA 6, asks people not to call the cops, and then drives straight into a decorative pond.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5.12,
+        "end": 6.88,
+        "text": "Leaf Links."
+      },
+      {
+        "start": 7.32,
+        "end": 9.44,
+        "text": "Okay, I didn't..."
+      },
+      {
+        "start": 13.52,
+        "end": 15.52,
+        "text": "Please don't call the cops on me!"
+      }
+    ],
+    "file": "media/raw/tw_RefinedScaryGnatM4xHeh-NojuFXkrCWJu_tEh.mp4",
+    "start": 0,
+    "end": 21,
+    "credit": "twitch.tv/dizzykitten",
+    "caption": "Driving at Leaf Links in GTA 6",
+    "url": "https://www.twitch.tv/dizzykitten/clip/RefinedScaryGnatM4xHeh-NojuFXkrCWJu_tEh",
+    "twitch": "dizzykitten",
+    "views": 559,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. DizzyKitten crashes into another car near Leaf Links in GTA 6, asks people not to call the cops, and then drives straight into a decorative pond. Source: https://www.twitch.tv/dizzykitten/clip/RefinedScaryGnatM4xHeh-NojuFXkrCWJu_tEh (559 views). Change the on-screen hook with: hook S233: NEW TEXT"
+}

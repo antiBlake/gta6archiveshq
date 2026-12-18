@@ -1,0 +1,82 @@
+{
+  "id": "S242",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-18T09:00:00+01:00",
+  "credit": "Bebahan",
+  "category": "streamer",
+  "media": "media/edits/S242.mp4",
+  "media_x": "media/edits/S242_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-18_S242.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-18_S242_x.mp4",
+  "hook": "Bebahan finds out robbing banks in GTA 6 isn't easy",
+  "captions": {
+    "x": "Bebahan thought she was getting away clean but the traffic had other plans. 💰\n\n🎥 Bebahan on Twitch",
+    "tiktok": "Bebahan thought she was getting away clean but the traffic had other plans. 💰 🎥 Bebahan on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Bebahan thought she was getting away clean but the traffic had other plans. 💰 🎥 Bebahan on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Bebahan thought she was getting away clean but the traffic had other plans. 💰\n\n🎥 Bebahan on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Bank robbery and police chase in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Bebahan robs a bank safe and attempts a getaway in a heavily damaged car while being chased by police.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 14.2,
+        "end": 15.8,
+        "text": "Greedy Han..."
+      },
+      {
+        "start": 20.2,
+        "end": 22,
+        "text": "I'm not going for just 2,000,"
+      },
+      {
+        "start": 22,
+        "end": 23.5,
+        "text": "that's ridiculous."
+      },
+      {
+        "start": 40.5,
+        "end": 42,
+        "text": "Why would you brake?!"
+      },
+      {
+        "start": 42.2,
+        "end": 43.5,
+        "text": "Oh my god!"
+      }
+    ],
+    "file": "media/raw/tw_StrongWittyTruffleHumbleLife-nNSLPvT9k5gQ9gM4.mp4",
+    "start": 12.7,
+    "end": 45.8,
+    "credit": "twitch.tv/bebahan",
+    "caption": "Getting the bag in GTA 6",
+    "url": "https://www.twitch.tv/bebahan/clip/StrongWittyTruffleHumbleLife-nNSLPvT9k5gQ9gM4",
+    "twitch": "bebahan",
+    "views": 365,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.315,
+        "w": 0.178,
+        "x": 0.007,
+        "y": 0.285
+      }
+    }
+  },
+  "notes": "quality 7/10. Bebahan robs a bank safe and attempts a getaway in a heavily damaged car while being chased by police. Source: https://www.twitch.tv/bebahan/clip/StrongWittyTruffleHumbleLife-nNSLPvT9k5gQ9gM4 (365 views). Change the on-screen hook with: hook S242: NEW TEXT"
+}

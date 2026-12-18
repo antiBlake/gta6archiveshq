@@ -1,0 +1,82 @@
+{
+  "id": "S244",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-18T11:00:00+01:00",
+  "credit": "Peter",
+  "category": "streamer",
+  "media": "media/edits/S244.mp4",
+  "media_x": "media/edits/S244_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-18_S244.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-18_S244_x.mp4",
+  "hook": "This GTA 6 mission fail came completely out of nowhere",
+  "captions": {
+    "x": "Peter was just trying to follow Yago when a cop ruined everything. 🚓\n\n🎥 Peter on Twitch",
+    "tiktok": "Peter was just trying to follow Yago when a cop ruined everything. 🚓 🎥 Peter on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Peter was just trying to follow Yago when a cop ruined everything. 🚓 🎥 Peter on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Peter was just trying to follow Yago when a cop ruined everything. 🚓\n\n🎥 Peter on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Instant cop crash mission fail in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "While following Yago during a GTA 6 mission, a police car out of nowhere T-bones Yago's car, instantly failing the mission.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 6.8,
+        "end": 8.5,
+        "text": "What the f*** happened back there?"
+      },
+      {
+        "start": 8.9,
+        "end": 10.5,
+        "text": "I'll explain later, bro."
+      },
+      {
+        "start": 10.6,
+        "end": 12.5,
+        "text": "Right now we gotta get out of here."
+      },
+      {
+        "start": 20.2,
+        "end": 22,
+        "text": "That is so..."
+      },
+      {
+        "start": 22.1,
+        "end": 24.8,
+        "text": "...insanely unfair."
+      }
+    ],
+    "file": "media/raw/tw_DeterminedAnimatedPanNotATK-9oL59z2yRgG9yfHS.mp4",
+    "start": 5.2,
+    "end": 26,
+    "credit": "twitch.tv/peter",
+    "caption": "Unfair GTA 6 mission fail",
+    "url": "https://www.twitch.tv/peter/clip/DeterminedAnimatedPanNotATK-9oL59z2yRgG9yfHS",
+    "twitch": "peter",
+    "views": 300,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.31,
+        "w": 0.19,
+        "x": 0.79,
+        "y": 0.67
+      }
+    }
+  },
+  "notes": "quality 8/10. While following Yago during a GTA 6 mission, a police car out of nowhere T-bones Yago's car, instantly failing the mission. Source: https://www.twitch.tv/peter/clip/DeterminedAnimatedPanNotATK-9oL59z2yRgG9yfHS (300 views). Change the on-screen hook with: hook S244: NEW TEXT"
+}

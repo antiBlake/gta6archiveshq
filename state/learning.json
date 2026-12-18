@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T23:29:45.432Z",
-  "posts": 241,
+  "updated": "2026-12-18T23:31:01.467Z",
+  "posts": 242,
   "platforms": {
     "tiktok": {
       "median_engagement": 2,
@@ -12,7 +12,7 @@
     },
     "youtube": {
       "median_engagement": 13,
-      "posts": 41
+      "posts": 42
     }
   },
   "streamer": {
@@ -252,11 +252,11 @@
   "source": {
     "creator": {
       "n": 13,
-      "score": 1.5
+      "score": 1.75
     },
     "comparison": {
-      "n": 1,
-      "score": 0.77
+      "n": 2,
+      "score": 0.63
     },
     "compilation": {
       "n": 2,
@@ -281,7 +281,7 @@
       "score": 5.58
     },
     "statement": {
-      "n": 179,
+      "n": 180,
       "score": 0.02
     },
     "setup-payoff": {
@@ -290,12 +290,12 @@
     },
     "tip": {
       "n": 22,
-      "score": 54.54
+      "score": 55.49
     }
   },
   "length": {
     "≤20s": {
-      "n": 122,
+      "n": 123,
       "score": 0.17
     },
     "21-35s": {
@@ -361,8 +361,8 @@
       "score": 1
     },
     "17": {
-      "n": 20,
-      "score": 1.54
+      "n": 21,
+      "score": 0.6
     },
     "18": {
       "n": 12,
@@ -405,8 +405,8 @@
     {
       "hook": "GTA 6 horses have the exact same physics as RDR2",
       "platform": "youtube",
-      "views": 6351,
-      "score": 785.5
+      "views": 6370,
+      "score": 786.9
     },
     {
       "hook": "This GTA 6 mission failure is a classic reference",

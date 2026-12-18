@@ -1,0 +1,91 @@
+{
+  "id": "S245",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-18T15:00:00+01:00",
+  "credit": "muvaellaivy",
+  "category": "streamer",
+  "media": "media/edits/S245.mp4",
+  "media_x": "media/edits/S245_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-18_S245.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-18_S245_x.mp4",
+  "hook": "She fired one shot and the whole town panicked",
+  "captions": {
+    "x": "muvaellaivy could not believe how much the NPCs panicked after just one warning shot. 🛵\n\n🎥 muvaellaivy on Twitch",
+    "tiktok": "muvaellaivy could not believe how much the NPCs panicked after just one warning shot. 🛵 🎥 muvaellaivy on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "muvaellaivy could not believe how much the NPCs panicked after just one warning shot. 🛵 🎥 muvaellaivy on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "muvaellaivy could not believe how much the NPCs panicked after just one warning shot. 🛵\n\n🎥 muvaellaivy on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 NPC reaction after firing a warning shot",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "muvaellaivy shoots once in a hair salon and rides away on a motorcycle while GTA 6 NPCs panic around her.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 12.5,
+        "end": 14.5,
+        "text": "I was just trying to scare them."
+      },
+      {
+        "start": 15,
+        "end": 16.8,
+        "text": "Oh my god, everybody's going crazy here."
+      },
+      {
+        "start": 17,
+        "end": 19,
+        "text": "This was supposed to be a good neighborhood."
+      },
+      {
+        "start": 20.5,
+        "end": 22.2,
+        "text": "Guys, it's just a f***ing gun."
+      },
+      {
+        "start": 22.5,
+        "end": 24,
+        "text": "You've never been to the Bronx?"
+      },
+      {
+        "start": 24.8,
+        "end": 26.5,
+        "text": "You've never been to the boogie down Bronx?"
+      },
+      {
+        "start": 27,
+        "end": 29,
+        "text": "They always shooting there! Pa-pa! Pa-pa!"
+      },
+      {
+        "start": 29.2,
+        "end": 30,
+        "text": "Ping-ping!"
+      }
+    ],
+    "file": "media/raw/tw_QuaintSlickYamMrDestructoid-gweX3mZb1j8xkiYV.mp4",
+    "start": 9.7,
+    "end": 30,
+    "credit": "twitch.tv/muvaellaivy",
+    "caption": "Average GTA 6 neighborhood",
+    "url": "https://www.twitch.tv/muvaellaivy/clip/QuaintSlickYamMrDestructoid-gweX3mZb1j8xkiYV",
+    "twitch": "muvaellaivy",
+    "views": 303,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 7/10. muvaellaivy shoots once in a hair salon and rides away on a motorcycle while GTA 6 NPCs panic around her. Source: https://www.twitch.tv/muvaellaivy/clip/QuaintSlickYamMrDestructoid-gweX3mZb1j8xkiYV (303 views). Change the on-screen hook with: hook S245: NEW TEXT"
+}

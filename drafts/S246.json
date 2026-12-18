@@ -1,0 +1,72 @@
+{
+  "id": "S246",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-18T16:00:00+01:00",
+  "credit": "Apollolol",
+  "category": "streamer",
+  "media": "media/edits/S246.mp4",
+  "media_x": "media/edits/S246_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-18_S246.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-18_S246_x.mp4",
+  "hook": "Apollolol thought she had this stunt jump in the bag",
+  "captions": {
+    "x": "Apollolol really thought she was clearing that billboard jump 💀\n\n🎥 Apollolol on Twitch",
+    "tiktok": "Apollolol really thought she was clearing that billboard jump 💀 🎥 Apollolol on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Apollolol really thought she was clearing that billboard jump 💀 🎥 Apollolol on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Apollolol really thought she was clearing that billboard jump 💀\n\n🎥 Apollolol on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Apollolol FAILS Insane Billboard Stunt Jump in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "Apollolol attempts a motorcycle stunt jump through a bagel billboard but crashes into the highway divider and dies.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1.2,
+        "end": 2.9,
+        "text": "Oh we're going through the hole!"
+      },
+      {
+        "start": 3,
+        "end": 4.1,
+        "text": "Oh my God!"
+      },
+      {
+        "start": 4.2,
+        "end": 5.5,
+        "text": "Dive into our hole!"
+      }
+    ],
+    "file": "media/raw/tw_GeniusPuzzledTitanNotLikeThis-iziax1QnsaVWQrv1.mp4",
+    "start": 0.2,
+    "end": 12.8,
+    "credit": "twitch.tv/apollolol",
+    "caption": "Billboard jump went wrong",
+    "url": "https://www.twitch.tv/apollolol/clip/GeniusPuzzledTitanNotLikeThis-iziax1QnsaVWQrv1",
+    "twitch": "apollolol",
+    "views": 309,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.53,
+        "w": 0.22,
+        "x": 0,
+        "y": 0.23
+      }
+    }
+  },
+  "notes": "quality 8/10. Apollolol attempts a motorcycle stunt jump through a bagel billboard but crashes into the highway divider and dies. Source: https://www.twitch.tv/apollolol/clip/GeniusPuzzledTitanNotLikeThis-iziax1QnsaVWQrv1 (309 views). Change the on-screen hook with: hook S246: NEW TEXT"
+}

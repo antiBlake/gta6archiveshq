@@ -1,0 +1,66 @@
+{
+  "id": "S247",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-18T21:00:00+01:00",
+  "credit": "muvaellaivy",
+  "category": "streamer",
+  "media": "media/edits/S247.mp4",
+  "media_x": "media/edits/S247_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-18_S247.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-18_S247_x.mp4",
+  "hook": "This GTA 6 stunt jump gave her way too much air time",
+  "captions": {
+    "x": "muvaellaivy launched off a rooftop stunt jump in GTA 6 and somehow survived the landing 🏍️\n\n🎥 muvaellaivy on Twitch",
+    "tiktok": "muvaellaivy launched off a rooftop stunt jump in GTA 6 and somehow survived the landing 🏍️ 🎥 muvaellaivy on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "muvaellaivy launched off a rooftop stunt jump in GTA 6 and somehow survived the landing 🏍️ 🎥 muvaellaivy on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "muvaellaivy launched off a rooftop stunt jump in GTA 6 and somehow survived the landing 🏍️\n\n🎥 muvaellaivy on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Rooftop stunt jump fail in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.92,
+    "reasons": [],
+    "what": "A GTA 6 streamer hits a rooftop stunt jump on a dirt bike, gets huge air time, and lands hard on the street below.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 11.2,
+        "end": 13,
+        "text": "Wait! Bro, hold on."
+      },
+      {
+        "start": 13.1,
+        "end": 15,
+        "text": "That's not fair. That's not fair."
+      },
+      {
+        "start": 15.1,
+        "end": 17.5,
+        "text": "Are you serious?"
+      }
+    ],
+    "file": "media/raw/tw_ColdbloodedSpookyHummingbirdSwiftRage-BieocPPSBjJI0sJB.mp4",
+    "start": 0.7,
+    "end": 18.8,
+    "credit": "twitch.tv/muvaellaivy",
+    "caption": "Massive GTA 6 stunt jump",
+    "url": "https://www.twitch.tv/muvaellaivy/clip/ColdbloodedSpookyHummingbirdSwiftRage-BieocPPSBjJI0sJB",
+    "twitch": "muvaellaivy",
+    "views": 312,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. A GTA 6 streamer hits a rooftop stunt jump on a dirt bike, gets huge air time, and lands hard on the street below. Source: https://www.twitch.tv/muvaellaivy/clip/ColdbloodedSpookyHummingbirdSwiftRage-BieocPPSBjJI0sJB (312 views). Change the on-screen hook with: hook S247: NEW TEXT"
+}

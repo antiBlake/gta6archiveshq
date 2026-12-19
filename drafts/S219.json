@@ -73,5 +73,9 @@
       }
     }
   },
-  "notes": "quality 9/10. Dahlia crashes her motorcycle into the back of a pickup truck and perfectly lands inside the truck bed. Source: https://www.twitch.tv/dahlia/clip/RealAveragePanSeemsGood-KpTY2LnokejsK3A8 (316 views). Change the on-screen hook with: hook S219: NEW TEXT"
+  "notes": "quality 9/10. Dahlia crashes her motorcycle into the back of a pickup truck and perfectly lands inside the truck bed. Source: https://www.twitch.tv/dahlia/clip/RealAveragePanSeemsGood-KpTY2LnokejsK3A8 (316 views). Change the on-screen hook with: hook S219: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

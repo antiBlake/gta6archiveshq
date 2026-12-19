@@ -63,5 +63,9 @@
       }
     }
   },
-  "notes": "quality 8/10. A player crashes their motorcycle into a pickup truck on a bridge and lands perfectly inside the truck bed, accidentally catching a ride. Source: https://www.twitch.tv/dahlia/clip/MoistStylishWoodpeckerKappaClaus-fbxxMvhcZJY7c5kF (319 views). Change the on-screen hook with: hook S216: NEW TEXT"
+  "notes": "quality 8/10. A player crashes their motorcycle into a pickup truck on a bridge and lands perfectly inside the truck bed, accidentally catching a ride. Source: https://www.twitch.tv/dahlia/clip/MoistStylishWoodpeckerKappaClaus-fbxxMvhcZJY7c5kF (319 views). Change the on-screen hook with: hook S216: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

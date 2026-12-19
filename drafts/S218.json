@@ -62,5 +62,8 @@
       "layout": "full"
     }
   },
-  "notes": "quality 7/10. Streamer Dahlia jams to the GTA 6 radio on a motorcycle before crashing into a bridge wall and falling into Pelican River. Source: https://www.twitch.tv/dahlia/clip/ZanyArtisticDiscKappaWealth-qIlUeFOZF1oQbrww (301 views). Change the on-screen hook with: hook S218: NEW TEXT"
+  "notes": "quality 7/10. Streamer Dahlia jams to the GTA 6 radio on a motorcycle before crashing into a bridge wall and falling into Pelican River. Source: https://www.twitch.tv/dahlia/clip/ZanyArtisticDiscKappaWealth-qIlUeFOZF1oQbrww (301 views). Change the on-screen hook with: hook S218: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

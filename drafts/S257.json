@@ -1,0 +1,71 @@
+{
+  "id": "S257",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-20T12:00:00+01:00",
+  "credit": "DizzyKitten",
+  "category": "streamer",
+  "media": "media/edits/S257.mp4",
+  "media_x": "media/edits/S257_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-19_S257.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-19_S257_x.mp4",
+  "hook": "DizzyKitten thought she finally found a clear road in GTA 6",
+  "captions": {
+    "x": "DizzyKitten's GTA 6 getaway came to a sudden end 😅\n\n🎥 DizzyKitten on Twitch",
+    "tiktok": "DizzyKitten's GTA 6 getaway came to a sudden end 😅 🎥 DizzyKitten on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "DizzyKitten's GTA 6 getaway came to a sudden end 😅 🎥 DizzyKitten on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "DizzyKitten's GTA 6 getaway came to a sudden end 😅\n\n🎥 DizzyKitten on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "DizzyKitten gets wasted during GTA 6 getaway",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "DizzyKitten attempts to escape the police on a straightaway in GTA 6, but crashes at an intersection and gets instantly wasted.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 2,
+        "text": "seems like there's still a lot of turns."
+      },
+      {
+        "start": 2.5,
+        "end": 5,
+        "text": "Okay, I think this is a straightaway."
+      },
+      {
+        "start": 10,
+        "end": 11.5,
+        "text": "Oh, did I hit..."
+      },
+      {
+        "start": 11.5,
+        "end": 13,
+        "text": "Is that Jason?!"
+      }
+    ],
+    "file": "media/raw/tw_SpeedySuccessfulKuduDerp-8iIVCCF9e_7sBNUt.mp4",
+    "start": 0,
+    "end": 20.3,
+    "credit": "twitch.tv/dizzykitten",
+    "caption": "Famous last words",
+    "url": "https://www.twitch.tv/dizzykitten/clip/SpeedySuccessfulKuduDerp-8iIVCCF9e_7sBNUt",
+    "twitch": "dizzykitten",
+    "views": 316,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. DizzyKitten attempts to escape the police on a straightaway in GTA 6, but crashes at an intersection and gets instantly wasted. Source: https://www.twitch.tv/dizzykitten/clip/SpeedySuccessfulKuduDerp-8iIVCCF9e_7sBNUt (316 views). Change the on-screen hook with: hook S257: NEW TEXT"
+}

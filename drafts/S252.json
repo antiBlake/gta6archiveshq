@@ -1,0 +1,82 @@
+{
+  "id": "S252",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-20T09:00:00+01:00",
+  "credit": "Peter",
+  "category": "streamer",
+  "media": "media/edits/S252.mp4",
+  "media_x": "media/edits/S252_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-19_S252.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-19_S252_x.mp4",
+  "hook": "Lucia was not a fan of Jason's new hat",
+  "captions": {
+    "x": "Peter asked Lucia what she thought of his outfit and immediately regretted it 😂\n\n🎥 Peter on Twitch",
+    "tiktok": "Peter asked Lucia what she thought of his outfit and immediately regretted it 😂 🎥 Peter on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Peter asked Lucia what she thought of his outfit and immediately regretted it 😂 🎥 Peter on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Peter asked Lucia what she thought of his outfit and immediately regretted it 😂\n\n🎥 Peter on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Lucia Reacts to Jason's Hat in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Jason asks Lucia what she thinks of his hat, and streamer Peter loses his mind laughing when Lucia completely roasts his outfit.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 4.5,
+        "end": 6,
+        "text": "Thanks babe."
+      },
+      {
+        "start": 6.2,
+        "end": 8.6,
+        "text": "What do you think of this hat babe?"
+      },
+      {
+        "start": 8.8,
+        "end": 10.8,
+        "text": "Come on, don't do that."
+      },
+      {
+        "start": 13,
+        "end": 15.2,
+        "text": "I'm sorry, did she say"
+      },
+      {
+        "start": 15.2,
+        "end": 17.5,
+        "text": "don't do that?"
+      }
+    ],
+    "file": "media/raw/tw_InspiringFineKiwiAMPTropPunch-4VrQtOoYfycYumKr.mp4",
+    "start": 4.2,
+    "end": 20,
+    "credit": "twitch.tv/peter",
+    "caption": "Lucia hates the hat",
+    "url": "https://www.twitch.tv/peter/clip/InspiringFineKiwiAMPTropPunch-4VrQtOoYfycYumKr",
+    "twitch": "peter",
+    "views": 306,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.38,
+        "w": 0.18,
+        "x": 0.81,
+        "y": 0.61
+      }
+    }
+  },
+  "notes": "quality 8/10. Jason asks Lucia what she thinks of his hat, and streamer Peter loses his mind laughing when Lucia completely roasts his outfit. Source: https://www.twitch.tv/peter/clip/InspiringFineKiwiAMPTropPunch-4VrQtOoYfycYumKr (306 views). Change the on-screen hook with: hook S252: NEW TEXT"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "S254",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-20T09:00:00+01:00",
+  "credit": "ZoReee",
+  "category": "streamer",
+  "media": "media/edits/S254.mp4",
+  "media_x": "media/edits/S254_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-19_S254.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-19_S254_x.mp4",
+  "hook": "ZoReee gets way too emotional finding a snake in GTA 6",
+  "captions": {
+    "x": "ZoReee got surprisingly attached to a snake she found under a porch in GTA 6 🐍\n\n🎥 ZoReee on Twitch",
+    "tiktok": "ZoReee got surprisingly attached to a snake she found under a porch in GTA 6 🐍 🎥 ZoReee on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "ZoReee got surprisingly attached to a snake she found under a porch in GTA 6 🐍 🎥 ZoReee on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "ZoReee got surprisingly attached to a snake she found under a porch in GTA 6 🐍\n\n🎥 ZoReee on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "ZoReee finds a snake in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "ZoReee checks under a porch in GTA 6 and finds a snake coiled in a nest.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1,
+        "text": "Is that her?"
+      },
+      {
+        "start": 1.8,
+        "end": 3.2,
+        "text": "Is that my snake?"
+      },
+      {
+        "start": 3.3,
+        "end": 5.2,
+        "text": "Did I find my snake?"
+      },
+      {
+        "start": 5.5,
+        "end": 6.8,
+        "text": "Look who's here."
+      },
+      {
+        "start": 7.5,
+        "end": 9.2,
+        "text": "My baby!"
+      },
+      {
+        "start": 12.8,
+        "end": 14,
+        "text": "Oh my god."
+      },
+      {
+        "start": 14.1,
+        "end": 15.6,
+        "text": "Look at my bean."
+      },
+      {
+        "start": 15.8,
+        "end": 17.5,
+        "text": "My bean's all okay."
+      },
+      {
+        "start": 18.5,
+        "end": 19.8,
+        "text": "I'm happy."
+      },
+      {
+        "start": 24.5,
+        "end": 26,
+        "text": "She's all good."
+      },
+      {
+        "start": 26.1,
+        "end": 28,
+        "text": "I think she has some eggs."
+      }
+    ],
+    "file": "media/raw/tw_VainSeductiveKangarooFreakinStinkin-sAmyQ_IaQBNDJItn.mp4",
+    "start": 0,
+    "end": 28.8,
+    "credit": "twitch.tv/zoreee",
+    "caption": "Finding her snake in GTA 6",
+    "url": "https://www.twitch.tv/zoreee/clip/VainSeductiveKangarooFreakinStinkin-sAmyQ_IaQBNDJItn",
+    "twitch": "zoreee",
+    "views": 1769,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.28,
+        "w": 0.18,
+        "x": 0.81,
+        "y": 0.71
+      }
+    }
+  },
+  "notes": "quality 7/10. ZoReee checks under a porch in GTA 6 and finds a snake coiled in a nest. Source: https://www.twitch.tv/zoreee/clip/VainSeductiveKangarooFreakinStinkin-sAmyQ_IaQBNDJItn (1769 views). Change the on-screen hook with: hook S254: NEW TEXT"
+}

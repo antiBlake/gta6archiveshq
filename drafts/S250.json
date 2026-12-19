@@ -1,0 +1,67 @@
+{
+  "id": "S250",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-20T09:00:00+01:00",
+  "credit": "Jerma985",
+  "category": "streamer",
+  "media": "media/edits/S250.mp4",
+  "media_x": "media/edits/S250_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-19_S250.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-19_S250_x.mp4",
+  "hook": "Jerma did not expect the shotgun in GTA 6",
+  "captions": {
+    "x": "Jerma985 completely lost it after this sudden shotgun blast during a chase in GTA 6 😭\n\n🎥 Jerma985 on Twitch",
+    "tiktok": "Jerma985 completely lost it after this sudden shotgun blast during a chase in GTA 6 😭 🎥 Jerma985 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Jerma985 completely lost it after this sudden shotgun blast during a chase in GTA 6 😭 🎥 Jerma985 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Jerma985 completely lost it after this sudden shotgun blast during a chase in GTA 6 😭\n\n🎥 Jerma985 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 police chase shotgun blast Jerma985 reaction",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "During a high-speed police chase in GTA 6, a suspect leans out of a van with a shotgun and blasts the squad car, sending Jerma985 into hysterical laughter.",
+    "model": "gemini-3.7-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 3.4,
+        "text": "Requesting any available units to Key Manto."
+      },
+      {
+        "start": 3.7,
+        "end": 4.8,
+        "text": "Oh!"
+      }
+    ],
+    "file": "media/raw/tw_WiseCogentCourgetteGOWSkull--3njuIy9fLiVbJuB.mp4",
+    "start": 0,
+    "end": 18,
+    "credit": "twitch.tv/jerma985",
+    "caption": "Out of nowhere",
+    "url": "https://www.twitch.tv/jerma985/clip/WiseCogentCourgetteGOWSkull--3njuIy9fLiVbJuB",
+    "twitch": "jerma985",
+    "views": 672,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.24,
+        "w": 0.125,
+        "x": 0,
+        "y": 0.53
+      }
+    }
+  },
+  "notes": "quality 8/10. During a high-speed police chase in GTA 6, a suspect leans out of a van with a shotgun and blasts the squad car, sending Jerma985 into hysterical laughter. Source: https://www.twitch.tv/jerma985/clip/WiseCogentCourgetteGOWSkull--3njuIy9fLiVbJuB (672 views). Change the on-screen hook with: hook S250: NEW TEXT"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "S256",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-20T11:00:00+01:00",
+  "credit": "AdrianaChechik_",
+  "category": "streamer",
+  "media": "media/edits/S256.mp4",
+  "media_x": "media/edits/S256_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-19_S256.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-19_S256_x.mp4",
+  "hook": "AdrianaChechik tried following a boat in GTA 6",
+  "captions": {
+    "x": "AdrianaChechik_ lost control of her bike while tracking the target in GTA 6. 🛵\n\n🎥 AdrianaChechik_ on Twitch",
+    "tiktok": "AdrianaChechik_ lost control of her bike while tracking the target in GTA 6. 🛵 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "AdrianaChechik_ lost control of her bike while tracking the target in GTA 6. 🛵 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "AdrianaChechik_ lost control of her bike while tracking the target in GTA 6. 🛵\n\n🎥 AdrianaChechik_ on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "AdrianaChechik motorcycle crash in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "AdrianaChechik_ crashes her motorcycle into dirt while following a boat in a GTA 6 mission and laughs at the fail.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 10,
+        "end": 12,
+        "text": "Okay, so I'm just following them."
+      },
+      {
+        "start": 14,
+        "end": 15.5,
+        "text": "Oh sh*t, okay."
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "text": "Just stay along the river."
+      },
+      {
+        "start": 18,
+        "end": 20,
+        "text": "Keep them in your sights."
+      },
+      {
+        "start": 20,
+        "end": 21.5,
+        "text": "Gotcha."
+      },
+      {
+        "start": 21.5,
+        "end": 23.5,
+        "text": "You were gaspin' it, huh?"
+      },
+      {
+        "start": 23.5,
+        "end": 25.5,
+        "text": "Yeah, yeah. Just keep on them."
+      }
+    ],
+    "file": "media/raw/tw_SpineyFlaccidWormChocolateRain-UEJqaMFyKYGgzgYj.mp4",
+    "start": 9.7,
+    "end": 27.8,
+    "credit": "twitch.tv/adrianachechik_",
+    "caption": "Top tier motorcycle driving",
+    "url": "https://www.twitch.tv/adrianachechik_/clip/SpineyFlaccidWormChocolateRain-UEJqaMFyKYGgzgYj",
+    "twitch": "adrianachechik_",
+    "views": 498,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 7/10. AdrianaChechik_ crashes her motorcycle into dirt while following a boat in a GTA 6 mission and laughs at the fail. Source: https://www.twitch.tv/adrianachechik_/clip/SpineyFlaccidWormChocolateRain-UEJqaMFyKYGgzgYj (498 views). Change the on-screen hook with: hook S256: NEW TEXT"
+}

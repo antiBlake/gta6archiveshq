@@ -92,5 +92,8 @@
   "tiktok_studio": {
     "scheduled": "2026-12-14T21:00:00+01:00",
     "by": "Claude via TikTok Studio (Buffer API limit)"
-  }
+  },
+  "publish_platforms": [
+    "instagram"
+  ]
 }

@@ -1,0 +1,49 @@
+{
+  "id": "S255",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-20T10:00:00+01:00",
+  "credit": "BarbarousKing",
+  "category": "streamer",
+  "media": "media/edits/S255.mp4",
+  "media_x": "media/edits/S255_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-19_S255.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-19_S255_x.mp4",
+  "hook": "BarbarousKing tested the GTA 6 triangle boost",
+  "captions": {
+    "x": "BarbarousKing found out the hard way that triangle does not boost your vehicle in GTA 6. 🚗\n\n🎥 BarbarousKing on Twitch",
+    "tiktok": "BarbarousKing found out the hard way that triangle does not boost your vehicle in GTA 6. 🚗 🎥 BarbarousKing on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "BarbarousKing found out the hard way that triangle does not boost your vehicle in GTA 6. 🚗 🎥 BarbarousKing on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "BarbarousKing found out the hard way that triangle does not boost your vehicle in GTA 6. 🚗\n\n🎥 BarbarousKing on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Testing the triangle boost in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.88,
+    "reasons": [],
+    "what": "BarbarousKing presses triangle while riding in a truck thinking it gives a speed boost, causing his character to bail out and roll along the asphalt.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "file": "media/raw/tw_BenevolentHelplessGnatWutFace-yUQycA4LPgpb0sKY.mp4",
+    "start": 0,
+    "end": 15.3,
+    "credit": "twitch.tv/barbarousking",
+    "caption": "Never press triangle",
+    "url": "https://www.twitch.tv/barbarousking/clip/BenevolentHelplessGnatWutFace-yUQycA4LPgpb0sKY",
+    "twitch": "barbarousking",
+    "views": 855,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 7/10. BarbarousKing presses triangle while riding in a truck thinking it gives a speed boost, causing his character to bail out and roll along the asphalt. Source: https://www.twitch.tv/barbarousking/clip/BenevolentHelplessGnatWutFace-yUQycA4LPgpb0sKY (855 views). Change the on-screen hook with: hook S255: NEW TEXT"
+}

@@ -1,0 +1,122 @@
+{
+  "id": "S258",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-20T13:00:00+01:00",
+  "credit": "PatStaresAt",
+  "category": "streamer",
+  "media": "media/edits/S258.mp4",
+  "media_x": "media/edits/S258_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-19_S258.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-19_S258_x.mp4",
+  "hook": "PatStaresAt finds his height twin in GTA 6",
+  "captions": {
+    "x": "PatStaresAt finally sees himself represented in Vice City and he's not happy about it. 😂\n\n🎥 PatStaresAt on Twitch",
+    "tiktok": "PatStaresAt finally sees himself represented in Vice City and he's not happy about it. 😂 🎥 PatStaresAt on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "PatStaresAt finally sees himself represented in Vice City and he's not happy about it. 😂 🎥 PatStaresAt on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "PatStaresAt finally sees himself represented in Vice City and he's not happy about it. 😂\n\n🎥 PatStaresAt on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "PatStaresAt reacts to short NPC in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "PatStaresAt realizes a short NPC in a GTA 6 store is the same height as him and has a comedic breakdown.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.2,
+        "text": "God you're like"
+      },
+      {
+        "start": 1.2,
+        "end": 2.5,
+        "text": "the shortest lady"
+      },
+      {
+        "start": 2.5,
+        "end": 3.8,
+        "text": "Oh no that's"
+      },
+      {
+        "start": 3.8,
+        "end": 5,
+        "text": "just Pat-sized"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "text": "Oh no oh"
+      },
+      {
+        "start": 6,
+        "end": 7.5,
+        "text": "it looks like!"
+      },
+      {
+        "start": 7.5,
+        "end": 9,
+        "text": "that's what it"
+      },
+      {
+        "start": 9,
+        "end": 10.5,
+        "text": "looks like when"
+      },
+      {
+        "start": 10.5,
+        "end": 12,
+        "text": "I stand next"
+      },
+      {
+        "start": 12,
+        "end": 13.5,
+        "text": "to a human"
+      },
+      {
+        "start": 13.5,
+        "end": 14.8,
+        "text": "Oh no! Oh!"
+      },
+      {
+        "start": 14.8,
+        "end": 16.2,
+        "text": "is that what it"
+      },
+      {
+        "start": 16.2,
+        "end": 17.5,
+        "text": "looks like? NO!"
+      }
+    ],
+    "file": "media/raw/tw_FurryInventiveOpossumDxCat-rx4EeMjDtrLTcWVn.mp4",
+    "start": 0,
+    "end": 18.3,
+    "credit": "twitch.tv/patstaresat",
+    "caption": "Pat finds his height twin",
+    "url": "https://www.twitch.tv/patstaresat/clip/FurryInventiveOpossumDxCat-rx4EeMjDtrLTcWVn",
+    "twitch": "patstaresat",
+    "views": 307,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.28,
+        "w": 0.18,
+        "x": 0.01,
+        "y": 0.68
+      }
+    }
+  },
+  "notes": "quality 8/10. PatStaresAt realizes a short NPC in a GTA 6 store is the same height as him and has a comedic breakdown. Source: https://www.twitch.tv/patstaresat/clip/FurryInventiveOpossumDxCat-rx4EeMjDtrLTcWVn (307 views). Change the on-screen hook with: hook S258: NEW TEXT"
+}

@@ -1,0 +1,142 @@
+{
+  "id": "S262",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-20T22:00:00+01:00",
+  "credit": "Elina",
+  "category": "streamer",
+  "media": "media/edits/S262.mp4",
+  "media_x": "media/edits/S262_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-20_S262.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-20_S262_x.mp4",
+  "hook": "This drunk NPC encounter in GTA 6 escalated fast",
+  "captions": {
+    "x": "Elina stumbled upon a drunk driver claiming her dad is in the mafia in GTA 6. 🚓\n\n🎥 Elina on Twitch",
+    "tiktok": "Elina stumbled upon a drunk driver claiming her dad is in the mafia in GTA 6. 🚓 🎥 Elina on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Elina stumbled upon a drunk driver claiming her dad is in the mafia in GTA 6. 🚓 🎥 Elina on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Elina stumbled upon a drunk driver claiming her dad is in the mafia in GTA 6. 🚓\n\n🎥 Elina on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Drunk Mafia Daughter NPC Encounter in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A cop arrests a drunk driver in GTA 6 who rants about her mafia father while streamer Elina watches.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 8.1,
+        "end": 10.3,
+        "text": "I'm gonna have to arrest you"
+      },
+      {
+        "start": 10.4,
+        "end": 12,
+        "text": "for driving while intoxicated."
+      },
+      {
+        "start": 12.1,
+        "end": 13.5,
+        "text": "What? Another f***in' Tuesday..."
+      },
+      {
+        "start": 13.6,
+        "end": 15.1,
+        "text": "Please put your hands behind your back."
+      },
+      {
+        "start": 15.2,
+        "end": 17,
+        "text": "Please! I'm a good person!"
+      },
+      {
+        "start": 17.1,
+        "end": 19.5,
+        "text": "Please let me go!"
+      },
+      {
+        "start": 20,
+        "end": 22,
+        "text": "Wait! What about my dad's car?"
+      },
+      {
+        "start": 22.1,
+        "end": 24,
+        "text": "We'll call in to get it towed."
+      },
+      {
+        "start": 24.1,
+        "end": 26.5,
+        "text": "Do you know who my father is?"
+      },
+      {
+        "start": 28,
+        "end": 30,
+        "text": "Good luck dealing with that!"
+      },
+      {
+        "start": 30.1,
+        "end": 31.5,
+        "text": "He's in the Mafia!"
+      },
+      {
+        "start": 31.6,
+        "end": 33.5,
+        "text": "Just doin' our job."
+      },
+      {
+        "start": 33.6,
+        "end": 35,
+        "text": "That's a nice car."
+      },
+      {
+        "start": 37.5,
+        "end": 39.5,
+        "text": "Holy sh*t, she's getting angry."
+      },
+      {
+        "start": 40,
+        "end": 42,
+        "text": "Oh, you're gonna be so f***ed!"
+      },
+      {
+        "start": 44.5,
+        "end": 46.5,
+        "text": "F*** you!"
+      },
+      {
+        "start": 46.6,
+        "end": 48.5,
+        "text": "Haha, f*** you too."
+      }
+    ],
+    "file": "media/raw/tw_LachrymoseBlitheSkunkOMGScoots-xVPSf9We1pSbzqj_.mp4",
+    "start": 7.7,
+    "end": 49.8,
+    "credit": "twitch.tv/elina",
+    "caption": "Drunk NPC encounter in GTA 6",
+    "url": "https://www.twitch.tv/elina/clip/LachrymoseBlitheSkunkOMGScoots-xVPSf9We1pSbzqj_",
+    "twitch": "elina",
+    "views": 361,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.56,
+        "w": 0.22,
+        "x": 0.77,
+        "y": 0.42
+      }
+    }
+  },
+  "notes": "quality 7/10. A cop arrests a drunk driver in GTA 6 who rants about her mafia father while streamer Elina watches. Source: https://www.twitch.tv/elina/clip/LachrymoseBlitheSkunkOMGScoots-xVPSf9We1pSbzqj_ (361 views). Change the on-screen hook with: hook S262: NEW TEXT"
+}

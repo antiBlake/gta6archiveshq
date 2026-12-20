@@ -1,0 +1,67 @@
+{
+  "id": "S264",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-21T08:00:00+01:00",
+  "credit": "Nadia",
+  "category": "streamer",
+  "media": "media/edits/S264.mp4",
+  "media_x": "media/edits/S264_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-20_S264.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-20_S264_x.mp4",
+  "hook": "When you stand way too close to your own sticky bomb",
+  "captions": {
+    "x": "Nadia learned sticky bomb blast radiuses the hard way in GTA 6 💥\n\n🎥 Nadia on Twitch",
+    "tiktok": "Nadia learned sticky bomb blast radiuses the hard way in GTA 6 💥 🎥 Nadia on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Nadia learned sticky bomb blast radiuses the hard way in GTA 6 💥 🎥 Nadia on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Nadia learned sticky bomb blast radiuses the hard way in GTA 6 💥\n\n🎥 Nadia on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Nadia Sticky Bomb Fail in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.88,
+    "reasons": [],
+    "what": "Nadia places a sticky bomb on a locked door during a robbery and detonates it while standing too close, blasting Lucia across the hallway.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 10,
+        "end": 12,
+        "text": "What I do is my mind's business."
+      },
+      {
+        "start": 13.5,
+        "end": 15.2,
+        "text": "Get back."
+      }
+    ],
+    "file": "media/raw/tw_CorrectTenaciousLemurWTRuck-swNkFzW8fIj84JZg.mp4",
+    "start": 9.2,
+    "end": 22.8,
+    "credit": "twitch.tv/nadia",
+    "caption": "Stood too close to the blast",
+    "url": "https://www.twitch.tv/nadia/clip/CorrectTenaciousLemurWTRuck-swNkFzW8fIj84JZg",
+    "twitch": "nadia",
+    "views": 399,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.33,
+        "w": 0.18,
+        "x": 0.81,
+        "y": 0.35
+      }
+    }
+  },
+  "notes": "quality 7/10. Nadia places a sticky bomb on a locked door during a robbery and detonates it while standing too close, blasting Lucia across the hallway. Source: https://www.twitch.tv/nadia/clip/CorrectTenaciousLemurWTRuck-swNkFzW8fIj84JZg (399 views). Change the on-screen hook with: hook S264: NEW TEXT"
+}

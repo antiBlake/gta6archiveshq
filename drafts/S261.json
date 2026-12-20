@@ -74,6 +74,7 @@
   },
   "notes": "quality 8/10. Kyootbot crashes while admitting she cannot read chat while driving, and the knocked-down street sign collapses onto her character after exiting the car. Source: https://www.twitch.tv/kyootbot/clip/ColorfulTalentedChickpeaPanicBasket-iybEzIWowWqgsl-M (420 views). Change the on-screen hook with: hook S261: NEW TEXT",
   "publish_platforms": [
+    "tiktok",
     "instagram"
   ]
 }

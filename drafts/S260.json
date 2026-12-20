@@ -1,0 +1,107 @@
+{
+  "id": "S260",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-20T10:00:00+01:00",
+  "credit": "AdrianaChechik_",
+  "category": "streamer",
+  "media": "media/edits/S260.mp4",
+  "media_x": "media/edits/S260_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-20_S260.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-20_S260_x.mp4",
+  "hook": "This GTA 6 NPC did not hesitate for a second",
+  "captions": {
+    "x": "AdrianaChechik couldn't stop laughing after an NPC chucked their friend out of a car during a getaway 😂\n\n🎥 AdrianaChechik_ on Twitch",
+    "tiktok": "AdrianaChechik couldn't stop laughing after an NPC chucked their friend out of a car during a getaway 😂 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "AdrianaChechik couldn't stop laughing after an NPC chucked their friend out of a car during a getaway 😂 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "AdrianaChechik couldn't stop laughing after an NPC chucked their friend out of a car during a getaway 😂\n\n🎥 AdrianaChechik_ on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "NPC Throws Friend Out Of Car in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "AdrianaChechik reacts in disbelief after an NPC throws another NPC out of a car on the highway in GTA 6.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 20.5,
+        "end": 22,
+        "text": "Oh, s***, a cop came!"
+      },
+      {
+        "start": 22,
+        "end": 24.5,
+        "text": "The cop, cop, cop!"
+      },
+      {
+        "start": 25,
+        "end": 27,
+        "text": "S***, s***, s***!"
+      },
+      {
+        "start": 27,
+        "end": 29,
+        "text": "No, no, no, no, no!"
+      },
+      {
+        "start": 29.5,
+        "end": 31.5,
+        "text": "Jason, get in the car!"
+      },
+      {
+        "start": 35,
+        "end": 37,
+        "text": "Oh, s***!"
+      },
+      {
+        "start": 37,
+        "end": 39.5,
+        "text": "Did you see her f***ing"
+      },
+      {
+        "start": 39.5,
+        "end": 41.5,
+        "text": "chuck her friend?!"
+      },
+      {
+        "start": 42,
+        "end": 44.5,
+        "text": "Did you guys see that?"
+      },
+      {
+        "start": 45,
+        "end": 47,
+        "text": "She just chucked her friend!"
+      }
+    ],
+    "file": "media/raw/tw_AltruisticApatheticDragonFailFish-thW1TDDPTvbIVudN.mp4",
+    "start": 19.7,
+    "end": 47.8,
+    "credit": "twitch.tv/adrianachechik_",
+    "caption": "GTA 6 NPCs are ruthless",
+    "url": "https://www.twitch.tv/adrianachechik_/clip/AltruisticApatheticDragonFailFish-thW1TDDPTvbIVudN",
+    "twitch": "adrianachechik_",
+    "views": 316,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.4,
+        "w": 0.25,
+        "x": 0,
+        "y": 0.38
+      }
+    }
+  },
+  "notes": "quality 7/10. AdrianaChechik reacts in disbelief after an NPC throws another NPC out of a car on the highway in GTA 6. Source: https://www.twitch.tv/adrianachechik_/clip/AltruisticApatheticDragonFailFish-thW1TDDPTvbIVudN (316 views). Change the on-screen hook with: hook S260: NEW TEXT"
+}

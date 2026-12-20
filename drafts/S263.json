@@ -1,0 +1,62 @@
+{
+  "id": "S263",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-20T23:00:00+01:00",
+  "credit": "DizzyKitten",
+  "category": "streamer",
+  "media": "media/edits/S263.mp4",
+  "media_x": "media/edits/S263_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-20_S263.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-20_S263_x.mp4",
+  "hook": "DizzyKitten showed chat how to park a plane in GTA 6",
+  "captions": {
+    "x": "DizzyKitten found the most efficient way to park a plane in GTA 6 ✈️\n\n🎥 DizzyKitten on Twitch",
+    "tiktok": "DizzyKitten found the most efficient way to park a plane in GTA 6 ✈️ 🎥 DizzyKitten on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "DizzyKitten found the most efficient way to park a plane in GTA 6 ✈️ 🎥 DizzyKitten on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "DizzyKitten found the most efficient way to park a plane in GTA 6 ✈️\n\n🎥 DizzyKitten on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "DizzyKitten Plane Landing Fail in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "DizzyKitten attempts to land a seaplane on a narrow dirt path but crashes into the trees, laughing at how perfectly wedged the aircraft becomes.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 11.6,
+        "end": 13.5,
+        "text": "I'm parked!"
+      }
+    ],
+    "file": "media/raw/tw_TallBoringVultureChocolateRain-smecMn2Qcp1Fz6Kj.mp4",
+    "start": 0.7,
+    "end": 17.3,
+    "credit": "twitch.tv/dizzykitten",
+    "caption": "Like a glove",
+    "url": "https://www.twitch.tv/dizzykitten/clip/TallBoringVultureChocolateRain-smecMn2Qcp1Fz6Kj",
+    "twitch": "dizzykitten",
+    "views": 309,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.42,
+        "w": 0.17,
+        "x": 0.02,
+        "y": 0.33
+      }
+    }
+  },
+  "notes": "quality 8/10. DizzyKitten attempts to land a seaplane on a narrow dirt path but crashes into the trees, laughing at how perfectly wedged the aircraft becomes. Source: https://www.twitch.tv/dizzykitten/clip/TallBoringVultureChocolateRain-smecMn2Qcp1Fz6Kj (309 views). Change the on-screen hook with: hook S263: NEW TEXT"
+}

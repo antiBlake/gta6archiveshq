@@ -1,0 +1,76 @@
+{
+  "id": "S261",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-20T21:00:00+01:00",
+  "credit": "kyootbot",
+  "category": "streamer",
+  "media": "media/edits/S261.mp4",
+  "media_x": "media/edits/S261_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-20_S261.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-20_S261_x.mp4",
+  "hook": "Kyootbot learned why you never read chat while driving",
+  "captions": {
+    "x": "Kyootbot thought she parked safely until the street sign had other plans. 💀\n\n🎥 kyootbot on Twitch",
+    "tiktok": "Kyootbot thought she parked safely until the street sign had other plans. 💀 🎥 kyootbot on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Kyootbot thought she parked safely until the street sign had other plans. 💀 🎥 kyootbot on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Kyootbot thought she parked safely until the street sign had other plans. 💀\n\n🎥 kyootbot on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Kyootbot elite level parking fail in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Kyootbot crashes while admitting she cannot read chat while driving, and the knocked-down street sign collapses onto her character after exiting the car.",
+    "model": "gemini-3.8-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.7,
+        "text": "Guys I can't"
+      },
+      {
+        "start": 1.7,
+        "end": 3.2,
+        "text": "read chat while"
+      },
+      {
+        "start": 3.2,
+        "end": 5.2,
+        "text": "driving my vehicle."
+      },
+      {
+        "start": 5.5,
+        "end": 7,
+        "text": "Alright we're here."
+      },
+      {
+        "start": 10.2,
+        "end": 11.5,
+        "text": "Oh my god."
+      }
+    ],
+    "file": "media/raw/tw_ColorfulTalentedChickpeaPanicBasket-iybEzIWowWqgsl-M.mp4",
+    "start": 0,
+    "end": 12,
+    "credit": "twitch.tv/kyootbot",
+    "caption": "Elite level parking in GTA 6",
+    "url": "https://www.twitch.tv/kyootbot/clip/ColorfulTalentedChickpeaPanicBasket-iybEzIWowWqgsl-M",
+    "twitch": "kyootbot",
+    "views": 420,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. Kyootbot crashes while admitting she cannot read chat while driving, and the knocked-down street sign collapses onto her character after exiting the car. Source: https://www.twitch.tv/kyootbot/clip/ColorfulTalentedChickpeaPanicBasket-iybEzIWowWqgsl-M (420 views). Change the on-screen hook with: hook S261: NEW TEXT"
+}

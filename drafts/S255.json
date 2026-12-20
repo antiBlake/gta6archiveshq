@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-20T12:00:00+00:00",
+  "slot": "2026-12-20T14:00:00+00:00",
   "credit": "BarbarousKing",
   "category": "streamer",
   "media": "media/edits/S255.mp4",
@@ -45,5 +45,8 @@
       "layout": "full"
     }
   },
-  "notes": "quality 7/10. BarbarousKing presses triangle while riding in a truck thinking it gives a speed boost, causing his character to bail out and roll along the asphalt. Source: https://www.twitch.tv/barbarousking/clip/BenevolentHelplessGnatWutFace-yUQycA4LPgpb0sKY (855 views). Change the on-screen hook with: hook S255: NEW TEXT"
+  "notes": "quality 7/10. BarbarousKing presses triangle while riding in a truck thinking it gives a speed boost, causing his character to bail out and roll along the asphalt. Source: https://www.twitch.tv/barbarousking/clip/BenevolentHelplessGnatWutFace-yUQycA4LPgpb0sKY (855 views). Change the on-screen hook with: hook S255: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-20T09:00:00+01:00",
+  "slot": "2026-12-20T10:00:00+00:00",
   "credit": "AdrianaChechik_",
   "category": "streamer",
   "media": "media/edits/S259.mp4",
@@ -72,5 +72,9 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. AdrianaChechik carries a pelican in GTA 6 and throws it at an NPC right after he boasts about being married, knocking him into the ocean. Source: https://www.twitch.tv/adrianachechik_/clip/ProductiveRamshackleFennelRiPepperonis-kdfv7BY25nySCv7v (378 views). Change the on-screen hook with: hook S259: NEW TEXT"
+  "notes": "quality 8/10. AdrianaChechik carries a pelican in GTA 6 and throws it at an NPC right after he boasts about being married, knocking him into the ocean. Source: https://www.twitch.tv/adrianachechik_/clip/ProductiveRamshackleFennelRiPepperonis-kdfv7BY25nySCv7v (378 views). Change the on-screen hook with: hook S259: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

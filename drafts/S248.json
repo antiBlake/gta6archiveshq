@@ -82,5 +82,9 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. A streamer screams while flying through the air during a failed motorcycle stunt jump in GTA 6. Source: https://www.twitch.tv/muvaellaivy/clip/ColdbloodedSpookyHummingbirdSwiftRage-BieocPPSBjJI0sJB (441 views). Change the on-screen hook with: hook S248: NEW TEXT"
+  "notes": "quality 8/10. A streamer screams while flying through the air during a failed motorcycle stunt jump in GTA 6. Source: https://www.twitch.tv/muvaellaivy/clip/ColdbloodedSpookyHummingbirdSwiftRage-BieocPPSBjJI0sJB (441 views). Change the on-screen hook with: hook S248: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

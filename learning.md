@@ -230,3 +230,11 @@
 - Length: 21-35s 1× (70), ≤20s 0.2× (124), 36-50s 0.17× (15), >50s 0.1× (26)
 - Best hours (WAT): 18 104.6× (12), 3 97.5× (3), 22 96.2× (12), 21 64.85× (10), 9 1.47× (19), 10 1× (16), 16 1× (8), 17 1× (22), 20 1× (9), 8 0.6× (22), 15 0.57× (18), 13 0.25× (9), 12 0.21× (11), 19 0.2× (12), 23 0.2× (12), 11 0.13× (21), 14 0.12× (23)
 - Top hooks: "PatStaresAt exploring the back of a liquor store" (instagram 1844 views); "Don't waste money on car upgrades in GTA 6 yet" (youtube 8536 views); "GTA 6 horses have the exact same physics as RDR2" (youtube 6384 views); "This GTA 6 mission failure is a classic reference" (tiktok 677 views); "Lucia really hates robocallers in GTA 6" (tiktok 418 views)
+
+### 2026-12-20 — 243 posts scored
+- Streamers: ohnePixel 126.09× (8), Vinesauce 101.63× (5), Dahlia 93.57× (4), Stormfall33 93.57× (4), SypherPK 91.5× (3), TheBurntPeanut 77.5× (3), Aryssa614 72× (3), MissMikkaa 1.72× (6), Maximilian_DOOD 1.72× (6), HutchMF 1.29× (3), Ludwig 1× (7), Lacy 1× (9), DarkViperAU 0.75× (3), CohhCarnage 0.64× (8), Kai Cenat 0.5× (3), HasanAbi 0.5× (3), vanillamace 0.5× (3), Tminnzy 0.5× (3), Quin69 0.5× (3), sashagrey 0.48× (5), PatStaresAt 0.43× (4), Joe_Bartolozzi 0.33× (6), Ryvandal 0.33× (6), NickEh30 0.27× (8), CaseOh 0.14× (18)
+- Source types: guide 35.38× (33), creator 3.75× (14), viral 0.21× (11), streamer 0.02× (181)
+- Hook styles: setup-payoff 112.88× (7), tip 63.85× (22), all-caps 5.58× (33), statement 0.02× (181)
+- Length: 21-35s 1× (70), ≤20s 0.19× (124), 36-50s 0.17× (15), >50s 0.1× (26)
+- Best hours (WAT): 18 104.6× (12), 3 97.5× (3), 22 96.2× (12), 21 64.85× (10), 9 1.36× (19), 10 1× (16), 16 1× (8), 17 1× (22), 20 1× (9), 15 0.57× (18), 8 0.56× (22), 13 0.25× (9), 12 0.21× (11), 19 0.2× (12), 23 0.2× (12), 11 0.13× (21), 14 0.12× (23)
+- Top hooks: "PatStaresAt exploring the back of a liquor store" (instagram 1844 views); "Don't waste money on car upgrades in GTA 6 yet" (youtube 8536 views); "GTA 6 horses have the exact same physics as RDR2" (youtube 6396 views); "This GTA 6 mission failure is a classic reference" (tiktok 677 views); "Lucia really hates robocallers in GTA 6" (tiktok 418 views)

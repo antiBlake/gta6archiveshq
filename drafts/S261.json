@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-20T21:00:00+01:00",
+  "slot": "2026-12-20T22:00:00+00:00",
   "credit": "kyootbot",
   "category": "streamer",
   "media": "media/edits/S261.mp4",
@@ -72,5 +72,8 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. Kyootbot crashes while admitting she cannot read chat while driving, and the knocked-down street sign collapses onto her character after exiting the car. Source: https://www.twitch.tv/kyootbot/clip/ColorfulTalentedChickpeaPanicBasket-iybEzIWowWqgsl-M (420 views). Change the on-screen hook with: hook S261: NEW TEXT"
+  "notes": "quality 8/10. Kyootbot crashes while admitting she cannot read chat while driving, and the knocked-down street sign collapses onto her character after exiting the car. Source: https://www.twitch.tv/kyootbot/clip/ColorfulTalentedChickpeaPanicBasket-iybEzIWowWqgsl-M (420 views). Change the on-screen hook with: hook S261: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

@@ -1,0 +1,76 @@
+{
+  "id": "S259",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-20T09:00:00+01:00",
+  "credit": "AdrianaChechik_",
+  "category": "streamer",
+  "media": "media/edits/S259.mp4",
+  "media_x": "media/edits/S259_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-20_S259.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-20_S259_x.mp4",
+  "hook": "AdrianaChechik found the ultimate use for GTA 6 pelicans",
+  "captions": {
+    "x": "AdrianaChechik did not appreciate this NPC bragging about his marriage in GTA 6 😭\n\n🎥 AdrianaChechik_ on Twitch",
+    "tiktok": "AdrianaChechik did not appreciate this NPC bragging about his marriage in GTA 6 😭 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "AdrianaChechik did not appreciate this NPC bragging about his marriage in GTA 6 😭 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "AdrianaChechik did not appreciate this NPC bragging about his marriage in GTA 6 😭\n\n🎥 AdrianaChechik_ on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Throwing Pelicans at NPCs in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "AdrianaChechik carries a pelican in GTA 6 and throws it at an NPC right after he boasts about being married, knocking him into the ocean.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 10,
+        "end": 12,
+        "text": "Let's throw it at this lady."
+      },
+      {
+        "start": 15,
+        "end": 18,
+        "text": "Folks are always surprised when they find out I'm married."
+      },
+      {
+        "start": 19.5,
+        "end": 21,
+        "text": "B***h!"
+      },
+      {
+        "start": 23,
+        "end": 25.5,
+        "text": "Yeah, f***ing, you married a**hole!"
+      },
+      {
+        "start": 26.5,
+        "end": 29,
+        "text": "He's married, b***h! I did you a favor!"
+      }
+    ],
+    "file": "media/raw/tw_ProductiveRamshackleFennelRiPepperonis-kdfv7BY25nySCv7v.mp4",
+    "start": 9.7,
+    "end": 30,
+    "credit": "twitch.tv/adrianachechik_",
+    "caption": "Never boast about being married",
+    "url": "https://www.twitch.tv/adrianachechik_/clip/ProductiveRamshackleFennelRiPepperonis-kdfv7BY25nySCv7v",
+    "twitch": "adrianachechik_",
+    "views": 378,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. AdrianaChechik carries a pelican in GTA 6 and throws it at an NPC right after he boasts about being married, knocking him into the ocean. Source: https://www.twitch.tv/adrianachechik_/clip/ProductiveRamshackleFennelRiPepperonis-kdfv7BY25nySCv7v (378 views). Change the on-screen hook with: hook S259: NEW TEXT"
+}

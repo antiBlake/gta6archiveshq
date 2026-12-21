@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-21T09:00:00+01:00",
+  "slot": "2026-12-21T11:00:00+00:00",
   "credit": "kyootbot",
   "category": "streamer",
   "media": "media/edits/S266.mp4",
@@ -82,5 +82,8 @@
       "layout": "full"
     }
   },
-  "notes": "quality 7/10. Kyootbot fails to load a body into the back of a van in GTA 6 and accidentally runs it over when driving away. Source: https://www.twitch.tv/kyootbot/clip/ObservantCheerfulDuckLitFam-xiFlJ5S9iXVeA0EK (367 views). Change the on-screen hook with: hook S266: NEW TEXT"
+  "notes": "quality 7/10. Kyootbot fails to load a body into the back of a van in GTA 6 and accidentally runs it over when driving away. Source: https://www.twitch.tv/kyootbot/clip/ObservantCheerfulDuckLitFam-xiFlJ5S9iXVeA0EK (367 views). Change the on-screen hook with: hook S266: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

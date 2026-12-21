@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "draft",
+  "status": "sent",
   "auto_approved": false,
   "slot": "2026-12-21T16:00:00+01:00",
   "credit": "SnapsCube",
@@ -83,5 +83,7 @@
       }
     }
   },
-  "notes": "quality 8/10; text flags: glitch, exploit, mod or cheat. A streamer playing as Jason kicks several parked scooters before mounting one, which then glitches and launches him high into the air before he crashes and dies. Source: https://www.twitch.tv/snapscube/clip/ImportantFastBurritoPMSTwin-ZkuxxRsXUE76IPs2 (333 views). Change the on-screen hook with: hook S269: NEW TEXT"
+  "notes": "quality 8/10; text flags: glitch, exploit, mod or cheat. A streamer playing as Jason kicks several parked scooters before mounting one, which then glitches and launches him high into the air before he crashes and dies. Source: https://www.twitch.tv/snapscube/clip/ImportantFastBurritoPMSTwin-ZkuxxRsXUE76IPs2 (333 views). Change the on-screen hook with: hook S269: NEW TEXT",
+  "sent_at": "21/12/2026, 15:13:05 WAT",
+  "message_id": 241
 }

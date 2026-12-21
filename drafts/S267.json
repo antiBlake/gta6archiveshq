@@ -1,0 +1,61 @@
+{
+  "id": "S267",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-21T10:00:00+01:00",
+  "credit": "kyootbot",
+  "category": "streamer",
+  "media": "media/edits/S267.mp4",
+  "media_x": "media/edits/S267_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-21_S267.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-21_S267_x.mp4",
+  "hook": "She accidentally jumped off the highway bridge in GTA 6",
+  "captions": {
+    "x": "kyootbot took jumping out of a moving car a little too literally on the Vice City overpass 😅\n\n🎥 kyootbot on Twitch",
+    "tiktok": "kyootbot took jumping out of a moving car a little too literally on the Vice City overpass 😅 🎥 kyootbot on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "kyootbot took jumping out of a moving car a little too literally on the Vice City overpass 😅 🎥 kyootbot on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "kyootbot took jumping out of a moving car a little too literally on the Vice City overpass 😅\n\n🎥 kyootbot on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Jumping off Vice City highway in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Kyootbot jumps out of a moving van on a Vice City highway overpass and falls to her death.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5,
+        "end": 6,
+        "text": "Ah!"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "text": "No!"
+      }
+    ],
+    "file": "media/raw/tw_EvilZanyAsteriskDeIlluminati-J9ai9smfqSJrVu6A.mp4",
+    "start": 0,
+    "end": 8,
+    "credit": "twitch.tv/kyootbot",
+    "caption": "Instant regret on the highway",
+    "url": "https://www.twitch.tv/kyootbot/clip/EvilZanyAsteriskDeIlluminati-J9ai9smfqSJrVu6A",
+    "twitch": "kyootbot",
+    "views": 314,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 7/10. Kyootbot jumps out of a moving van on a Vice City highway overpass and falls to her death. Source: https://www.twitch.tv/kyootbot/clip/EvilZanyAsteriskDeIlluminati-J9ai9smfqSJrVu6A (314 views). Change the on-screen hook with: hook S267: NEW TEXT"
+}

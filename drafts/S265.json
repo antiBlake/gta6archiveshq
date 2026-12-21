@@ -1,0 +1,81 @@
+{
+  "id": "S265",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-21T08:00:00+01:00",
+  "credit": "Stormfall33",
+  "category": "streamer",
+  "media": "media/edits/S265.mp4",
+  "media_x": "media/edits/S265_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-21_S265.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-21_S265_x.mp4",
+  "hook": "Lucia got completely wiped out by a truck in GTA 6",
+  "captions": {
+    "x": "Lucia got run over by a delivery truck and brushed it off like nothing happened. Stormfall33 could not stop laughing 🚚\n\n🎥 Stormfall33 on Twitch",
+    "tiktok": "Lucia got run over by a delivery truck and brushed it off like nothing happened. Stormfall33 could not stop laughing 🚚 🎥 Stormfall33 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Lucia got run over by a delivery truck and brushed it off like nothing happened. Stormfall33 could not stop laughing 🚚 🎥 Stormfall33 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Lucia got run over by a delivery truck and brushed it off like nothing happened. Stormfall33 could not stop laughing 🚚\n\n🎥 Stormfall33 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Lucia gets hit by a truck in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Lucia gets completely run over by a delivery truck on the street and surprisingly gets right back up.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 7.7,
+        "end": 9.5,
+        "text": "Girl, you gotta take off the..."
+      },
+      {
+        "start": 10.1,
+        "end": 12,
+        "text": "Oh god!"
+      },
+      {
+        "start": 12.5,
+        "end": 15,
+        "text": "Are you okay?"
+      },
+      {
+        "start": 15.5,
+        "end": 17.5,
+        "text": "Jesus Christ!"
+      },
+      {
+        "start": 20.5,
+        "end": 22,
+        "text": "Are you good?"
+      },
+      {
+        "start": 23,
+        "end": 25.5,
+        "text": "Okay, let's get out of here."
+      }
+    ],
+    "file": "media/raw/tw_ProudHomelyPuddingThunBeast-Tlz0y_17QJqsjJSt.mp4",
+    "start": 4.7,
+    "end": 26.8,
+    "credit": "twitch.tv/stormfall33",
+    "caption": "Lucia took that like a champ",
+    "url": "https://www.twitch.tv/stormfall33/clip/ProudHomelyPuddingThunBeast-Tlz0y_17QJqsjJSt",
+    "twitch": "stormfall33",
+    "views": 342,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. Lucia gets completely run over by a delivery truck on the street and surprisingly gets right back up. Source: https://www.twitch.tv/stormfall33/clip/ProudHomelyPuddingThunBeast-Tlz0y_17QJqsjJSt (342 views). Change the on-screen hook with: hook S265: NEW TEXT"
+}

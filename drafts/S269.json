@@ -1,0 +1,87 @@
+{
+  "id": "S269",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "draft",
+  "auto_approved": false,
+  "slot": "2026-12-21T16:00:00+01:00",
+  "credit": "SnapsCube",
+  "category": "streamer",
+  "media": "media/edits/S269.mp4",
+  "media_x": "media/edits/S269_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-21_S269.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-21_S269_x.mp4",
+  "hook": "SnapsCube found the first flying vehicle glitch in GTA 6",
+  "captions": {
+    "x": "I think the scooters in GTA 6 might need a little more testing before the next patch. 🚀\n\n🎥 SnapsCube on Twitch",
+    "tiktok": "I think the scooters in GTA 6 might need a little more testing before the next patch. 🚀 🎥 SnapsCube on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "I think the scooters in GTA 6 might need a little more testing before the next patch. 🚀 🎥 SnapsCube on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "I think the scooters in GTA 6 might need a little more testing before the next patch. 🚀\n\n🎥 SnapsCube on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 electric scooter flying glitch",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "A streamer playing as Jason kicks several parked scooters before mounting one, which then glitches and launches him high into the air before he crashes and dies.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 11.5,
+        "end": 13,
+        "text": "Oh my god"
+      },
+      {
+        "start": 15.5,
+        "end": 17.5,
+        "text": "The one you get on"
+      },
+      {
+        "start": 17.6,
+        "end": 19.5,
+        "text": "has to have not moved"
+      },
+      {
+        "start": 19.6,
+        "end": 21,
+        "text": "Oh that could be part of it"
+      },
+      {
+        "start": 21.1,
+        "end": 23.5,
+        "text": "Whoa!"
+      },
+      {
+        "start": 28,
+        "end": 29.5,
+        "text": "Yep, that'll do it"
+      }
+    ],
+    "file": "media/raw/tw_ImportantFastBurritoPMSTwin-ZkuxxRsXUE76IPs2.mp4",
+    "start": 7.7,
+    "end": 30,
+    "credit": "twitch.tv/snapscube",
+    "caption": "GTA 6 scooter physics",
+    "url": "https://www.twitch.tv/snapscube/clip/ImportantFastBurritoPMSTwin-ZkuxxRsXUE76IPs2",
+    "twitch": "snapscube",
+    "views": 333,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.24,
+        "w": 0.16,
+        "x": 0.01,
+        "y": 0.75
+      }
+    }
+  },
+  "notes": "quality 8/10; text flags: glitch, exploit, mod or cheat. A streamer playing as Jason kicks several parked scooters before mounting one, which then glitches and launches him high into the air before he crashes and dies. Source: https://www.twitch.tv/snapscube/clip/ImportantFastBurritoPMSTwin-ZkuxxRsXUE76IPs2 (333 views). Change the on-screen hook with: hook S269: NEW TEXT"
+}

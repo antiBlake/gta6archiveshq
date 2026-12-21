@@ -8,7 +8,7 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-21T15:00:00+01:00",
+  "slot": "2026-12-21T16:00:00+00:00",
   "credit": "kyootbot",
   "category": "streamer",
   "media": "media/edits/S268.mp4",
@@ -73,5 +73,8 @@
       }
     }
   },
-  "notes": "quality 7/10. Kyootbot crashes her car into a pole while trying to park, causing an NPC to fall over in a glitchy way. Source: https://www.twitch.tv/kyootbot/clip/CoweringUnusualAsparagusFutureMan-lHmvZSiX87HcfRGY (384 views). Change the on-screen hook with: hook S268: NEW TEXT"
+  "notes": "quality 7/10. Kyootbot crashes her car into a pole while trying to park, causing an NPC to fall over in a glitchy way. Source: https://www.twitch.tv/kyootbot/clip/CoweringUnusualAsparagusFutureMan-lHmvZSiX87HcfRGY (384 views). Change the on-screen hook with: hook S268: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ]
 }

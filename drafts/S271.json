@@ -1,0 +1,102 @@
+{
+  "id": "S271",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-22T08:00:00+01:00",
+  "credit": "AdrianaChechik_",
+  "category": "streamer",
+  "media": "media/edits/S271.mp4",
+  "media_x": "media/edits/S271_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-21_S271.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-21_S271_x.mp4",
+  "hook": "GTA 6 random encounters are getting out of hand",
+  "captions": {
+    "x": "AdrianaChechik_ couldn't believe what happened to this poor guy in GTA 6. 🤮\n\n🎥 AdrianaChechik_ on Twitch",
+    "tiktok": "AdrianaChechik_ couldn't believe what happened to this poor guy in GTA 6. 🤮 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "AdrianaChechik_ couldn't believe what happened to this poor guy in GTA 6. 🤮 🎥 AdrianaChechik_ on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "AdrianaChechik_ couldn't believe what happened to this poor guy in GTA 6. 🤮\n\n🎥 AdrianaChechik_ on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 portable toilet random encounter",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Lucia witnesses a man fall out of a portable toilet on the back of a truck, leaving him covered in waste while Adriana laughs.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5,
+        "end": 6.5,
+        "text": "Come out!"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "text": "Come out!"
+      },
+      {
+        "start": 8.1,
+        "end": 10,
+        "text": "Hey, hey, mine's stuck!"
+      },
+      {
+        "start": 10.5,
+        "end": 12.5,
+        "text": "Just hold it!"
+      },
+      {
+        "start": 14,
+        "end": 15.5,
+        "text": "Come out, buddy."
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "text": "No, no, no, no, no!"
+      },
+      {
+        "start": 19.5,
+        "end": 20.5,
+        "text": "Oh s***!"
+      },
+      {
+        "start": 21,
+        "end": 23.5,
+        "text": "Oh, he's covered in s***!"
+      },
+      {
+        "start": 28,
+        "end": 30,
+        "text": "You got... you got..."
+      }
+    ],
+    "file": "media/raw/tw_CrackyDarlingVelociraptorHassanChop-W_RNNyOH8re3TlHE.mp4",
+    "start": 0,
+    "end": 30,
+    "credit": "twitch.tv/adrianachechik_",
+    "caption": "He was stuck in there",
+    "url": "https://www.twitch.tv/adrianachechik_/clip/CrackyDarlingVelociraptorHassanChop-W_RNNyOH8re3TlHE",
+    "twitch": "adrianachechik_",
+    "views": 308,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.52,
+        "w": 0.18,
+        "x": 0.01,
+        "y": 0.28
+      }
+    }
+  },
+  "notes": "quality 8/10. Lucia witnesses a man fall out of a portable toilet on the back of a truck, leaving him covered in waste while Adriana laughs. Source: https://www.twitch.tv/adrianachechik_/clip/CrackyDarlingVelociraptorHassanChop-W_RNNyOH8re3TlHE (308 views). Change the on-screen hook with: hook S271: NEW TEXT"
+}

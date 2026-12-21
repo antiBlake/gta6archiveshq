@@ -1,0 +1,86 @@
+{
+  "id": "S266",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-21T09:00:00+01:00",
+  "credit": "kyootbot",
+  "category": "streamer",
+  "media": "media/edits/S266.mp4",
+  "media_x": "media/edits/S266_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-21_S266.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-21_S266_x.mp4",
+  "hook": "Kyootbot tried loading a body into a van in GTA 6",
+  "captions": {
+    "x": "Kyootbot tried putting a body in the back of a van but ended up driving right over it. 😅\n\n🎥 kyootbot on Twitch",
+    "tiktok": "Kyootbot tried putting a body in the back of a van but ended up driving right over it. 😅 🎥 kyootbot on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Kyootbot tried putting a body in the back of a van but ended up driving right over it. 😅 🎥 kyootbot on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Kyootbot tried putting a body in the back of a van but ended up driving right over it. 😅\n\n🎥 kyootbot on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "kyootbot Tries Loading a Body in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Kyootbot fails to load a body into the back of a van in GTA 6 and accidentally runs it over when driving away.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 2,
+        "text": "What? I can't put him in the car?"
+      },
+      {
+        "start": 3.5,
+        "end": 6,
+        "text": "This is like the biggest truck f***ing ever though."
+      },
+      {
+        "start": 7.5,
+        "end": 9,
+        "text": "Oh oops, oops!"
+      },
+      {
+        "start": 9.5,
+        "end": 11.5,
+        "text": "Oh no, I'm turning psycho."
+      },
+      {
+        "start": 11.5,
+        "end": 14,
+        "text": "Got blood on my f***ing... Oh my God."
+      },
+      {
+        "start": 15,
+        "end": 17,
+        "text": "F*** it, f*** it, f*** it!"
+      },
+      {
+        "start": 17.5,
+        "end": 19,
+        "text": "F*** it."
+      }
+    ],
+    "file": "media/raw/tw_ObservantCheerfulDuckLitFam-xiFlJ5S9iXVeA0EK.mp4",
+    "start": 0,
+    "end": 21,
+    "credit": "twitch.tv/kyootbot",
+    "caption": "Loading bodies in GTA 6",
+    "url": "https://www.twitch.tv/kyootbot/clip/ObservantCheerfulDuckLitFam-xiFlJ5S9iXVeA0EK",
+    "twitch": "kyootbot",
+    "views": 367,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 7/10. Kyootbot fails to load a body into the back of a van in GTA 6 and accidentally runs it over when driving away. Source: https://www.twitch.tv/kyootbot/clip/ObservantCheerfulDuckLitFam-xiFlJ5S9iXVeA0EK (367 views). Change the on-screen hook with: hook S266: NEW TEXT"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "S268",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-21T15:00:00+01:00",
+  "credit": "kyootbot",
+  "category": "streamer",
+  "media": "media/edits/S268.mp4",
+  "media_x": "media/edits/S268_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-21_S268.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-21_S268_x.mp4",
+  "hook": "Kyootbot showing off her parking skills in GTA 6",
+  "captions": {
+    "x": "Kyootbot might need a few more driving lessons before she takes Lucia on a heist. 🚗\n\n🎥 kyootbot on Twitch",
+    "tiktok": "Kyootbot might need a few more driving lessons before she takes Lucia on a heist. 🚗 🎥 kyootbot on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Kyootbot might need a few more driving lessons before she takes Lucia on a heist. 🚗 🎥 kyootbot on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Kyootbot might need a few more driving lessons before she takes Lucia on a heist. 🚗\n\n🎥 kyootbot on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Kyootbot car crash physics in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 1,
+    "reasons": [],
+    "what": "Kyootbot crashes her car into a pole while trying to park, causing an NPC to fall over in a glitchy way.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "Guys, I can't read chat"
+      },
+      {
+        "start": 1.5,
+        "end": 3.5,
+        "text": "while driving my vehicle."
+      },
+      {
+        "start": 3.5,
+        "end": 5.5,
+        "text": "Alright, we're here."
+      },
+      {
+        "start": 8.5,
+        "end": 10.5,
+        "text": "Oh my god!"
+      }
+    ],
+    "file": "media/raw/tw_CoweringUnusualAsparagusFutureMan-lHmvZSiX87HcfRGY.mp4",
+    "start": 0,
+    "end": 12,
+    "credit": "twitch.tv/kyootbot",
+    "caption": "GTA 6 physics at their best",
+    "url": "https://www.twitch.tv/kyootbot/clip/CoweringUnusualAsparagusFutureMan-lHmvZSiX87HcfRGY",
+    "twitch": "kyootbot",
+    "views": 384,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.51,
+        "w": 0.2,
+        "x": 0.79,
+        "y": 0.44
+      }
+    }
+  },
+  "notes": "quality 7/10. Kyootbot crashes her car into a pole while trying to park, causing an NPC to fall over in a glitchy way. Source: https://www.twitch.tv/kyootbot/clip/CoweringUnusualAsparagusFutureMan-lHmvZSiX87HcfRGY (384 views). Change the on-screen hook with: hook S268: NEW TEXT"
+}

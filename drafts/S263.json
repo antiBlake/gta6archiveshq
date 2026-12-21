@@ -58,5 +58,9 @@
       }
     }
   },
-  "notes": "quality 8/10. DizzyKitten attempts to land a seaplane on a narrow dirt path but crashes into the trees, laughing at how perfectly wedged the aircraft becomes. Source: https://www.twitch.tv/dizzykitten/clip/TallBoringVultureChocolateRain-smecMn2Qcp1Fz6Kj (309 views). Change the on-screen hook with: hook S263: NEW TEXT"
+  "notes": "quality 8/10. DizzyKitten attempts to land a seaplane on a narrow dirt path but crashes into the trees, laughing at how perfectly wedged the aircraft becomes. Source: https://www.twitch.tv/dizzykitten/clip/TallBoringVultureChocolateRain-smecMn2Qcp1Fz6Kj (309 views). Change the on-screen hook with: hook S263: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

@@ -1,0 +1,107 @@
+{
+  "id": "S272",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-22T17:00:00+01:00",
+  "credit": "Vinesauce",
+  "category": "streamer",
+  "media": "media/edits/S272.mp4",
+  "media_x": "media/edits/S272_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-22_S272.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-22_S272_x.mp4",
+  "hook": "Lucia should have focused on the road instead of the money",
+  "captions": {
+    "x": "Vinesauce found out that Lucia really needed a better deal than that 15 percent 😂\n\n🎥 Vinesauce on Twitch",
+    "tiktok": "Vinesauce found out that Lucia really needed a better deal than that 15 percent 😂 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Vinesauce found out that Lucia really needed a better deal than that 15 percent 😂 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Vinesauce found out that Lucia really needed a better deal than that 15 percent 😂\n\n🎥 Vinesauce on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Lucia electric scooter death in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Lucia argues with Raul over a heist cut while riding an electric scooter, then accidentally falls off a high ledge and dies.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 0.7,
+        "text": "Your cut for the both..."
+      },
+      {
+        "start": 0.7,
+        "end": 1.5,
+        "text": "...maybe I'll give you 15%."
+      },
+      {
+        "start": 1.5,
+        "end": 3,
+        "text": "Fifteen percent?"
+      },
+      {
+        "start": 3,
+        "end": 4.5,
+        "text": "When we got the most..."
+      },
+      {
+        "start": 4.5,
+        "end": 6,
+        "text": "...dangerous jobs on the crew?"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "text": "Oh really?"
+      },
+      {
+        "start": 7,
+        "end": 8.5,
+        "text": "Who told you that? Huh?"
+      },
+      {
+        "start": 8.5,
+        "end": 10,
+        "text": "Mami come on."
+      },
+      {
+        "start": 10,
+        "end": 11.5,
+        "text": "Dumb muscle."
+      },
+      {
+        "start": 19.5,
+        "end": 21.5,
+        "text": "No f***!"
+      }
+    ],
+    "file": "media/raw/tw_TubularHandsomeMeatloafWTRuck-gx7peEsxcGOwT31c.mp4",
+    "start": 0,
+    "end": 28.8,
+    "credit": "twitch.tv/vinesauce",
+    "caption": "Heist cuts are stressful",
+    "url": "https://www.twitch.tv/vinesauce/clip/TubularHandsomeMeatloafWTRuck-gx7peEsxcGOwT31c",
+    "twitch": "vinesauce",
+    "views": 420,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.21,
+        "w": 0.16,
+        "x": 0.01,
+        "y": 0.55
+      }
+    }
+  },
+  "notes": "quality 8/10. Lucia argues with Raul over a heist cut while riding an electric scooter, then accidentally falls off a high ledge and dies. Source: https://www.twitch.tv/vinesauce/clip/TubularHandsomeMeatloafWTRuck-gx7peEsxcGOwT31c (420 views). Change the on-screen hook with: hook S272: NEW TEXT"
+}

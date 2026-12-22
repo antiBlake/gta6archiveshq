@@ -1,0 +1,87 @@
+{
+  "id": "S273",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-22T18:00:00+01:00",
+  "credit": "Peter",
+  "category": "streamer",
+  "media": "media/edits/S273.mp4",
+  "media_x": "media/edits/S273_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-22_S273.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-22_S273_x.mp4",
+  "hook": "Peter refused to repair his car and then this happened",
+  "captions": {
+    "x": "Peter learned the hard way that a gas station stop might have been worth it after all. 🚗\n\n🎥 Peter on Twitch",
+    "tiktok": "Peter learned the hard way that a gas station stop might have been worth it after all. 🚗 🎥 Peter on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Peter learned the hard way that a gas station stop might have been worth it after all. 🚗 🎥 Peter on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Peter learned the hard way that a gas station stop might have been worth it after all. 🚗\n\n🎥 Peter on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Peter crashes car after refusing repairs in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Peter refuses to stop at a gas station to fix his car during a mission, claiming he wants to rely on his own skills, but immediately crashes.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5.5,
+        "end": 7.5,
+        "text": "No, no, no, no cheating."
+      },
+      {
+        "start": 8.8,
+        "end": 11.2,
+        "text": "We take this one on the chin."
+      },
+      {
+        "start": 13,
+        "end": 15.5,
+        "text": "We were hired to do a job"
+      },
+      {
+        "start": 17.5,
+        "end": 19.5,
+        "text": "and we lose it or we win it"
+      },
+      {
+        "start": 20,
+        "end": 22.5,
+        "text": "based on our own abilities."
+      },
+      {
+        "start": 29.5,
+        "end": 31,
+        "text": "Oh!"
+      }
+    ],
+    "file": "media/raw/tw_FragileVivaciousFungusTTours-myQ2eNOVDAS0ZBh0.mp4",
+    "start": 4.7,
+    "end": 31.8,
+    "credit": "twitch.tv/peter",
+    "caption": "Overconfidence leads to disaster",
+    "url": "https://www.twitch.tv/peter/clip/FragileVivaciousFungusTTours-myQ2eNOVDAS0ZBh0",
+    "twitch": "peter",
+    "views": 304,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.35,
+        "w": 0.19,
+        "x": 0.81,
+        "y": 0.65
+      }
+    }
+  },
+  "notes": "quality 8/10. Peter refuses to stop at a gas station to fix his car during a mission, claiming he wants to rely on his own skills, but immediately crashes. Source: https://www.twitch.tv/peter/clip/FragileVivaciousFungusTTours-myQ2eNOVDAS0ZBh0 (304 views). Change the on-screen hook with: hook S273: NEW TEXT"
+}

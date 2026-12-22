@@ -5,7 +5,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-22T21:00:00+00:00",
   "credit": "Aryssa614",
@@ -99,5 +99,14 @@
   "tiktok_studio": {
     "scheduled": "2026-12-17T18:00:00+01:00",
     "by": "Claude via TikTok Studio (Buffer API limit)"
-  }
+  },
+  "buffer": {
+    "instagram": {
+      "id": "6b2a830deaf370008998d312",
+      "status": "scheduled",
+      "dueAt": "2026-12-22T21:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

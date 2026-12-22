@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-22T18:00:00+00:00",
   "credit": "kyootbot",
@@ -85,5 +85,14 @@
   "notes": "quality 7/10. Kyootbot fails to load a body into the back of a van in GTA 6 and accidentally runs it over when driving away. Source: https://www.twitch.tv/kyootbot/clip/ObservantCheerfulDuckLitFam-xiFlJ5S9iXVeA0EK (367 views). Change the on-screen hook with: hook S266: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2a8312a250282f1de3ecc5",
+      "status": "scheduled",
+      "dueAt": "2026-12-22T18:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

@@ -5,7 +5,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "slot": "2026-12-22T22:00:00+00:00",
   "credit": "Hazard",
   "category": "guide",
@@ -135,10 +135,17 @@
       "videoId": "ULQ2zXDOLrc",
       "url": "https://www.youtube.com/shorts/ULQ2zXDOLrc",
       "dueAt": "2026-12-11T16:00:00.000Z"
+    },
+    "instagram": {
+      "id": "6b2a82fdf3df25188816dc16",
+      "status": "scheduled",
+      "dueAt": "2026-12-22T22:00:00.000Z",
+      "mode": "at"
     }
   },
   "tiktok_studio": {
     "scheduled": "2026-12-12T21:00:00+01:00",
     "by": "Claude via TikTok Studio (Buffer API limit)"
-  }
+  },
+  "x_status": "pending"
 }

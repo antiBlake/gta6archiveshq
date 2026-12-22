@@ -1,0 +1,66 @@
+{
+  "id": "S274",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-23T08:00:00+01:00",
+  "credit": "chiblee",
+  "category": "streamer",
+  "media": "media/edits/S274.mp4",
+  "media_x": "media/edits/S274_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-22_S274.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-22_S274_x.mp4",
+  "hook": "When your passenger gets thrown into GTA 6 traffic",
+  "captions": {
+    "x": "Jason had a rough fall after crashing on the highway with chiblee 😅\n\n🎥 chiblee on Twitch",
+    "tiktok": "Jason had a rough fall after crashing on the highway with chiblee 😅 🎥 chiblee on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Jason had a rough fall after crashing on the highway with chiblee 😅 🎥 chiblee on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Jason had a rough fall after crashing on the highway with chiblee 😅\n\n🎥 chiblee on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 moped crash ragdoll physics",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "While riding a moped through highway traffic in GTA 6, a crash knocks the passenger off into oncoming traffic.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 6,
+        "end": 7.5,
+        "text": "Where..."
+      },
+      {
+        "start": 17.5,
+        "end": 19,
+        "text": "Where is he?"
+      },
+      {
+        "start": 20.2,
+        "end": 22,
+        "text": "What?!"
+      }
+    ],
+    "file": "media/raw/tw_BitterSourPicklesTF2John-PuyH_kKGLDXEoNiQ.mp4",
+    "start": 0,
+    "end": 25,
+    "credit": "twitch.tv/chiblee",
+    "caption": "Lost the passenger",
+    "url": "https://www.twitch.tv/chiblee/clip/BitterSourPicklesTF2John-PuyH_kKGLDXEoNiQ",
+    "twitch": "chiblee",
+    "views": 353,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. While riding a moped through highway traffic in GTA 6, a crash knocks the passenger off into oncoming traffic. Source: https://www.twitch.tv/chiblee/clip/BitterSourPicklesTF2John-PuyH_kKGLDXEoNiQ (353 views). Change the on-screen hook with: hook S274: NEW TEXT"
+}

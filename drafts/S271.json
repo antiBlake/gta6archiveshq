@@ -98,5 +98,9 @@
       }
     }
   },
-  "notes": "quality 8/10. Lucia witnesses a man fall out of a portable toilet on the back of a truck, leaving him covered in waste while Adriana laughs. Source: https://www.twitch.tv/adrianachechik_/clip/CrackyDarlingVelociraptorHassanChop-W_RNNyOH8re3TlHE (308 views). Change the on-screen hook with: hook S271: NEW TEXT"
+  "notes": "quality 8/10. Lucia witnesses a man fall out of a portable toilet on the back of a truck, leaving him covered in waste while Adriana laughs. Source: https://www.twitch.tv/adrianachechik_/clip/CrackyDarlingVelociraptorHassanChop-W_RNNyOH8re3TlHE (308 views). Change the on-screen hook with: hook S271: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ]
 }

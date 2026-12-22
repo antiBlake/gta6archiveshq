@@ -14,7 +14,7 @@ import { upload } from './publish.mjs';
 import { riskReasons } from './lib/risk.mjs';
 import { judgeClip, completeCut, decide } from './lib/gemini.mjs';
 import { env } from './lib/env.mjs';
-import { BIN, STATE, DRAFTS, SLOTS, log, sh, git, readJSON, drafts, saveDraft, tool, cleanTitle, render, nextSlot, captionsFor } from './lib/clips.mjs';
+import { BIN, STATE, DRAFTS, SLOTS, log, sh, git, readJSON, drafts, saveDraft, tool, cleanTitle, render, nextSlot, captionsFor, ytdlp, ytPausedUntil } from './lib/clips.mjs';
 
 const SCAN_EVERY_MS = 2 * 60 * 60 * 1000;
 const MAX_NEW = 6;
@@ -96,7 +96,7 @@ async function processQueue() {
 // ---------- finding moments without AI ----------
 function YT(args, tries = 3) {
   for (let i = 1; ; i++) {
-    try { return sh(tool('yt-dlp'), ['--no-warnings', '--socket-timeout', '20', '--retries', '3', '--fragment-retries', '3', ...args], { timeout: 300_000 }); }
+    try { return ytdlp(['--no-warnings', '--socket-timeout', '20', '--retries', '3', '--fragment-retries', '3', ...args], { timeout: 300_000 }); }
     catch (e) {
       if (i >= tries || !/resolve|timed out|Temporary failure|Connection reset/i.test(e.message)) throw e;
       execFileSync('sleep', [String(15 * i)]); // network blip: wait and retry
@@ -148,6 +148,8 @@ const SCAN_BUDGET_MS = 25 * 60_000; // a slow network must not hold up re-render
 async function scan() {
   const scanStart = Date.now();
   if (!env.GEMINI_API_KEY) { log('GEMINI_API_KEY missing: not making clips (quality/safety check required)'); return 0; }
+  const paused = ytPausedUntil();
+  if (paused) { log(`YouTube paused after a bot check until ${paused.toLocaleTimeString('en-GB', { timeZone: 'Africa/Lagos' })}; skipping scan`); return 0; }
   const sources = readJSON(join(ROOT, 'channels.json'), []).filter((c) => (c.youtube || c.search) && c.type !== 'comparison'); // Twitch streamers are clipped in the cloud
   const seenFile = join(STATE, 'yt_seen.json');
   const seen = new Set(readJSON(seenFile, []));
@@ -156,7 +158,7 @@ async function scan() {
   const nextId = (prefix) => `${prefix}${Math.max(0, ...all.filter((d) => d.id.startsWith(prefix)).map((d) => parseInt(d.id.slice(1)) || 0)) + 1}`;
   let made = 0;
   for (const src0 of sources) {
-    if (made >= MAX_NEW) break;
+    if (made >= MAX_NEW || ytPausedUntil()) break;
     if (Date.now() - scanStart > SCAN_BUDGET_MS) { log('scan time budget used up; continuing next run'); break; }
     const listUrl = src0.search ? `https://www.youtube.com/results?search_query=${encodeURIComponent(src0.search)}&sp=CAI%253D` : src0.youtube;
     let entries = [];

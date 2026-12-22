@@ -13,16 +13,17 @@ import { ROOT, env } from './lib/env.mjs';
 import { upload } from './publish.mjs';
 import { riskReasons } from './lib/risk.mjs';
 import { findComparisons, checkComparison } from './lib/gemini.mjs';
-import { BIN, STATE, log, sh, tool, readJSON, drafts, saveDraft, nextSlot, captionsFor, plainText } from './lib/clips.mjs';
+import { BIN, STATE, log, sh, tool, readJSON, drafts, saveDraft, nextSlot, captionsFor, plainText, ytdlp, ytPausedUntil } from './lib/clips.mjs';
 
 const force = process.argv.includes('--force'), dry = process.argv.includes('--dry');
 const lastF = join(STATE, 'last_comparison'), usedF = join(STATE, 'compare_used.json');
 const last = existsSync(lastF) ? new Date(readFileSync(lastF, 'utf8')) : new Date(0);
 const waiting = drafts().filter((d) => d.category === 'comparison' && d.status === 'approved' && !d.buffer?.youtube);
 if (!env.GEMINI_API_KEY || (!force && (Date.now() - last < 20 * 3600_000 || waiting.length >= 4))) { console.log('compare: not due'); process.exit(0); }
+if (ytPausedUntil()) { console.log('compare: not due (YouTube paused after a bot check)'); process.exit(0); }
 if (!dry) writeFileSync(lastF, new Date().toISOString());   // also counts failed tries, so a bad day doesn't loop every 15 min
 
-const YT = (args) => sh(tool('yt-dlp'), ['--no-warnings', '--socket-timeout', '20', '--retries', '5', '--fragment-retries', '5', '--ffmpeg-location', BIN, ...args], { timeout: 600_000 });
+const YT = (args) => ytdlp(['--no-warnings', '--socket-timeout', '20', '--retries', '5', '--fragment-retries', '5', '--ffmpeg-location', BIN, ...args], { timeout: 600_000 });
 const sources = readJSON(join(ROOT, 'channels.json'), []).filter((c) => c.type === 'comparison');
 const used = readJSON(usedF, {});   // videoId -> { uses, features: [], bad }
 const BAD = /leak|mods?\b|concept|trailer|fan.?made|remake|rdr|red dead|gta ?(4|iv)\b|san andreas|online|parody|mobile|map size/i;

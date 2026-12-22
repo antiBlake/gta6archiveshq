@@ -19,6 +19,24 @@ export const saveDraft = (d) => writeFileSync(join(DRAFTS, `${d.id}.json`), JSON
 // Use tools/bin (Mac) when present, otherwise the system tool (GitHub runner).
 export const tool = (name) => (existsSync(join(BIN, name)) ? join(BIN, name) : name);
 
+// yt-dlp for YouTube. Uses Node as yt-dlp's JavaScript runtime, spaces out requests, and after a
+// "confirm you're not a bot" answer pauses all YouTube calls for 3 h: retrying video after video only
+// gets the connection's IP flagged harder (phone-hotspot IPs are shared and get flagged often).
+const YT_BLOCK = join(STATE, 'yt_blocked_until');
+export const ytPausedUntil = () => { const t = existsSync(YT_BLOCK) ? new Date(readFileSync(YT_BLOCK, 'utf8').trim()) : null; return t && t > Date.now() ? t : null; };
+export function ytdlp(args, opts = {}) {
+  const p = ytPausedUntil();
+  if (p) throw new Error(`YouTube paused after a bot check until ${p.toISOString()}`);
+  try { return sh(tool('yt-dlp'), ['--js-runtimes', `node:${process.execPath}`, '--sleep-requests', '1.5', ...args], opts); }
+  catch (e) {
+    if (/confirm you.?re not a bot/i.test(`${e.stderr ?? ''} ${e.message}`)) {
+      writeFileSync(YT_BLOCK, new Date(Date.now() + 3 * 3600_000).toISOString());
+      log('YouTube bot check: pausing YouTube for 3 h');
+    }
+    throw e;
+  }
+}
+
 export function cleanTitle(t) {
   const mission = t.match(/Mission\s*#?\s*\d+\s*[-–—:]\s*([^|\[(]+)/i);         // "Mission #3 - Gear Up (…)" -> "Mission: Gear Up"
   if (mission) return `Mission: ${mission[1].replace(/\s{2,}/g, ' ').trim()}`;

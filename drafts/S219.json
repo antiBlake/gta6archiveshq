@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-22T15:00:00+00:00",
   "credit": "Dahlia",
@@ -77,5 +77,20 @@
   "publish_platforms": [
     "tiktok",
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b2a3793080fe2ef03ae4b88",
+      "status": "scheduled",
+      "dueAt": "2026-12-22T15:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b2a3793080fe2ef03ae4b8a",
+      "status": "scheduled",
+      "dueAt": "2026-12-22T15:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

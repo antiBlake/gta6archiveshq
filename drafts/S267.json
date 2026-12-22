@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-22T14:00:00+00:00",
   "credit": "kyootbot",
@@ -60,5 +60,14 @@
   "notes": "quality 7/10. Kyootbot jumps out of a moving van on a Vice City highway overpass and falls to her death. Source: https://www.twitch.tv/kyootbot/clip/EvilZanyAsteriskDeIlluminati-J9ai9smfqSJrVu6A (314 views). Change the on-screen hook with: hook S267: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2a37a483d86b2a4aec3f8d",
+      "status": "scheduled",
+      "dueAt": "2026-12-22T14:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

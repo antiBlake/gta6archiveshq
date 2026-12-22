@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-22T07:00:00+00:00",
   "credit": "Gingy",
@@ -76,5 +76,14 @@
   "notes": "quality 7/10. Gingy drives recklessly on a GTA 6 highway, causing multiple crashes while repeatedly saying sorry until her car catches fire. Source: https://www.twitch.tv/gingy/clip/IgnorantVastJuiceKlappa-3FJAuAXBElMjjhj2 (339 views). Change the on-screen hook with: hook S270: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2a37a583d86b2a4aec3f8f",
+      "status": "sending",
+      "dueAt": "2026-12-22T08:41:09.968Z",
+      "mode": "now"
+    }
+  },
+  "x_status": "pending"
 }

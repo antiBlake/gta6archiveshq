@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-22T13:00:00+00:00",
   "credit": "AdrianaChechik_",
@@ -102,5 +102,20 @@
   "publish_platforms": [
     "tiktok",
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b2a3797daea0103b520d0ca",
+      "status": "scheduled",
+      "dueAt": "2026-12-22T13:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b2a379783d86b2a4aec335b",
+      "status": "scheduled",
+      "dueAt": "2026-12-22T13:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

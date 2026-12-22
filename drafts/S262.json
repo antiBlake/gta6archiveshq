@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-22T08:00:00+00:00",
   "credit": "Elina",
@@ -141,5 +141,14 @@
   "notes": "quality 7/10. A cop arrests a drunk driver in GTA 6 who rants about her mafia father while streamer Elina watches. Source: https://www.twitch.tv/elina/clip/LachrymoseBlitheSkunkOMGScoots-xVPSf9We1pSbzqj_ (361 views). Change the on-screen hook with: hook S262: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2a3798ab866dbb53ea7818",
+      "status": "sending",
+      "dueAt": "2026-12-22T08:40:56.659Z",
+      "mode": "now"
+    }
+  },
+  "x_status": "pending"
 }

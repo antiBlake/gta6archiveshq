@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-23T19:00:00+00:00",
+  "slot": "2026-12-23T21:00:00+00:00",
   "credit": "PatStaresAt",
   "category": "streamer",
   "media": "media/edits/S258.mp4",
@@ -118,5 +118,17 @@
       }
     }
   },
-  "notes": "quality 8/10. PatStaresAt realizes a short NPC in a GTA 6 store is the same height as him and has a comedic breakdown. Source: https://www.twitch.tv/patstaresat/clip/FurryInventiveOpossumDxCat-rx4EeMjDtrLTcWVn (307 views). Change the on-screen hook with: hook S258: NEW TEXT"
+  "notes": "quality 8/10. PatStaresAt realizes a short NPC in a GTA 6 store is the same height as him and has a comedic breakdown. Source: https://www.twitch.tv/patstaresat/clip/FurryInventiveOpossumDxCat-rx4EeMjDtrLTcWVn (307 views). Change the on-screen hook with: hook S258: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2bebdb2dbec32e4bc6cd0c",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T21:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

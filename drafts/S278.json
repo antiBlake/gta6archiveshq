@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-23T18:00:00+00:00",
+  "slot": "2026-12-23T19:00:00+00:00",
   "credit": "Sweet_Anita",
   "category": "streamer",
   "media": "media/edits/S278.mp4",
@@ -103,5 +103,17 @@
       }
     }
   },
-  "notes": "quality 6/10. Sweet_Anita is racing a dirt bike in a muddy track when she gets knocked off and run over by other vehicles. Source: https://www.twitch.tv/sweet_anita/clip/HonestRelievedPotatoSMOrc-zl9zRfm0LxLl64fv (305 views). Change the on-screen hook with: hook S278: NEW TEXT"
+  "notes": "quality 6/10. Sweet_Anita is racing a dirt bike in a muddy track when she gets knocked off and run over by other vehicles. Source: https://www.twitch.tv/sweet_anita/clip/HonestRelievedPotatoSMOrc-zl9zRfm0LxLl64fv (305 views). Change the on-screen hook with: hook S278: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2bebda2cf6e485e4e23021",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T19:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

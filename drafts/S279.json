@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-23T14:00:00+01:00",
+  "slot": "2026-12-23T20:00:00+00:00",
   "credit": "nyanners",
   "category": "streamer",
   "media": "media/edits/S279.mp4",
@@ -103,5 +103,17 @@
       }
     }
   },
-  "notes": "quality 7/10. Lucia gets harassed by tourists on a Vice City sidewalk and ends up knocking both of them out into a planter box. Source: https://www.twitch.tv/nyanners/clip/FlirtyBlightedAppleAMPTropPunch-jJstrkyUa36hSLdo (313 views). Change the on-screen hook with: hook S279: NEW TEXT"
+  "notes": "quality 7/10. Lucia gets harassed by tourists on a Vice City sidewalk and ends up knocking both of them out into a planter box. Source: https://www.twitch.tv/nyanners/clip/FlirtyBlightedAppleAMPTropPunch-jJstrkyUa36hSLdo (313 views). Change the on-screen hook with: hook S279: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2bebd9f8ac222a8a541da6",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T20:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

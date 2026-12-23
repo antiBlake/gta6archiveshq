@@ -5,9 +5,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-23T20:00:00+00:00",
+  "slot": "2026-12-23T22:00:00+00:00",
   "credit": "Aryssa614",
   "category": "streamer",
   "media": "media/edits/S184.mp4",
@@ -99,5 +99,14 @@
   "tiktok_studio": {
     "scheduled": "2026-12-18T21:00:00+01:00",
     "by": "Claude via TikTok Studio (Buffer API limit)"
-  }
+  },
+  "buffer": {
+    "instagram": {
+      "id": "6b2bebd82538debd6c6a308a",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T22:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

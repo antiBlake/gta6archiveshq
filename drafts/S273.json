@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-23T07:00:00+00:00",
   "credit": "Peter",
@@ -83,5 +83,24 @@
       }
     }
   },
-  "notes": "quality 8/10. Peter refuses to stop at a gas station to fix his car during a mission, claiming he wants to rely on his own skills, but immediately crashes. Source: https://www.twitch.tv/peter/clip/FragileVivaciousFungusTTours-myQ2eNOVDAS0ZBh0 (304 views). Change the on-screen hook with: hook S273: NEW TEXT"
+  "notes": "quality 8/10. Peter refuses to stop at a gas station to fix his car during a mission, claiming he wants to rely on his own skills, but immediately crashes. Source: https://www.twitch.tv/peter/clip/FragileVivaciousFungusTTours-myQ2eNOVDAS0ZBh0 (304 views). Change the on-screen hook with: hook S273: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b2b20d6e4cc67a486d61208",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T07:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b2b20d60e2d6912ecc08dac",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T07:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

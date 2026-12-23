@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-23T08:00:00+00:00",
   "credit": "Vinesauce",
@@ -103,5 +103,24 @@
       }
     }
   },
-  "notes": "quality 8/10. Lucia argues with Raul over a heist cut while riding an electric scooter, then accidentally falls off a high ledge and dies. Source: https://www.twitch.tv/vinesauce/clip/TubularHandsomeMeatloafWTRuck-gx7peEsxcGOwT31c (420 views). Change the on-screen hook with: hook S272: NEW TEXT"
+  "notes": "quality 8/10. Lucia argues with Raul over a heist cut while riding an electric scooter, then accidentally falls off a high ledge and dies. Source: https://www.twitch.tv/vinesauce/clip/TubularHandsomeMeatloafWTRuck-gx7peEsxcGOwT31c (420 views). Change the on-screen hook with: hook S272: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b2b20d40e2d6912ecc08d5f",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T08:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b2b20d5e4cc67a486d6115c",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T08:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

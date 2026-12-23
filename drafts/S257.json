@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-23T16:00:00+00:00",
   "credit": "DizzyKitten",
@@ -69,7 +69,15 @@
   },
   "notes": "quality 8/10. DizzyKitten attempts to escape the police on a straightaway in GTA 6, but crashes at an intersection and gets instantly wasted. Source: https://www.twitch.tv/dizzykitten/clip/SpeedySuccessfulKuduDerp-8iIVCCF9e_7sBNUt (316 views). Change the on-screen hook with: hook S257: NEW TEXT",
   "publish_platforms": [
-    "tiktok",
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2b8802f246ed45ed05acf9",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T16:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

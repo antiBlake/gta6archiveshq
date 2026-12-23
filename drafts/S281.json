@@ -1,0 +1,122 @@
+{
+  "id": "S281",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-23T21:00:00+01:00",
+  "credit": "parkenharbor",
+  "category": "streamer",
+  "media": "media/edits/S281.mp4",
+  "media_x": "media/edits/S281_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S281.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S281_x.mp4",
+  "hook": "This GTA 6 NPC was using Jason for dating app photos",
+  "captions": {
+    "x": "Parkenharbor encountered an NPC trying to AI face swap onto Jason's body in GTA 6 🤳\n\n🎥 parkenharbor on Twitch",
+    "tiktok": "Parkenharbor encountered an NPC trying to AI face swap onto Jason's body in GTA 6 🤳 🎥 parkenharbor on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Parkenharbor encountered an NPC trying to AI face swap onto Jason's body in GTA 6 🤳 🎥 parkenharbor on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Parkenharbor encountered an NPC trying to AI face swap onto Jason's body in GTA 6 🤳\n\n🎥 parkenharbor on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 Muscle Beach AI Catfish NPC Encounter",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "An NPC photoshops Jason's physique for a dating app on Vice Beach, leading Jason to knock him out.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 8.5,
+        "end": 11.5,
+        "text": "Hey, lookin' good bro. You mind?"
+      },
+      {
+        "start": 11.6,
+        "end": 13.5,
+        "text": "Uh, do I got a choice?"
+      },
+      {
+        "start": 13.8,
+        "end": 16,
+        "text": "Ah, don't worry about it. Thanks, dude!"
+      },
+      {
+        "start": 16.1,
+        "end": 17.5,
+        "text": "Ugh, f***in' weirdo."
+      },
+      {
+        "start": 17.6,
+        "end": 20,
+        "text": "I am totally AI-ing my face"
+      },
+      {
+        "start": 20.1,
+        "end": 23.5,
+        "text": "on that body. Gonna get me matched"
+      },
+      {
+        "start": 23.6,
+        "end": 25,
+        "text": "like a m***erf***er, my guy!"
+      },
+      {
+        "start": 25.5,
+        "end": 27.5,
+        "text": "Ow! What? Why?"
+      },
+      {
+        "start": 28.5,
+        "end": 30.5,
+        "text": "Good luck with the catfishing, bro."
+      },
+      {
+        "start": 30.6,
+        "end": 32.5,
+        "text": "I've done nothing to deserve this!"
+      },
+      {
+        "start": 33,
+        "end": 37,
+        "text": "Technically not catfishing, I'm using my face."
+      },
+      {
+        "start": 42.5,
+        "end": 44,
+        "text": "B***h."
+      },
+      {
+        "start": 44.2,
+        "end": 49,
+        "text": "No! I hate doing evil things!"
+      }
+    ],
+    "file": "media/raw/tw_AliveFunKimchi4Head-LuvysrYMg0m2nqdM.mp4",
+    "start": 7.7,
+    "end": 49.8,
+    "credit": "twitch.tv/parkenharbor",
+    "caption": "GTA 6 catfishing encounter",
+    "url": "https://www.twitch.tv/parkenharbor/clip/AliveFunKimchi4Head-LuvysrYMg0m2nqdM",
+    "twitch": "parkenharbor",
+    "views": 531,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.43,
+        "w": 0.21,
+        "x": 0.77,
+        "y": 0.15
+      }
+    }
+  },
+  "notes": "quality 8/10. An NPC photoshops Jason's physique for a dating app on Vice Beach, leading Jason to knock him out. Source: https://www.twitch.tv/parkenharbor/clip/AliveFunKimchi4Head-LuvysrYMg0m2nqdM (531 views). Change the on-screen hook with: hook S281: NEW TEXT"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "S280",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-23T15:00:00+01:00",
+  "credit": "Peter",
+  "category": "streamer",
+  "media": "media/edits/S280.mp4",
+  "media_x": "media/edits/S280_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S280.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S280_x.mp4",
+  "hook": "When GTA 6 autodrive learns your worst driving habits",
+  "captions": {
+    "x": "Peter trusted autodrive for five seconds and immediately paid the price 💀\n\n🎥 Peter on Twitch",
+    "tiktok": "Peter trusted autodrive for five seconds and immediately paid the price 💀 🎥 Peter on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Peter trusted autodrive for five seconds and immediately paid the price 💀 🎥 Peter on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Peter trusted autodrive for five seconds and immediately paid the price 💀\n\n🎥 Peter on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 Autodrive Highway Crash Fail",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "While cruising in cinematic view down the highway, Peter's car plows head-on into a barrier before spinning around and continuing down the ramp.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [],
+    "file": "media/raw/tw_RepleteCallousKeyboardDatBoi-OwwtStevFfjI2RQG.mp4",
+    "start": 0,
+    "end": 19,
+    "credit": "twitch.tv/peter",
+    "caption": "Autodrive at its finest",
+    "url": "https://www.twitch.tv/peter/clip/RepleteCallousKeyboardDatBoi-OwwtStevFfjI2RQG",
+    "twitch": "peter",
+    "views": 310,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.35,
+        "w": 0.16,
+        "x": 0.83,
+        "y": 0.65
+      }
+    }
+  },
+  "notes": "quality 7/10. While cruising in cinematic view down the highway, Peter's car plows head-on into a barrier before spinning around and continuing down the ramp. Source: https://www.twitch.tv/peter/clip/RepleteCallousKeyboardDatBoi-OwwtStevFfjI2RQG (310 views). Change the on-screen hook with: hook S280: NEW TEXT"
+}

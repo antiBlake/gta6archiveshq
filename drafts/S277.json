@@ -1,0 +1,172 @@
+{
+  "id": "S277",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-23T11:00:00+01:00",
+  "credit": "muvaellaivy",
+  "category": "streamer",
+  "media": "media/edits/S277.mp4",
+  "media_x": "media/edits/S277_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S277.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S277_x.mp4",
+  "hook": "Jason is officially the worst driver in GTA 6",
+  "captions": {
+    "x": "Muvaellaivy might need to take the wheel for the rest of the game after this performance. 😂\n\n🎥 muvaellaivy on Twitch",
+    "tiktok": "Muvaellaivy might need to take the wheel for the rest of the game after this performance. 😂 🎥 muvaellaivy on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Muvaellaivy might need to take the wheel for the rest of the game after this performance. 😂 🎥 muvaellaivy on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Muvaellaivy might need to take the wheel for the rest of the game after this performance. 😂\n\n🎥 muvaellaivy on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Jason being a terrible driver in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "A streamer screams in frustration as her AI companion Jason drives their truck down a set of stairs and gets stuck.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 14.1,
+        "end": 14.9,
+        "text": "Jason"
+      },
+      {
+        "start": 15,
+        "end": 15.9,
+        "text": "Jason"
+      },
+      {
+        "start": 16,
+        "end": 17.9,
+        "text": "Jason I really I'm not"
+      },
+      {
+        "start": 18,
+        "end": 18.9,
+        "text": "Jason"
+      },
+      {
+        "start": 19,
+        "end": 19.9,
+        "text": "Jason"
+      },
+      {
+        "start": 20,
+        "end": 20.9,
+        "text": "Jason"
+      },
+      {
+        "start": 21,
+        "end": 21.9,
+        "text": "Jason"
+      },
+      {
+        "start": 22,
+        "end": 22.9,
+        "text": "Jason"
+      },
+      {
+        "start": 24.5,
+        "end": 26,
+        "text": "Jason but you see why"
+      },
+      {
+        "start": 26.1,
+        "end": 27.5,
+        "text": "I don't let you drive?"
+      },
+      {
+        "start": 27.6,
+        "end": 28.9,
+        "text": "Jason!"
+      },
+      {
+        "start": 29,
+        "end": 31,
+        "text": "Jason!"
+      },
+      {
+        "start": 34,
+        "end": 34.9,
+        "text": "Jason"
+      },
+      {
+        "start": 35,
+        "end": 35.9,
+        "text": "Jason"
+      },
+      {
+        "start": 36.1,
+        "end": 38.5,
+        "text": "Are you a f***ing idiot?"
+      },
+      {
+        "start": 39.1,
+        "end": 41,
+        "text": "What are you doing?"
+      },
+      {
+        "start": 42.1,
+        "end": 43.5,
+        "text": "Jason!"
+      },
+      {
+        "start": 44.1,
+        "end": 45.5,
+        "text": "Jason!"
+      },
+      {
+        "start": 49.1,
+        "end": 50.5,
+        "text": "Look at you you f***ing"
+      },
+      {
+        "start": 50.6,
+        "end": 51.5,
+        "text": "donkey of the day"
+      },
+      {
+        "start": 51.6,
+        "end": 53,
+        "text": "Look at you!"
+      },
+      {
+        "start": 53.1,
+        "end": 54.5,
+        "text": "You gotta be a"
+      },
+      {
+        "start": 54.6,
+        "end": 56,
+        "text": "f***ing idiot!"
+      }
+    ],
+    "file": "media/raw/tw_CorrectEmpathicDuckHassanChop-m1Ttk6dIJC9_j4Gv.mp4",
+    "start": 13.7,
+    "end": 56,
+    "credit": "twitch.tv/muvaellaivy",
+    "caption": "Jason needs his license revoked",
+    "url": "https://www.twitch.tv/muvaellaivy/clip/CorrectEmpathicDuckHassanChop-m1Ttk6dIJC9_j4Gv",
+    "twitch": "muvaellaivy",
+    "views": 380,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.28,
+        "w": 0.27,
+        "x": 0.73,
+        "y": 0.04
+      }
+    }
+  },
+  "notes": "quality 8/10. A streamer screams in frustration as her AI companion Jason drives their truck down a set of stairs and gets stuck. Source: https://www.twitch.tv/muvaellaivy/clip/CorrectEmpathicDuckHassanChop-m1Ttk6dIJC9_j4Gv (380 views). Change the on-screen hook with: hook S277: NEW TEXT"
+}

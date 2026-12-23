@@ -1,0 +1,157 @@
+{
+  "id": "S276",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-23T09:00:00+01:00",
+  "credit": "Jacque",
+  "category": "streamer",
+  "media": "media/edits/S276.mp4",
+  "media_x": "media/edits/S276_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S276.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S276_x.mp4",
+  "hook": "Lucia has no chill when it comes to Jason's outfits",
+  "captions": {
+    "x": "Jacque witnesses the chaotic relationship dynamic between Lucia and Jason in GTA 6. 🚗\n\n🎥 Jacque on Twitch",
+    "tiktok": "Jacque witnesses the chaotic relationship dynamic between Lucia and Jason in GTA 6. 🚗 🎥 Jacque on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Jacque witnesses the chaotic relationship dynamic between Lucia and Jason in GTA 6. 🚗 🎥 Jacque on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Jacque witnesses the chaotic relationship dynamic between Lucia and Jason in GTA 6. 🚗\n\n🎥 Jacque on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Lucia and Jason arguing about clothes in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Lucia and Jason have a heated argument about their personalities and Jason's fashion choices while driving through the city.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 0.8,
+        "text": "What's wrong with"
+      },
+      {
+        "start": 0.8,
+        "end": 1.5,
+        "text": "the way I dress?"
+      },
+      {
+        "start": 1.5,
+        "end": 2.2,
+        "text": "Oh please, you know"
+      },
+      {
+        "start": 2.2,
+        "end": 3,
+        "text": "how you dress."
+      },
+      {
+        "start": 3,
+        "end": 4.2,
+        "text": "Is this really the time"
+      },
+      {
+        "start": 4.2,
+        "end": 5.5,
+        "text": "to be talking about this?"
+      },
+      {
+        "start": 5.5,
+        "end": 7.5,
+        "text": "There, that. You practiced that one."
+      },
+      {
+        "start": 7.5,
+        "end": 9,
+        "text": "I know you practiced that s***."
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "text": "Maybe you should practice that s***."
+      },
+      {
+        "start": 11,
+        "end": 12.5,
+        "text": "Excuse me?"
+      },
+      {
+        "start": 12.5,
+        "end": 13.7,
+        "text": "Instead of flying off"
+      },
+      {
+        "start": 13.7,
+        "end": 15,
+        "text": "the f***in' handle."
+      },
+      {
+        "start": 15,
+        "end": 16.5,
+        "text": "Oh please, at least I'm"
+      },
+      {
+        "start": 16.5,
+        "end": 18,
+        "text": "capable of expressing emotion."
+      },
+      {
+        "start": 18,
+        "end": 20,
+        "text": "I have a personality."
+      },
+      {
+        "start": 20,
+        "end": 21.5,
+        "text": "Alright, you don't gotta"
+      },
+      {
+        "start": 21.5,
+        "end": 23,
+        "text": "be jealous."
+      },
+      {
+        "start": 23,
+        "end": 25,
+        "text": "Mmm, mm-hmm, right, yeah."
+      },
+      {
+        "start": 25,
+        "end": 27,
+        "text": "Hmm."
+      },
+      {
+        "start": 27.5,
+        "end": 29,
+        "text": "Oh damn."
+      }
+    ],
+    "file": "media/raw/tw_TangibleLightWrenchCeilingCat-hQDoHU4N8eD8z4xb.mp4",
+    "start": 0,
+    "end": 29.8,
+    "credit": "twitch.tv/jacque",
+    "caption": "Lucia and Jason's first fight",
+    "url": "https://www.twitch.tv/jacque/clip/TangibleLightWrenchCeilingCat-hQDoHU4N8eD8z4xb",
+    "twitch": "jacque",
+    "views": 323,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.38,
+        "w": 0.18,
+        "x": 0.007,
+        "y": 0.06
+      }
+    }
+  },
+  "notes": "quality 7/10. Lucia and Jason have a heated argument about their personalities and Jason's fashion choices while driving through the city. Source: https://www.twitch.tv/jacque/clip/TangibleLightWrenchCeilingCat-hQDoHU4N8eD8z4xb (323 views). Change the on-screen hook with: hook S276: NEW TEXT"
+}

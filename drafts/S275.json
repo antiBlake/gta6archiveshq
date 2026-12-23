@@ -1,0 +1,107 @@
+{
+  "id": "S275",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-23T08:00:00+01:00",
+  "credit": "Chloe__IRL",
+  "category": "streamer",
+  "media": "media/edits/S275.mp4",
+  "media_x": "media/edits/S275_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S275.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S275_x.mp4",
+  "hook": "Chloe__IRL trying to make Jason and Lucia kiss in GTA 6",
+  "captions": {
+    "x": "Chloe__IRL was desperate to see Jason and Lucia kiss in GTA 6. ❤️\n\n🎥 Chloe__IRL on Twitch",
+    "tiktok": "Chloe__IRL was desperate to see Jason and Lucia kiss in GTA 6. ❤️ 🎥 Chloe__IRL on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Chloe__IRL was desperate to see Jason and Lucia kiss in GTA 6. ❤️ 🎥 Chloe__IRL on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Chloe__IRL was desperate to see Jason and Lucia kiss in GTA 6. ❤️\n\n🎥 Chloe__IRL on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 Jason and Lucia Kiss Interaction",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "Chloe__IRL stops walking with Jason in GTA 6 and waits eagerly until Lucia pulls him in for a kiss.",
+    "model": "gemini-flash-latest",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 21.2,
+        "end": 23.5,
+        "text": "All right, you can leave now, Jason."
+      },
+      {
+        "start": 29.5,
+        "end": 31.5,
+        "text": "I thought they were going to kiss."
+      },
+      {
+        "start": 31.6,
+        "end": 33.5,
+        "text": "Are they going to kiss?"
+      },
+      {
+        "start": 33.8,
+        "end": 35,
+        "text": "Kiss!"
+      },
+      {
+        "start": 36.5,
+        "end": 38,
+        "text": "No..."
+      },
+      {
+        "start": 44.5,
+        "end": 46.5,
+        "text": "What are they doing?"
+      },
+      {
+        "start": 48,
+        "end": 49.3,
+        "text": "Kiss!"
+      },
+      {
+        "start": 49.8,
+        "end": 51.5,
+        "text": "There we go."
+      },
+      {
+        "start": 55.2,
+        "end": 57,
+        "text": "Okay now f*** off though."
+      },
+      {
+        "start": 57,
+        "end": 58,
+        "text": "Now f*** off."
+      }
+    ],
+    "file": "media/raw/tw_BlightedHilariousHabaneroRuleFive-iYuzPGOUPcnG29zF.mp4",
+    "start": 20.7,
+    "end": 58.8,
+    "credit": "twitch.tv/chloe__irl",
+    "caption": "Jason and Lucia romance options",
+    "url": "https://www.twitch.tv/chloe__irl/clip/BlightedHilariousHabaneroRuleFive-iYuzPGOUPcnG29zF",
+    "twitch": "chloe__irl",
+    "views": 326,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.32,
+        "w": 0.21,
+        "x": 0.01,
+        "y": 0.41
+      }
+    }
+  },
+  "notes": "quality 7/10. Chloe__IRL stops walking with Jason in GTA 6 and waits eagerly until Lucia pulls him in for a kiss. Source: https://www.twitch.tv/chloe__irl/clip/BlightedHilariousHabaneroRuleFive-iYuzPGOUPcnG29zF (326 views). Change the on-screen hook with: hook S275: NEW TEXT"
+}

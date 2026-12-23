@@ -1,0 +1,66 @@
+{
+  "id": "S284",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-24T08:00:00+01:00",
+  "credit": "andersonjph",
+  "category": "streamer",
+  "media": "media/edits/S284.mp4",
+  "media_x": "media/edits/S284_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S284.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S284_x.mp4",
+  "hook": "This GTA 6 NPC found a very dangerous commute",
+  "captions": {
+    "x": "andersonjph spotted the most fearless cyclist in GTA 6 riding on top of a highway barrier wall 🚴\n\n🎥 andersonjph on Twitch",
+    "tiktok": "andersonjph spotted the most fearless cyclist in GTA 6 riding on top of a highway barrier wall 🚴 🎥 andersonjph on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "andersonjph spotted the most fearless cyclist in GTA 6 riding on top of a highway barrier wall 🚴 🎥 andersonjph on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "andersonjph spotted the most fearless cyclist in GTA 6 riding on top of a highway barrier wall 🚴\n\n🎥 andersonjph on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Cyclist Riding Highway Wall in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "A streamer spots a GTA 6 NPC riding a bicycle along the top of a highway barrier wall.",
+    "model": "gemini-3.5-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 12,
+        "end": 14,
+        "text": "Come on, man!"
+      },
+      {
+        "start": 15,
+        "end": 17,
+        "text": "Oh, he's a cyclist!"
+      },
+      {
+        "start": 21,
+        "end": 24,
+        "text": "Listen, I'm a vet."
+      }
+    ],
+    "file": "media/raw/tw_UnsightlyDaintyHummingbirdGivePLZ-1zPD-PyBsmOBnOr-.mp4",
+    "start": 11.7,
+    "end": 24.8,
+    "credit": "twitch.tv/andersonjph",
+    "caption": "He is riding on the wall",
+    "url": "https://www.twitch.tv/andersonjph/clip/UnsightlyDaintyHummingbirdGivePLZ-1zPD-PyBsmOBnOr-",
+    "twitch": "andersonjph",
+    "views": 356,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. A streamer spots a GTA 6 NPC riding a bicycle along the top of a highway barrier wall. Source: https://www.twitch.tv/andersonjph/clip/UnsightlyDaintyHummingbirdGivePLZ-1zPD-PyBsmOBnOr- (356 views). Change the on-screen hook with: hook S284: NEW TEXT"
+}

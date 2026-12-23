@@ -1,0 +1,107 @@
+{
+  "id": "S279",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-23T14:00:00+01:00",
+  "credit": "nyanners",
+  "category": "streamer",
+  "media": "media/edits/S279.mp4",
+  "media_x": "media/edits/S279_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S279.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S279_x.mp4",
+  "hook": "Tourists learned the hard way not to test Lucia in GTA 6",
+  "captions": {
+    "x": "Nyanners could not stop laughing after this tourist faceplanted in GTA 6 😂\n\n🎥 nyanners on Twitch",
+    "tiktok": "Nyanners could not stop laughing after this tourist faceplanted in GTA 6 😂 🎥 nyanners on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Nyanners could not stop laughing after this tourist faceplanted in GTA 6 😂 🎥 nyanners on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Nyanners could not stop laughing after this tourist faceplanted in GTA 6 😂\n\n🎥 nyanners on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Lucia Street Fight Knockout in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "Lucia gets harassed by tourists on a Vice City sidewalk and ends up knocking both of them out into a planter box.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 2,
+        "end": 3.8,
+        "text": "Tourist: Back off, pal!"
+      },
+      {
+        "start": 3.8,
+        "end": 5.8,
+        "text": "Lucia: Whoa, back the f*** up!"
+      },
+      {
+        "start": 5.8,
+        "end": 7.5,
+        "text": "Tourist: What? What? Do it!"
+      },
+      {
+        "start": 12,
+        "end": 14.5,
+        "text": "Tourist: Oh my God, call 911!"
+      },
+      {
+        "start": 16.5,
+        "end": 18.2,
+        "text": "Tourist: Don't worry, just got a punch!"
+      },
+      {
+        "start": 18.2,
+        "end": 20.2,
+        "text": "Lucia: You get two for one!"
+      },
+      {
+        "start": 23.5,
+        "end": 25.2,
+        "text": "Tourist: We're going, that's it."
+      },
+      {
+        "start": 27.2,
+        "end": 29,
+        "text": "Lucia: What a crybaby."
+      },
+      {
+        "start": 31.5,
+        "end": 33.2,
+        "text": "Tourist: Oh, God."
+      },
+      {
+        "start": 35,
+        "end": 37,
+        "text": "Remember when she fell into the plant?"
+      }
+    ],
+    "file": "media/raw/tw_FlirtyBlightedAppleAMPTropPunch-jJstrkyUa36hSLdo.mp4",
+    "start": 1.7,
+    "end": 37.8,
+    "credit": "twitch.tv/nyanners",
+    "caption": "Instant karma on the sidewalk",
+    "url": "https://www.twitch.tv/nyanners/clip/FlirtyBlightedAppleAMPTropPunch-jJstrkyUa36hSLdo",
+    "twitch": "nyanners",
+    "views": 313,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.6,
+        "w": 0.28,
+        "x": 0.72,
+        "y": 0.4
+      }
+    }
+  },
+  "notes": "quality 7/10. Lucia gets harassed by tourists on a Vice City sidewalk and ends up knocking both of them out into a planter box. Source: https://www.twitch.tv/nyanners/clip/FlirtyBlightedAppleAMPTropPunch-jJstrkyUa36hSLdo (313 views). Change the on-screen hook with: hook S279: NEW TEXT"
+}

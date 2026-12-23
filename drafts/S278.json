@@ -1,0 +1,107 @@
+{
+  "id": "S278",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-23T12:00:00+01:00",
+  "credit": "Sweet_Anita",
+  "category": "streamer",
+  "media": "media/edits/S278.mp4",
+  "media_x": "media/edits/S278_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S278.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S278_x.mp4",
+  "hook": "Sweet Anita finds out how brutal GTA 6 racing is",
+  "captions": {
+    "x": "Sweet_Anita finds out the hard way that the AI drivers in GTA 6 don't play fair 🏍️\n\n🎥 Sweet_Anita on Twitch",
+    "tiktok": "Sweet_Anita finds out the hard way that the AI drivers in GTA 6 don't play fair 🏍️ 🎥 Sweet_Anita on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Sweet_Anita finds out the hard way that the AI drivers in GTA 6 don't play fair 🏍️ 🎥 Sweet_Anita on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Sweet_Anita finds out the hard way that the AI drivers in GTA 6 don't play fair 🏍️\n\n🎥 Sweet_Anita on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Sweet Anita gets run over in GTA 6 dirt bike race",
+  "judge": {
+    "complete": true,
+    "quality": 6,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Sweet_Anita is racing a dirt bike in a muddy track when she gets knocked off and run over by other vehicles.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 6,
+        "end": 8,
+        "text": "Did Lucia just eat s***?"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "text": "Did she just die?"
+      },
+      {
+        "start": 10,
+        "end": 11.5,
+        "text": "Oh no."
+      },
+      {
+        "start": 16,
+        "end": 18.5,
+        "text": "Oh no, don't push me about..."
+      },
+      {
+        "start": 18.5,
+        "end": 19.5,
+        "text": "...like that, it hurts!"
+      },
+      {
+        "start": 22,
+        "end": 24,
+        "text": "Oh! Oh my god!"
+      },
+      {
+        "start": 26.5,
+        "end": 28.5,
+        "text": "Run, run, run, run, run!"
+      },
+      {
+        "start": 28.5,
+        "end": 29.5,
+        "text": "Get back on, get back on!"
+      },
+      {
+        "start": 29.5,
+        "end": 31.5,
+        "text": "Ahhhhh!"
+      },
+      {
+        "start": 31.5,
+        "end": 32.5,
+        "text": "Okay."
+      }
+    ],
+    "file": "media/raw/tw_HonestRelievedPotatoSMOrc-zl9zRfm0LxLl64fv.mp4",
+    "start": 0,
+    "end": 34.8,
+    "credit": "twitch.tv/sweet_anita",
+    "caption": "GTA 6 racing is brutal",
+    "url": "https://www.twitch.tv/sweet_anita/clip/HonestRelievedPotatoSMOrc-zl9zRfm0LxLl64fv",
+    "twitch": "sweet_anita",
+    "views": 305,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.352,
+        "w": 0.148,
+        "x": 0.012,
+        "y": 0.285
+      }
+    }
+  },
+  "notes": "quality 6/10. Sweet_Anita is racing a dirt bike in a muddy track when she gets knocked off and run over by other vehicles. Source: https://www.twitch.tv/sweet_anita/clip/HonestRelievedPotatoSMOrc-zl9zRfm0LxLl64fv (305 views). Change the on-screen hook with: hook S278: NEW TEXT"
+}

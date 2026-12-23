@@ -1,0 +1,152 @@
+{
+  "id": "S285",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-24T09:00:00+01:00",
+  "credit": "Elina",
+  "category": "streamer",
+  "media": "media/edits/S285.mp4",
+  "media_x": "media/edits/S285_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S285.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S285_x.mp4",
+  "hook": "The sigma grindset has officially reached GTA 6",
+  "captions": {
+    "x": "Elina finds the ultimate alpha male influencer parody in the middle of nowhere. 😂\n\n🎥 Elina on Twitch",
+    "tiktok": "Elina finds the ultimate alpha male influencer parody in the middle of nowhere. 😂 🎥 Elina on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Elina finds the ultimate alpha male influencer parody in the middle of nowhere. 😂 🎥 Elina on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Elina finds the ultimate alpha male influencer parody in the middle of nowhere. 😂\n\n🎥 Elina on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Sigma grindset NPC parody in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 9,
+    "confidence": 1,
+    "reasons": [],
+    "what": "Elina encounters a GTA 6 NPC who is shouting hilarious parodies of alpha male influencer grindset quotes.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 10.5,
+        "end": 12.5,
+        "text": "Stay disciplined. It's grind season."
+      },
+      {
+        "start": 13.5,
+        "end": 15.5,
+        "text": "Season never changes on the island."
+      },
+      {
+        "start": 16.5,
+        "end": 18.5,
+        "text": "Rest is another word for death."
+      },
+      {
+        "start": 19.5,
+        "end": 21.5,
+        "text": "Sleep when you're successful."
+      },
+      {
+        "start": 21.5,
+        "end": 23.5,
+        "text": "Never rest on your success."
+      },
+      {
+        "start": 26.5,
+        "end": 28.5,
+        "text": "I think he hustled too hard."
+      },
+      {
+        "start": 28.5,
+        "end": 30.5,
+        "text": "Wait!"
+      },
+      {
+        "start": 31.5,
+        "end": 33.5,
+        "text": "Is this supposed to be like..."
+      },
+      {
+        "start": 33.5,
+        "end": 35.5,
+        "text": "...an Andrew Tate f***ing freak?"
+      },
+      {
+        "start": 36,
+        "end": 37.5,
+        "text": "Grind. Keep grinding."
+      },
+      {
+        "start": 38,
+        "end": 39.5,
+        "text": "Grind more. Grind harder."
+      },
+      {
+        "start": 39.5,
+        "end": 42,
+        "text": "Grind myself into a fine powder."
+      },
+      {
+        "start": 42,
+        "end": 44,
+        "text": "Then snort the powder."
+      },
+      {
+        "start": 44,
+        "end": 45,
+        "text": "And then grind more."
+      },
+      {
+        "start": 45,
+        "end": 47,
+        "text": "We all have the same 24 hours."
+      },
+      {
+        "start": 47,
+        "end": 48.5,
+        "text": "Except not me."
+      },
+      {
+        "start": 48.5,
+        "end": 50,
+        "text": "Grindsetted too hard."
+      },
+      {
+        "start": 50,
+        "end": 52,
+        "text": "My one hour is like..."
+      },
+      {
+        "start": 52,
+        "end": 54,
+        "text": "...everyone else's six hours."
+      }
+    ],
+    "file": "media/raw/tw_AggressiveSilkyReubenDAESuppy-dgZcKqQrZUlgjvFw.mp4",
+    "start": 10.2,
+    "end": 54,
+    "credit": "twitch.tv/elina",
+    "caption": "Sigma grindset in GTA 6",
+    "url": "https://www.twitch.tv/elina/clip/AggressiveSilkyReubenDAESuppy-dgZcKqQrZUlgjvFw",
+    "twitch": "elina",
+    "views": 337,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.55,
+        "w": 0.23,
+        "x": 0.77,
+        "y": 0.45
+      }
+    }
+  },
+  "notes": "quality 9/10. Elina encounters a GTA 6 NPC who is shouting hilarious parodies of alpha male influencer grindset quotes. Source: https://www.twitch.tv/elina/clip/AggressiveSilkyReubenDAESuppy-dgZcKqQrZUlgjvFw (337 views). Change the on-screen hook with: hook S285: NEW TEXT"
+}

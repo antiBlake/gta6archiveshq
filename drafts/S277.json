@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-23T11:00:00+01:00",
+  "slot": "2026-12-23T17:00:00+00:00",
   "credit": "muvaellaivy",
   "category": "streamer",
   "media": "media/edits/S277.mp4",
@@ -168,5 +168,17 @@
       }
     }
   },
-  "notes": "quality 8/10. A streamer screams in frustration as her AI companion Jason drives their truck down a set of stairs and gets stuck. Source: https://www.twitch.tv/muvaellaivy/clip/CorrectEmpathicDuckHassanChop-m1Ttk6dIJC9_j4Gv (380 views). Change the on-screen hook with: hook S277: NEW TEXT"
+  "notes": "quality 8/10. A streamer screams in frustration as her AI companion Jason drives their truck down a set of stairs and gets stuck. Source: https://www.twitch.tv/muvaellaivy/clip/CorrectEmpathicDuckHassanChop-m1Ttk6dIJC9_j4Gv (380 views). Change the on-screen hook with: hook S277: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2b904617fd51e0afc9726d",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T17:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

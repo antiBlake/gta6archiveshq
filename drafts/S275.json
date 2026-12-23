@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-23T08:00:00+01:00",
+  "slot": "2026-12-23T10:00:00+00:00",
   "credit": "Chloe__IRL",
   "category": "streamer",
   "media": "media/edits/S275.mp4",
@@ -103,5 +103,17 @@
       }
     }
   },
-  "notes": "quality 7/10. Chloe__IRL stops walking with Jason in GTA 6 and waits eagerly until Lucia pulls him in for a kiss. Source: https://www.twitch.tv/chloe__irl/clip/BlightedHilariousHabaneroRuleFive-iYuzPGOUPcnG29zF (326 views). Change the on-screen hook with: hook S275: NEW TEXT"
+  "notes": "quality 7/10. Chloe__IRL stops walking with Jason in GTA 6 and waits eagerly until Lucia pulls him in for a kiss. Source: https://www.twitch.tv/chloe__irl/clip/BlightedHilariousHabaneroRuleFive-iYuzPGOUPcnG29zF (326 views). Change the on-screen hook with: hook S275: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2b7ca2f7116d976071a6cf",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T10:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

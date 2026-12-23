@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-23T13:00:00+00:00",
+  "slot": "2026-12-23T15:00:00+00:00",
   "credit": "ZoReee",
   "category": "streamer",
   "media": "media/edits/S254.mp4",
@@ -111,5 +111,14 @@
   "notes": "quality 7/10. ZoReee checks under a porch in GTA 6 and finds a snake coiled in a nest. Source: https://www.twitch.tv/zoreee/clip/VainSeductiveKangarooFreakinStinkin-sAmyQ_IaQBNDJItn (1769 views). Change the on-screen hook with: hook S254: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2b7ca1b381c8984ad3dde5",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T15:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

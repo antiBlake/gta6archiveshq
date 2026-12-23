@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-23T12:00:00+00:00",
+  "slot": "2026-12-23T14:00:00+00:00",
   "credit": "muvaellaivy",
   "category": "streamer",
   "media": "media/edits/S248.mp4",
@@ -84,7 +84,15 @@
   },
   "notes": "quality 8/10. A streamer screams while flying through the air during a failed motorcycle stunt jump in GTA 6. Source: https://www.twitch.tv/muvaellaivy/clip/ColdbloodedSpookyHummingbirdSwiftRage-BieocPPSBjJI0sJB (441 views). Change the on-screen hook with: hook S248: NEW TEXT",
   "publish_platforms": [
-    "tiktok",
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2b7c9f0b13a9773e26e2e5",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T14:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

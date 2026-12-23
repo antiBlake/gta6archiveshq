@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-23T11:00:00+00:00",
+  "slot": "2026-12-23T13:00:00+00:00",
   "credit": "kattpaccino",
   "category": "streamer",
   "media": "media/edits/S247.mp4",
@@ -54,7 +54,15 @@
   },
   "notes": "quality 7/10. Kattpaccino enters the NINETINE nightclub in GTA 6 for the first time, reacting to the detailed environment and crowd. Source: https://www.twitch.tv/kattpaccino/clip/GorgeousTangentialTardigradeBudStar-6iGeaZnH3QT5-ATP (346 views). Change the on-screen hook with: hook S247: NEW TEXT",
   "publish_platforms": [
-    "tiktok",
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2b7ca00b13a9773e26e2e6",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T13:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

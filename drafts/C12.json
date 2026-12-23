@@ -6,8 +6,8 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
-  "slot": "2026-12-23T10:00:00+00:00",
+  "status": "published_buffer",
+  "slot": "2026-12-23T12:00:00+00:00",
   "credit": "Top Gaming Plays",
   "category": "creator",
   "media": "media/edits/C12.mp4",
@@ -78,10 +78,23 @@
       "videoId": "2TtCNFCrzQg",
       "url": "https://www.youtube.com/shorts/2TtCNFCrzQg",
       "dueAt": "2026-12-18T16:00:00.000Z"
+    },
+    "tiktok": {
+      "id": "6b2b7c9e0b13a9773e26e21c",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T12:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b2b7c9e0b13a9773e26e2e4",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T12:00:00.000Z",
+      "mode": "at"
     }
   },
   "publish_platforms": [
     "tiktok",
     "instagram"
-  ]
+  ],
+  "x_status": "pending"
 }

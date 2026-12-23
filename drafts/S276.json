@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-23T09:00:00+01:00",
+  "slot": "2026-12-23T11:00:00+00:00",
   "credit": "Jacque",
   "category": "streamer",
   "media": "media/edits/S276.mp4",
@@ -153,5 +153,17 @@
       }
     }
   },
-  "notes": "quality 7/10. Lucia and Jason have a heated argument about their personalities and Jason's fashion choices while driving through the city. Source: https://www.twitch.tv/jacque/clip/TangibleLightWrenchCeilingCat-hQDoHU4N8eD8z4xb (323 views). Change the on-screen hook with: hook S276: NEW TEXT"
+  "notes": "quality 7/10. Lucia and Jason have a heated argument about their personalities and Jason's fashion choices while driving through the city. Source: https://www.twitch.tv/jacque/clip/TangibleLightWrenchCeilingCat-hQDoHU4N8eD8z4xb (323 views). Change the on-screen hook with: hook S276: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2b7ca2b381c8984ad3dde7",
+      "status": "scheduled",
+      "dueAt": "2026-12-23T11:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

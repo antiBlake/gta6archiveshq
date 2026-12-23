@@ -1,0 +1,92 @@
+{
+  "id": "S282",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-23T22:00:00+01:00",
+  "credit": "carmen",
+  "category": "streamer",
+  "media": "media/edits/S282.mp4",
+  "media_x": "media/edits/S282_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S282.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S282_x.mp4",
+  "hook": "When you get stuck inside a crashing plane in GTA 6",
+  "captions": {
+    "x": "Carmen barely made it out of that plane crash in time ✈️\n\n🎥 carmen on Twitch",
+    "tiktok": "Carmen barely made it out of that plane crash in time ✈️ 🎥 carmen on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Carmen barely made it out of that plane crash in time ✈️ 🎥 carmen on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Carmen barely made it out of that plane crash in time ✈️\n\n🎥 carmen on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Bailing Out Of A Crashing Plane In GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.92,
+    "reasons": [],
+    "what": "Carmen gets trapped inside a low-flying jet in GTA 6 and barely parachutes to safety before it crashes into the ground.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5,
+        "end": 7,
+        "text": "He's still in the plane!"
+      },
+      {
+        "start": 8,
+        "end": 9.5,
+        "text": "Jason!"
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "text": "John, what are you doing?"
+      },
+      {
+        "start": 14.5,
+        "end": 16,
+        "text": "I can't get out!"
+      },
+      {
+        "start": 16.1,
+        "end": 17.5,
+        "text": "I can't get out!"
+      },
+      {
+        "start": 18,
+        "end": 19.5,
+        "text": "I'm pressing out!"
+      },
+      {
+        "start": 28,
+        "end": 29.5,
+        "text": "What the f***?"
+      }
+    ],
+    "file": "media/raw/tw_OilySullenAsparagusShazBotstix-75eys7vCOntIQpWI.mp4",
+    "start": 4.7,
+    "end": 30,
+    "credit": "twitch.tv/carmen",
+    "caption": "Bailing out at the last second",
+    "url": "https://www.twitch.tv/carmen/clip/OilySullenAsparagusShazBotstix-75eys7vCOntIQpWI",
+    "twitch": "carmen",
+    "views": 405,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.25,
+        "w": 0.22,
+        "x": 0.02,
+        "y": 0.65
+      }
+    }
+  },
+  "notes": "quality 8/10. Carmen gets trapped inside a low-flying jet in GTA 6 and barely parachutes to safety before it crashes into the ground. Source: https://www.twitch.tv/carmen/clip/OilySullenAsparagusShazBotstix-75eys7vCOntIQpWI (405 views). Change the on-screen hook with: hook S282: NEW TEXT"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "S283",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-23T23:00:00+01:00",
+  "credit": "DizzyKitten",
+  "category": "streamer",
+  "media": "media/edits/S283.mp4",
+  "media_x": "media/edits/S283_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S283.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S283_x.mp4",
+  "hook": "DizzyKitten had a terrible idea in GTA 6",
+  "captions": {
+    "x": "DizzyKitten asked Jason to distract the police in GTA 6 and immediately regretted it 😂\n\n🎥 DizzyKitten on Twitch",
+    "tiktok": "DizzyKitten asked Jason to distract the police in GTA 6 and immediately regretted it 😂 🎥 DizzyKitten on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "DizzyKitten asked Jason to distract the police in GTA 6 and immediately regretted it 😂 🎥 DizzyKitten on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "DizzyKitten asked Jason to distract the police in GTA 6 and immediately regretted it 😂\n\n🎥 DizzyKitten on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "DizzyKitten bad idea in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "DizzyKitten asks Jason to distract the cops in GTA 6, but they are immediately bombarded with gunfire as she bursts into laughter.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3,
+        "end": 5,
+        "text": "Jason, I have a really bad idea."
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "text": "Can you distract the law for me?"
+      }
+    ],
+    "file": "media/raw/tw_AlluringDarkSalamanderBudStar-2L3f8AgVP9iNqEvf.mp4",
+    "start": 1.7,
+    "end": 17.3,
+    "credit": "twitch.tv/dizzykitten",
+    "caption": "Distraction went wrong",
+    "url": "https://www.twitch.tv/dizzykitten/clip/AlluringDarkSalamanderBudStar-2L3f8AgVP9iNqEvf",
+    "twitch": "dizzykitten",
+    "views": 360,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. DizzyKitten asks Jason to distract the cops in GTA 6, but they are immediately bombarded with gunfire as she bursts into laughter. Source: https://www.twitch.tv/dizzykitten/clip/AlluringDarkSalamanderBudStar-2L3f8AgVP9iNqEvf (360 views). Change the on-screen hook with: hook S283: NEW TEXT"
+}

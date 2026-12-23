@@ -1,0 +1,82 @@
+{
+  "id": "S286",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-24T10:00:00+01:00",
+  "credit": "Vinesauce",
+  "category": "streamer",
+  "media": "media/edits/S286.mp4",
+  "media_x": "media/edits/S286_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S286.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-23_S286_x.mp4",
+  "hook": "Opening random car trunks in GTA 6 is a bad idea",
+  "captions": {
+    "x": "Vinesauce gets the fright of his life after checking a car trunk in GTA 6. 👻\n\n🎥 Vinesauce on Twitch",
+    "tiktok": "Vinesauce gets the fright of his life after checking a car trunk in GTA 6. 👻 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Vinesauce gets the fright of his life after checking a car trunk in GTA 6. 👻 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Vinesauce gets the fright of his life after checking a car trunk in GTA 6. 👻\n\n🎥 Vinesauce on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 haunted car trunk easter egg location",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Vinesauce discovers a jump scare easter egg inside a car trunk while playing GTA 6 and has a terrified reaction.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 2.2,
+        "end": 3.5,
+        "text": "I'm gonna go to the van."
+      },
+      {
+        "start": 3.5,
+        "end": 4.5,
+        "text": "Actually, you know what,"
+      },
+      {
+        "start": 4.5,
+        "end": 6.5,
+        "text": "if we're gonna go to the van..."
+      },
+      {
+        "start": 8.5,
+        "end": 10.5,
+        "text": "What the f***!"
+      },
+      {
+        "start": 15.5,
+        "end": 17.5,
+        "text": "Phew... s***."
+      }
+    ],
+    "file": "media/raw/tw_StrangeNiceMagpieGrammarKing-aNESUtojp_sIFZIQ.mp4",
+    "start": 1.9,
+    "end": 19.3,
+    "credit": "twitch.tv/vinesauce",
+    "caption": "GTA 6 haunted car easter egg",
+    "url": "https://www.twitch.tv/vinesauce/clip/StrangeNiceMagpieGrammarKing-aNESUtojp_sIFZIQ",
+    "twitch": "vinesauce",
+    "views": 310,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.21,
+        "w": 0.16,
+        "x": 0.01,
+        "y": 0.55
+      }
+    }
+  },
+  "notes": "quality 8/10. Vinesauce discovers a jump scare easter egg inside a car trunk while playing GTA 6 and has a terrified reaction. Source: https://www.twitch.tv/vinesauce/clip/StrangeNiceMagpieGrammarKing-aNESUtojp_sIFZIQ (310 views). Change the on-screen hook with: hook S286: NEW TEXT"
+}

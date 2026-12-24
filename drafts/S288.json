@@ -1,0 +1,127 @@
+{
+  "id": "S288",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-24T09:00:00+01:00",
+  "credit": "nyanners",
+  "category": "streamer",
+  "media": "media/edits/S288.mp4",
+  "media_x": "media/edits/S288_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-24_S288.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-24_S288_x.mp4",
+  "hook": "Nyanners tried to be nice to this GTA 6 NPC",
+  "captions": {
+    "x": "Nyanners just wanted a peaceful interaction but the GTA 6 controls had other plans 😂\n\n🎥 nyanners on Twitch",
+    "tiktok": "Nyanners just wanted a peaceful interaction but the GTA 6 controls had other plans 😂 🎥 nyanners on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Nyanners just wanted a peaceful interaction but the GTA 6 controls had other plans 😂 🎥 nyanners on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Nyanners just wanted a peaceful interaction but the GTA 6 controls had other plans 😂\n\n🎥 nyanners on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Nyanners funny accidental NPC knockout in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Nyanners is interacting with an NPC in GTA 6 when she accidentally punches her instead of grabbing her, leading to a fit of laughter.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1,
+        "end": 2.5,
+        "text": "I'm not leaving till I finish, damn!"
+      },
+      {
+        "start": 3,
+        "end": 4.5,
+        "text": "Best thing that ever happened"
+      },
+      {
+        "start": 4.5,
+        "end": 5.5,
+        "text": "to your stiff-a** ride..."
+      },
+      {
+        "start": 5.5,
+        "end": 6.5,
+        "text": "Ah! Back it up."
+      },
+      {
+        "start": 6.5,
+        "end": 7.5,
+        "text": "You're in my light."
+      },
+      {
+        "start": 7.5,
+        "end": 8.5,
+        "text": "I mean, I can slap you out"
+      },
+      {
+        "start": 8.5,
+        "end": 9.5,
+        "text": "my car if you want..."
+      },
+      {
+        "start": 9.5,
+        "end": 10.5,
+        "text": "Okay! G*ddamn..."
+      },
+      {
+        "start": 10.5,
+        "end": 12.5,
+        "text": "angry ass broke ass b*tch..."
+      },
+      {
+        "start": 12.5,
+        "end": 13.5,
+        "text": "How the hell you get a whip"
+      },
+      {
+        "start": 13.5,
+        "end": 14.5,
+        "text": "this nice anyway..."
+      },
+      {
+        "start": 34,
+        "end": 36,
+        "text": "I legitimately did not mean to,"
+      },
+      {
+        "start": 36,
+        "end": 38,
+        "text": "I was trying to grab her"
+      },
+      {
+        "start": 38,
+        "end": 40,
+        "text": "but I..."
+      }
+    ],
+    "file": "media/raw/tw_EnticingSmellyBadgerBatChest-B1LiCU9gWoTzJZfs.mp4",
+    "start": 0,
+    "end": 40.8,
+    "credit": "twitch.tv/nyanners",
+    "caption": "That escalated quickly",
+    "url": "https://www.twitch.tv/nyanners/clip/EnticingSmellyBadgerBatChest-B1LiCU9gWoTzJZfs",
+    "twitch": "nyanners",
+    "views": 345,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.55,
+        "w": 0.35,
+        "x": 0.65,
+        "y": 0.45
+      }
+    }
+  },
+  "notes": "quality 8/10. Nyanners is interacting with an NPC in GTA 6 when she accidentally punches her instead of grabbing her, leading to a fit of laughter. Source: https://www.twitch.tv/nyanners/clip/EnticingSmellyBadgerBatChest-B1LiCU9gWoTzJZfs (345 views). Change the on-screen hook with: hook S288: NEW TEXT"
+}

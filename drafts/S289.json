@@ -1,0 +1,87 @@
+{
+  "id": "S289",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-24T10:00:00+01:00",
+  "credit": "carmen",
+  "category": "streamer",
+  "media": "media/edits/S289.mp4",
+  "media_x": "media/edits/S289_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-24_S289.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-24_S289_x.mp4",
+  "hook": "Carmen finds out what happens when you steal a dog",
+  "captions": {
+    "x": "Carmen learned the hard way that GTA 6 dogs are not to be messed with 🐕\n\n🎥 carmen on Twitch",
+    "tiktok": "Carmen learned the hard way that GTA 6 dogs are not to be messed with 🐕 🎥 carmen on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Carmen learned the hard way that GTA 6 dogs are not to be messed with 🐕 🎥 carmen on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Carmen learned the hard way that GTA 6 dogs are not to be messed with 🐕\n\n🎥 carmen on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 dog attack mechanics and reactions",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Carmen tries to steal a dog from an NPC but ends up getting attacked and dragged by the animal.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 0.7,
+        "text": "Oh s***"
+      },
+      {
+        "start": 0.8,
+        "end": 2.5,
+        "text": "And I'm stealing your dog"
+      },
+      {
+        "start": 2.6,
+        "end": 4,
+        "text": "I'm taking your dog"
+      },
+      {
+        "start": 13,
+        "end": 14.2,
+        "text": "What the f***"
+      },
+      {
+        "start": 14.3,
+        "end": 15.8,
+        "text": "I didn't know you could get"
+      },
+      {
+        "start": 15.9,
+        "end": 17,
+        "text": "attacked by a dog"
+      }
+    ],
+    "file": "media/raw/tw_SassyTrustworthyBottleYouDontSay-LYCmRgJ_dRZztRFl.mp4",
+    "start": 0,
+    "end": 17.8,
+    "credit": "twitch.tv/carmen",
+    "caption": "GTA 6 dogs don't play around",
+    "url": "https://www.twitch.tv/carmen/clip/SassyTrustworthyBottleYouDontSay-LYCmRgJ_dRZztRFl",
+    "twitch": "carmen",
+    "views": 310,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.16,
+        "w": 0.18,
+        "x": 0.01,
+        "y": 0.65
+      }
+    }
+  },
+  "notes": "quality 8/10. Carmen tries to steal a dog from an NPC but ends up getting attacked and dragged by the animal. Source: https://www.twitch.tv/carmen/clip/SassyTrustworthyBottleYouDontSay-LYCmRgJ_dRZztRFl (310 views). Change the on-screen hook with: hook S289: NEW TEXT"
+}

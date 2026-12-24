@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-24T08:00:00+01:00",
+  "slot": "2026-12-24T09:00:00+00:00",
   "credit": "Vinesauce",
   "category": "streamer",
   "media": "media/edits/S287.mp4",
@@ -73,5 +73,24 @@
       }
     }
   },
-  "notes": "quality 8/10. Vinesauce equips a parachute on a skyscraper roof and jumps off without knowing how to deploy it, crashing into the street below. Source: https://www.twitch.tv/vinesauce/clip/RespectfulAffluentPotatoMVGame-7zv-VTInmXQiDFBx (324 views). Change the on-screen hook with: hook S287: NEW TEXT"
+  "notes": "quality 8/10. Vinesauce equips a parachute on a skyscraper roof and jumps off without knowing how to deploy it, crashing into the street below. Source: https://www.twitch.tv/vinesauce/clip/RespectfulAffluentPotatoMVGame-7zv-VTInmXQiDFBx (324 views). Change the on-screen hook with: hook S287: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b2c7a09fd474052d296491e",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T09:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b2c7a09fd474052d296491f",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T09:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

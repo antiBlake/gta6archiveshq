@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-24T07:00:00+00:00",
   "credit": "parkenharbor",
@@ -118,5 +118,24 @@
       }
     }
   },
-  "notes": "quality 8/10. An NPC photoshops Jason's physique for a dating app on Vice Beach, leading Jason to knock him out. Source: https://www.twitch.tv/parkenharbor/clip/AliveFunKimchi4Head-LuvysrYMg0m2nqdM (531 views). Change the on-screen hook with: hook S281: NEW TEXT"
+  "notes": "quality 8/10. An NPC photoshops Jason's physique for a dating app on Vice Beach, leading Jason to knock him out. Source: https://www.twitch.tv/parkenharbor/clip/AliveFunKimchi4Head-LuvysrYMg0m2nqdM (531 views). Change the on-screen hook with: hook S281: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b2c7a0acf4001168b488bde",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T07:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b2c7a0bb187c1e57c8f561c",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T07:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

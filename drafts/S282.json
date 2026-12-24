@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-24T08:00:00+00:00",
   "credit": "carmen",
@@ -88,5 +88,24 @@
       }
     }
   },
-  "notes": "quality 8/10. Carmen gets trapped inside a low-flying jet in GTA 6 and barely parachutes to safety before it crashes into the ground. Source: https://www.twitch.tv/carmen/clip/OilySullenAsparagusShazBotstix-75eys7vCOntIQpWI (405 views). Change the on-screen hook with: hook S282: NEW TEXT"
+  "notes": "quality 8/10. Carmen gets trapped inside a low-flying jet in GTA 6 and barely parachutes to safety before it crashes into the ground. Source: https://www.twitch.tv/carmen/clip/OilySullenAsparagusShazBotstix-75eys7vCOntIQpWI (405 views). Change the on-screen hook with: hook S282: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b2c7a0cfd474052d2964923",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T08:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b2c7a0cf4651c6202ca11f5",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T08:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

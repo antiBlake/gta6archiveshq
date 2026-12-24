@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-24T11:00:00+00:00",
   "credit": "nyanners",
@@ -123,5 +123,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Nyanners is interacting with an NPC in GTA 6 when she accidentally punches her instead of grabbing her, leading to a fit of laughter. Source: https://www.twitch.tv/nyanners/clip/EnticingSmellyBadgerBatChest-B1LiCU9gWoTzJZfs (345 views). Change the on-screen hook with: hook S288: NEW TEXT"
+  "notes": "quality 8/10. Nyanners is interacting with an NPC in GTA 6 when she accidentally punches her instead of grabbing her, leading to a fit of laughter. Source: https://www.twitch.tv/nyanners/clip/EnticingSmellyBadgerBatChest-B1LiCU9gWoTzJZfs (345 views). Change the on-screen hook with: hook S288: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2ca948f4651c6202d6ed00",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T11:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

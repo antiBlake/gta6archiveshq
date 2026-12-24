@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-24T13:00:00+00:00",
   "credit": "carmen",
@@ -83,5 +83,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Carmen tries to steal a dog from an NPC but ends up getting attacked and dragged by the animal. Source: https://www.twitch.tv/carmen/clip/SassyTrustworthyBottleYouDontSay-LYCmRgJ_dRZztRFl (310 views). Change the on-screen hook with: hook S289: NEW TEXT"
+  "notes": "quality 8/10. Carmen tries to steal a dog from an NPC but ends up getting attacked and dragged by the animal. Source: https://www.twitch.tv/carmen/clip/SassyTrustworthyBottleYouDontSay-LYCmRgJ_dRZztRFl (310 views). Change the on-screen hook with: hook S289: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2ca949f3f624c49fbc3a72",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T13:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

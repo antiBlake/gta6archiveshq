@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-24T10:00:00+00:00",
   "credit": "DizzyKitten",
@@ -57,5 +57,17 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. DizzyKitten asks Jason to distract the cops in GTA 6, but they are immediately bombarded with gunfire as she bursts into laughter. Source: https://www.twitch.tv/dizzykitten/clip/AlluringDarkSalamanderBudStar-2L3f8AgVP9iNqEvf (360 views). Change the on-screen hook with: hook S283: NEW TEXT"
+  "notes": "quality 8/10. DizzyKitten asks Jason to distract the cops in GTA 6, but they are immediately bombarded with gunfire as she bursts into laughter. Source: https://www.twitch.tv/dizzykitten/clip/AlluringDarkSalamanderBudStar-2L3f8AgVP9iNqEvf (360 views). Change the on-screen hook with: hook S283: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2ca947cf4001168b56d52a",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T10:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

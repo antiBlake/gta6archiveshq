@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-24T12:00:00+00:00",
   "credit": "BobbyPoffGaming",
@@ -122,5 +122,20 @@
   "publish_platforms": [
     "tiktok",
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b2ca946f3f624c49fbc3a5f",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T12:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b2ca947cf4001168b56d528",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T12:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

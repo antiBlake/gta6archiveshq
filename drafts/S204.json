@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-24T15:00:00+00:00",
   "credit": "Vinesauce",
@@ -70,7 +70,15 @@
   },
   "notes": "quality 8/10. Vinesauce repeatedly kicks a parked rental scooter until its physics violently fling him across the pavement into the bushes, killing him instantly. Source: https://www.twitch.tv/vinesauce/clip/EagerAgileRabbitGingerPower-PQSfernAT7a66IVg (323 views). Change the on-screen hook with: hook S204: NEW TEXT",
   "publish_platforms": [
-    "tiktok",
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2cd89519ced2050aa1780b",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T15:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

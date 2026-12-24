@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-24T14:00:00+00:00",
   "credit": "AdrianaChechik_",
@@ -106,5 +106,14 @@
   "notes": "quality 7/10. AdrianaChechik reacts in disbelief after an NPC throws another NPC out of a car on the highway in GTA 6. Source: https://www.twitch.tv/adrianachechik_/clip/AltruisticApatheticDragonFailFish-thW1TDDPTvbIVudN (316 views). Change the on-screen hook with: hook S260: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2cd896a67e7d5caa7e375a",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T14:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

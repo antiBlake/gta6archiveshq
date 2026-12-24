@@ -1,0 +1,77 @@
+{
+  "id": "S287",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-24T08:00:00+01:00",
+  "credit": "Vinesauce",
+  "category": "streamer",
+  "media": "media/edits/S287.mp4",
+  "media_x": "media/edits/S287_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-24_S287.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-24_S287_x.mp4",
+  "hook": "Vinesauce tried parachuting for the first time in GTA 6",
+  "captions": {
+    "x": "Vinesauce learned the hard way how parachutes work in GTA 6. 🪂\n\n🎥 Vinesauce on Twitch",
+    "tiktok": "Vinesauce learned the hard way how parachutes work in GTA 6. 🪂 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Vinesauce learned the hard way how parachutes work in GTA 6. 🪂 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Vinesauce learned the hard way how parachutes work in GTA 6. 🪂\n\n🎥 Vinesauce on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Vinesauce Parachute Fail in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Vinesauce equips a parachute on a skyscraper roof and jumps off without knowing how to deploy it, crashing into the street below.",
+    "model": "gemini-3.5-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 7,
+        "end": 8.5,
+        "text": "So how do you actually..."
+      },
+      {
+        "start": 8.5,
+        "end": 10.3,
+        "text": "I don't think I've ever parachuted"
+      },
+      {
+        "start": 10.3,
+        "end": 11.2,
+        "text": "in this game."
+      },
+      {
+        "start": 11.2,
+        "end": 12,
+        "text": "How do you do it?"
+      }
+    ],
+    "file": "media/raw/tw_RespectfulAffluentPotatoMVGame-7zv-VTInmXQiDFBx.mp4",
+    "start": 5.7,
+    "end": 24.8,
+    "credit": "twitch.tv/vinesauce",
+    "caption": "First time parachuting fail",
+    "url": "https://www.twitch.tv/vinesauce/clip/RespectfulAffluentPotatoMVGame-7zv-VTInmXQiDFBx",
+    "twitch": "vinesauce",
+    "views": 324,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.23,
+        "w": 0.18,
+        "x": 0.01,
+        "y": 0.53
+      }
+    }
+  },
+  "notes": "quality 8/10. Vinesauce equips a parachute on a skyscraper roof and jumps off without knowing how to deploy it, crashing into the street below. Source: https://www.twitch.tv/vinesauce/clip/RespectfulAffluentPotatoMVGame-7zv-VTInmXQiDFBx (324 views). Change the on-screen hook with: hook S287: NEW TEXT"
+}

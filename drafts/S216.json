@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-24T18:00:00+00:00",
   "credit": "Dahlia",
@@ -65,7 +65,15 @@
   },
   "notes": "quality 8/10. A player crashes their motorcycle into a pickup truck on a bridge and lands perfectly inside the truck bed, accidentally catching a ride. Source: https://www.twitch.tv/dahlia/clip/MoistStylishWoodpeckerKappaClaus-fbxxMvhcZJY7c5kF (319 views). Change the on-screen hook with: hook S216: NEW TEXT",
   "publish_platforms": [
-    "tiktok",
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2cf383b187c1e57cb47cf0",
+      "status": "scheduled",
+      "dueAt": "2026-12-24T18:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

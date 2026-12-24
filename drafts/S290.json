@@ -1,0 +1,82 @@
+{
+  "id": "S290",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-24T20:00:00+01:00",
+  "credit": "parkenharbor",
+  "category": "streamer",
+  "media": "media/edits/S290.mp4",
+  "media_x": "media/edits/S290_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-24_S290.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-24_S290_x.mp4",
+  "hook": "Parkenharbor couldn't believe what Lucia just did in GTA 6",
+  "captions": {
+    "x": "parkenharbor couldn't stop laughing after Lucia got hit by traffic mid-mission. 😭\n\n🎥 parkenharbor on Twitch",
+    "tiktok": "parkenharbor couldn't stop laughing after Lucia got hit by traffic mid-mission. 😭 🎥 parkenharbor on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "parkenharbor couldn't stop laughing after Lucia got hit by traffic mid-mission. 😭 🎥 parkenharbor on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "parkenharbor couldn't stop laughing after Lucia got hit by traffic mid-mission. 😭\n\n🎥 parkenharbor on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Lucia AI fails during police chase in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Lucia stands in the middle of the street during a hectic police chase and gets run over, causing a mission failure that leaves parkenharbor laughing hysterically.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 2,
+        "end": 3,
+        "text": "Just go! Split up!"
+      },
+      {
+        "start": 3.1,
+        "end": 4.5,
+        "text": "Jay! Roadblock!"
+      },
+      {
+        "start": 13,
+        "end": 16,
+        "text": "Lucia! Why were you standing there?!"
+      },
+      {
+        "start": 22,
+        "end": 23.5,
+        "text": "Lucia..."
+      },
+      {
+        "start": 27,
+        "end": 30,
+        "text": "Lucia, why the f*** were you standing there, Lucia?"
+      }
+    ],
+    "file": "media/raw/tw_DarkZanyCarabeefPastaThat-kUbPHnZDulqpzjZD.mp4",
+    "start": 0,
+    "end": 31.3,
+    "credit": "twitch.tv/parkenharbor",
+    "caption": "Lucia why were you standing there",
+    "url": "https://www.twitch.tv/parkenharbor/clip/DarkZanyCarabeefPastaThat-kUbPHnZDulqpzjZD",
+    "twitch": "parkenharbor",
+    "views": 340,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.42,
+        "w": 0.17,
+        "x": 0.8,
+        "y": 0.16
+      }
+    }
+  },
+  "notes": "quality 8/10. Lucia stands in the middle of the street during a hectic police chase and gets run over, causing a mission failure that leaves parkenharbor laughing hysterically. Source: https://www.twitch.tv/parkenharbor/clip/DarkZanyCarabeefPastaThat-kUbPHnZDulqpzjZD (340 views). Change the on-screen hook with: hook S290: NEW TEXT"
+}

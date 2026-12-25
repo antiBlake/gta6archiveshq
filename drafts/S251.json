@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-25T17:00:00+00:00",
   "credit": "Jerma985",
@@ -78,5 +78,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Jerma985 opens his in-game phone to take a photo of a downed NPC and gets jumpscared by the camera perspective. Source: https://www.twitch.tv/jerma985/clip/SucculentFrigidCheesecakeVoteNay-AxdwbrG-oWz3XSTA (387 views). Change the on-screen hook with: hook S251: NEW TEXT"
+  "notes": "quality 8/10. Jerma985 opens his in-game phone to take a photo of a downed NPC and gets jumpscared by the camera perspective. Source: https://www.twitch.tv/jerma985/clip/SucculentFrigidCheesecakeVoteNay-AxdwbrG-oWz3XSTA (387 views). Change the on-screen hook with: hook S251: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2e35552b0a871074c084b1",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T17:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

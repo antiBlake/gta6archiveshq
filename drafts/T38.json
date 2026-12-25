@@ -5,7 +5,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "slot": "2026-12-25T21:00:00+00:00",
   "credit": "BennyCentral",
   "category": "guide",
@@ -105,6 +105,13 @@
       "videoId": "MoPfnTnxwus",
       "url": "https://www.youtube.com/shorts/MoPfnTnxwus",
       "dueAt": "2026-12-16T16:00:00.000Z"
+    },
+    "instagram": {
+      "id": "6b2e99a93b7750b7ea9ea601",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T21:00:00.000Z",
+      "mode": "at"
     }
-  }
+  },
+  "x_status": "pending"
 }

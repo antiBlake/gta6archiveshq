@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-25T18:00:00+00:00",
   "credit": "Peter",
@@ -78,5 +78,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Jason asks Lucia what she thinks of his hat, and streamer Peter loses his mind laughing when Lucia completely roasts his outfit. Source: https://www.twitch.tv/peter/clip/InspiringFineKiwiAMPTropPunch-4VrQtOoYfycYumKr (306 views). Change the on-screen hook with: hook S252: NEW TEXT"
+  "notes": "quality 8/10. Jason asks Lucia what she thinks of his hat, and streamer Peter loses his mind laughing when Lucia completely roasts his outfit. Source: https://www.twitch.tv/peter/clip/InspiringFineKiwiAMPTropPunch-4VrQtOoYfycYumKr (306 views). Change the on-screen hook with: hook S252: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2e504a20526577bb4f83b0",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T18:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

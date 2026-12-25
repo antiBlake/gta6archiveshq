@@ -5,7 +5,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "slot": "2026-12-25T19:00:00+00:00",
   "credit": "Arekkz Gaming",
   "category": "guide",
@@ -92,6 +92,12 @@
       "videoId": "VAV5nr2hM_I",
       "url": "https://www.youtube.com/shorts/VAV5nr2hM_I",
       "dueAt": "2026-12-14T16:00:00.000Z"
+    },
+    "instagram": {
+      "id": "6b2e504920526577bb4f83af",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T19:00:00.000Z",
+      "mode": "at"
     }
   },
   "x_status": "pending",

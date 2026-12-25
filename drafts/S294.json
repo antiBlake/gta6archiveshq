@@ -1,0 +1,82 @@
+{
+  "id": "S294",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-25T22:00:00+01:00",
+  "credit": "OhLivez",
+  "category": "streamer",
+  "media": "media/edits/S294.mp4",
+  "media_x": "media/edits/S294_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-25_S294.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-25_S294_x.mp4",
+  "hook": "Letting Jason drive in GTA 6 was a mistake",
+  "captions": {
+    "x": "OhLivez told Jason to speed up and instantly regretted it 🚗\n\n🎥 OhLivez on Twitch",
+    "tiktok": "OhLivez told Jason to speed up and instantly regretted it 🚗 🎥 OhLivez on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "OhLivez told Jason to speed up and instantly regretted it 🚗 🎥 OhLivez on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "OhLivez told Jason to speed up and instantly regretted it 🚗\n\n🎥 OhLivez on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Letting Jason Drive in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "OhLivez hands over driving to companion NPC Jason and commands him to speed up, causing Jason to immediately rear-end a stopped car.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 11,
+        "end": 13.2,
+        "text": "Yeah f*** it, we'll get Jason to drive."
+      },
+      {
+        "start": 15.4,
+        "end": 16.7,
+        "text": "Uh, speed up."
+      },
+      {
+        "start": 17,
+        "end": 19.5,
+        "text": "Uh Jay, why are we going so slow?"
+      },
+      {
+        "start": 25.8,
+        "end": 27.6,
+        "text": "Just rear-end the car, Jason."
+      },
+      {
+        "start": 27.7,
+        "end": 29,
+        "text": "That's great."
+      }
+    ],
+    "file": "media/raw/tw_PolishedMiniatureBananaNerfRedBlaster-dnH5Lz_jmiVkKQRN.mp4",
+    "start": 10.5,
+    "end": 30,
+    "credit": "twitch.tv/ohlivez",
+    "caption": "Never let Jason drive",
+    "url": "https://www.twitch.tv/ohlivez/clip/PolishedMiniatureBananaNerfRedBlaster-dnH5Lz_jmiVkKQRN",
+    "twitch": "ohlivez",
+    "views": 471,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.22,
+        "w": 0.19,
+        "x": 0.01,
+        "y": 0.38
+      }
+    }
+  },
+  "notes": "quality 8/10. OhLivez hands over driving to companion NPC Jason and commands him to speed up, causing Jason to immediately rear-end a stopped car. Source: https://www.twitch.tv/ohlivez/clip/PolishedMiniatureBananaNerfRedBlaster-dnH5Lz_jmiVkKQRN (471 views). Change the on-screen hook with: hook S294: NEW TEXT"
+}

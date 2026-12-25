@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-25T15:00:00+00:00",
   "credit": "Jerma985",
@@ -63,5 +63,17 @@
       }
     }
   },
-  "notes": "quality 8/10. During a high-speed police chase in GTA 6, a suspect leans out of a van with a shotgun and blasts the squad car, sending Jerma985 into hysterical laughter. Source: https://www.twitch.tv/jerma985/clip/WiseCogentCourgetteGOWSkull--3njuIy9fLiVbJuB (672 views). Change the on-screen hook with: hook S250: NEW TEXT"
+  "notes": "quality 8/10. During a high-speed police chase in GTA 6, a suspect leans out of a van with a shotgun and blasts the squad car, sending Jerma985 into hysterical laughter. Source: https://www.twitch.tv/jerma985/clip/WiseCogentCourgetteGOWSkull--3njuIy9fLiVbJuB (672 views). Change the on-screen hook with: hook S250: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2e15ca20526577bb3d4e20",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T15:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

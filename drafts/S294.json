@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-25T22:00:00+01:00",
+  "slot": "2026-12-25T22:00:00+00:00",
   "credit": "OhLivez",
   "category": "streamer",
   "media": "media/edits/S294.mp4",
@@ -78,5 +78,17 @@
       }
     }
   },
-  "notes": "quality 8/10. OhLivez hands over driving to companion NPC Jason and commands him to speed up, causing Jason to immediately rear-end a stopped car. Source: https://www.twitch.tv/ohlivez/clip/PolishedMiniatureBananaNerfRedBlaster-dnH5Lz_jmiVkKQRN (471 views). Change the on-screen hook with: hook S294: NEW TEXT"
+  "notes": "quality 8/10. OhLivez hands over driving to companion NPC Jason and commands him to speed up, causing Jason to immediately rear-end a stopped car. Source: https://www.twitch.tv/ohlivez/clip/PolishedMiniatureBananaNerfRedBlaster-dnH5Lz_jmiVkKQRN (471 views). Change the on-screen hook with: hook S294: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2ee0d83b7750b7eab705d6",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T22:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

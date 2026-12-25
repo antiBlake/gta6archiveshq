@@ -1,0 +1,82 @@
+{
+  "id": "S292",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-25T09:00:00+01:00",
+  "credit": "PatStaresAt",
+  "category": "streamer",
+  "media": "media/edits/S292.mp4",
+  "media_x": "media/edits/S292_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-25_S292.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-25_S292_x.mp4",
+  "hook": "PatStaresAt learned why you shouldn't brag in GTA 6",
+  "captions": {
+    "x": "PatStaresAt immediately regretted saying this cop chase would be trivial in GTA 6 😅\n\n🎥 PatStaresAt on Twitch",
+    "tiktok": "PatStaresAt immediately regretted saying this cop chase would be trivial in GTA 6 😅 🎥 PatStaresAt on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "PatStaresAt immediately regretted saying this cop chase would be trivial in GTA 6 😅 🎥 PatStaresAt on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "PatStaresAt immediately regretted saying this cop chase would be trivial in GTA 6 😅\n\n🎥 PatStaresAt on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 instant regret moment with PatStaresAt",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Streamer PatStaresAt claims escaping the cops will be trivial right before violently crashing his car into a highway barrier.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 22,
+        "end": 23.8,
+        "text": "Oh, we're on the open highway?"
+      },
+      {
+        "start": 23.9,
+        "end": 26,
+        "text": "Oh, this is gonna be trivial."
+      },
+      {
+        "start": 28.5,
+        "end": 30.5,
+        "text": "No way you get us outta this."
+      },
+      {
+        "start": 31,
+        "end": 32.5,
+        "text": "Oh no!"
+      },
+      {
+        "start": 32.6,
+        "end": 34.8,
+        "text": "Oh no!"
+      }
+    ],
+    "file": "media/raw/tw_ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8.mp4",
+    "start": 21.2,
+    "end": 42,
+    "credit": "twitch.tv/patstaresat",
+    "caption": "Instant karma in GTA 6",
+    "url": "https://www.twitch.tv/patstaresat/clip/ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8",
+    "twitch": "patstaresat",
+    "views": 1016,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.28,
+        "w": 0.21,
+        "x": 0.03,
+        "y": 0.68
+      }
+    }
+  },
+  "notes": "quality 8/10. Streamer PatStaresAt claims escaping the cops will be trivial right before violently crashing his car into a highway barrier. Source: https://www.twitch.tv/patstaresat/clip/ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8 (1016 views). Change the on-screen hook with: hook S292: NEW TEXT"
+}

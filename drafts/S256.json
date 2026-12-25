@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-25T16:00:00+00:00",
   "credit": "AdrianaChechik_",
@@ -85,5 +85,14 @@
   "notes": "quality 7/10. AdrianaChechik_ crashes her motorcycle into dirt while following a boat in a GTA 6 mission and laughs at the fail. Source: https://www.twitch.tv/adrianachechik_/clip/SpineyFlaccidWormChocolateRain-UEJqaMFyKYGgzgYj (498 views). Change the on-screen hook with: hook S256: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2e24a61190b2fe8480c0f1",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T16:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

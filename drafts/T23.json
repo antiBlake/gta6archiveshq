@@ -5,7 +5,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "slot": "2026-12-25T20:00:00+00:00",
   "credit": "Hazard",
   "category": "guide",
@@ -77,6 +77,12 @@
       "videoId": "_FFBedP5c20",
       "url": "https://www.youtube.com/shorts/_FFBedP5c20",
       "dueAt": "2026-12-15T16:00:00.000Z"
+    },
+    "instagram": {
+      "id": "6b2e64039150bd720a3d4e3a",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T20:00:00.000Z",
+      "mode": "at"
     }
   },
   "x_status": "pending",

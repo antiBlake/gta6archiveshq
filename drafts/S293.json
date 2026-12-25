@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-25T10:00:00+01:00",
+  "slot": "2026-12-25T12:00:00+00:00",
   "credit": "Avery",
   "category": "streamer",
   "media": "media/edits/S293.mp4",
@@ -72,5 +72,17 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. Avery steals a car to escape the police in GTA 6 but accidentally leaves Lucia behind on the highway. Source: https://www.twitch.tv/avery/clip/BombasticDiligentHerdOMGScoots-GMnw8kr6o4FJSNri (356 views). Change the on-screen hook with: hook S293: NEW TEXT"
+  "notes": "quality 8/10. Avery steals a car to escape the police in GTA 6 but accidentally leaves Lucia behind on the highway. Source: https://www.twitch.tv/avery/clip/BombasticDiligentHerdOMGScoots-GMnw8kr6o4FJSNri (356 views). Change the on-screen hook with: hook S293: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2e0eee2b0a871074b45de9",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T12:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

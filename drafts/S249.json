@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-25T12:00:00+00:00",
+  "slot": "2026-12-25T14:00:00+00:00",
   "credit": "DarkViperAU",
   "category": "streamer",
   "media": "media/edits/S249.mp4",
@@ -98,5 +98,17 @@
       }
     }
   },
-  "notes": "quality 8/10. DarkViperAU is running through a hurricane as Lucia when Jason suddenly falls from the sky right next to her. Source: https://www.twitch.tv/darkviperau/clip/YawningPiliableMushroomCmonBruh-0_0nx_VWDE5FPVr3 (317 views). Change the on-screen hook with: hook S249: NEW TEXT"
+  "notes": "quality 8/10. DarkViperAU is running through a hurricane as Lucia when Jason suddenly falls from the sky right next to her. Source: https://www.twitch.tv/darkviperau/clip/YawningPiliableMushroomCmonBruh-0_0nx_VWDE5FPVr3 (317 views). Change the on-screen hook with: hook S249: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2e0eef1444d0e1aa2e038d",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T14:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

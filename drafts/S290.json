@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-25T10:00:00+00:00",
+  "slot": "2026-12-25T11:00:00+00:00",
   "credit": "parkenharbor",
   "category": "streamer",
   "media": "media/edits/S290.mp4",
@@ -78,5 +78,24 @@
       }
     }
   },
-  "notes": "quality 8/10. Lucia stands in the middle of the street during a hectic police chase and gets run over, causing a mission failure that leaves parkenharbor laughing hysterically. Source: https://www.twitch.tv/parkenharbor/clip/DarkZanyCarabeefPastaThat-kUbPHnZDulqpzjZD (340 views). Change the on-screen hook with: hook S290: NEW TEXT"
+  "notes": "quality 8/10. Lucia stands in the middle of the street during a hectic police chase and gets run over, causing a mission failure that leaves parkenharbor laughing hysterically. Source: https://www.twitch.tv/parkenharbor/clip/DarkZanyCarabeefPastaThat-kUbPHnZDulqpzjZD (340 views). Change the on-screen hook with: hook S290: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b2e0eec20526577bb3b1aa1",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T11:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b2e0eed3b7750b7ea708542",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T11:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

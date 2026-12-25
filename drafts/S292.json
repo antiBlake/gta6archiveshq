@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-25T09:00:00+01:00",
+  "slot": "2026-12-25T10:00:00+00:00",
   "credit": "PatStaresAt",
   "category": "streamer",
   "media": "media/edits/S292.mp4",
@@ -78,5 +78,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Streamer PatStaresAt claims escaping the cops will be trivial right before violently crashing his car into a highway barrier. Source: https://www.twitch.tv/patstaresat/clip/ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8 (1016 views). Change the on-screen hook with: hook S292: NEW TEXT"
+  "notes": "quality 8/10. Streamer PatStaresAt claims escaping the cops will be trivial right before violently crashing his car into a highway barrier. Source: https://www.twitch.tv/patstaresat/clip/ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8 (1016 views). Change the on-screen hook with: hook S292: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2e0ef06a8dfd2bf7a8ea84",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T10:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

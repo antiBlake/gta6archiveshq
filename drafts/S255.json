@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-25T11:00:00+00:00",
+  "slot": "2026-12-25T13:00:00+00:00",
   "credit": "BarbarousKing",
   "category": "streamer",
   "media": "media/edits/S255.mp4",
@@ -48,5 +48,14 @@
   "notes": "quality 7/10. BarbarousKing presses triangle while riding in a truck thinking it gives a speed boost, causing his character to bail out and roll along the asphalt. Source: https://www.twitch.tv/barbarousking/clip/BenevolentHelplessGnatWutFace-yUQycA4LPgpb0sKY (855 views). Change the on-screen hook with: hook S255: NEW TEXT",
   "publish_platforms": [
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b2e0eeeb153ef714d0d6228",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T13:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

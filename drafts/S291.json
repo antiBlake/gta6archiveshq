@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2026-12-25T08:00:00+01:00",
+  "slot": "2026-12-25T09:00:00+00:00",
   "credit": "NolzWanted",
   "category": "streamer",
   "media": "media/edits/S291.mp4",
@@ -107,5 +107,24 @@
       "layout": "full"
     }
   },
-  "notes": "quality 7/10. NolzWanted tries to drift a helicopter over Vice City at night, but clips a skyscraper and crashes. Source: https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK (363 views). Change the on-screen hook with: hook S291: NEW TEXT"
+  "notes": "quality 7/10. NolzWanted tries to drift a helicopter over Vice City at night, but clips a skyscraper and crashes. Source: https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK (363 views). Change the on-screen hook with: hook S291: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b2dca326a8dfd2bf7960046",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T09:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b2dca326a8dfd2bf7960047",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T09:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

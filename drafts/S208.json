@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-25T07:00:00+00:00",
   "credit": "Vinesauce",
@@ -87,5 +87,20 @@
   "publish_platforms": [
     "tiktok",
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b2dca2fb153ef714dfadc82",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T07:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b2dca2f1190b2fe846740c9",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T07:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

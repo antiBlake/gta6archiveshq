@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-25T08:00:00+00:00",
   "credit": "Stormfall33",
@@ -86,5 +86,20 @@
   "publish_platforms": [
     "tiktok",
     "instagram"
-  ]
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b2dca30b153ef714dfadc9b",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T08:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b2dca312b0a871074a19695",
+      "status": "scheduled",
+      "dueAt": "2026-12-25T08:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

@@ -1,0 +1,76 @@
+{
+  "id": "S293",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-25T10:00:00+01:00",
+  "credit": "Avery",
+  "category": "streamer",
+  "media": "media/edits/S293.mp4",
+  "media_x": "media/edits/S293_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-25_S293.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-25_S293_x.mp4",
+  "hook": "Avery tried escaping the cops but forgot one detail",
+  "captions": {
+    "x": "Avery stole the perfect getaway car in GTA 6, but completely forgot her partner Lucia on the highway 🚗\n\n🎥 Avery on Twitch",
+    "tiktok": "Avery stole the perfect getaway car in GTA 6, but completely forgot her partner Lucia on the highway 🚗 🎥 Avery on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Avery stole the perfect getaway car in GTA 6, but completely forgot her partner Lucia on the highway 🚗 🎥 Avery on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Avery stole the perfect getaway car in GTA 6, but completely forgot her partner Lucia on the highway 🚗\n\n🎥 Avery on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Leaving Lucia Behind in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Avery steals a car to escape the police in GTA 6 but accidentally leaves Lucia behind on the highway.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 2.5,
+        "end": 4,
+        "text": "We're gonna have to steal this."
+      },
+      {
+        "start": 10,
+        "end": 11.5,
+        "text": "Oh s***."
+      },
+      {
+        "start": 17.5,
+        "end": 19,
+        "text": "No, oh God!"
+      },
+      {
+        "start": 20.5,
+        "end": 21.8,
+        "text": "Lucia!"
+      },
+      {
+        "start": 26.5,
+        "end": 28.5,
+        "text": "She's starting to piss me the f*** off tonight."
+      }
+    ],
+    "file": "media/raw/tw_BombasticDiligentHerdOMGScoots-GMnw8kr6o4FJSNri.mp4",
+    "start": 1.7,
+    "end": 29.8,
+    "credit": "twitch.tv/avery",
+    "caption": "She left Lucia behind",
+    "url": "https://www.twitch.tv/avery/clip/BombasticDiligentHerdOMGScoots-GMnw8kr6o4FJSNri",
+    "twitch": "avery",
+    "views": 356,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. Avery steals a car to escape the police in GTA 6 but accidentally leaves Lucia behind on the highway. Source: https://www.twitch.tv/avery/clip/BombasticDiligentHerdOMGScoots-GMnw8kr6o4FJSNri (356 views). Change the on-screen hook with: hook S293: NEW TEXT"
+}

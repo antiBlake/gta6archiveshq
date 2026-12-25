@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-24T00:08:40.498Z",
-  "posts": 243,
+  "updated": "2026-12-25T00:01:51.447Z",
+  "posts": 263,
   "platforms": {
     "tiktok": {
       "median_engagement": 2,
-      "posts": 74
+      "posts": 78
     },
     "instagram": {
       "median_engagement": 1,
-      "posts": 126
+      "posts": 142
     },
     "youtube": {
       "median_engagement": 12,
@@ -45,16 +45,16 @@
       "score": 31.25
     },
     "kyootbot": {
-      "n": 1,
-      "score": 0.75
+      "n": 5,
+      "score": 78.5
     },
     "Yoon_Froggy": {
       "n": 1,
       "score": 0.75
     },
     "Aryssa614": {
-      "n": 3,
-      "score": 72
+      "n": 5,
+      "score": 75.38
     },
     "MissMikkaa": {
       "n": 6,
@@ -65,8 +65,8 @@
       "score": 0.75
     },
     "Dahlia": {
-      "n": 4,
-      "score": 93.57
+      "n": 6,
+      "score": 109
     },
     "CohhCarnage": {
       "n": 8,
@@ -85,8 +85,8 @@
       "score": 67
     },
     "Stormfall33": {
-      "n": 4,
-      "score": 93.57
+      "n": 6,
+      "score": 107.33
     },
     "CaseOh": {
       "n": 18,
@@ -105,7 +105,7 @@
       "score": 0.48
     },
     "AdrianaChechik_": {
-      "n": 2,
+      "n": 6,
       "score": 1
     },
     "Juicy_Tao": {
@@ -135,6 +135,22 @@
     "IShowSpeed": {
       "n": 2,
       "score": 33.8
+    },
+    "Elina": {
+      "n": 2,
+      "score": 0.6
+    },
+    "DizzyKitten": {
+      "n": 2,
+      "score": 61
+    },
+    "Nadia": {
+      "n": 1,
+      "score": 34
+    },
+    "Gingy": {
+      "n": 1,
+      "score": 30.25
     },
     "PatStaresAt": {
       "n": 4,
@@ -196,10 +212,6 @@
       "n": 2,
       "score": 97.8
     },
-    "DizzyKitten": {
-      "n": 1,
-      "score": 38.5
-    },
     "ironmouse": {
       "n": 1,
       "score": 0.75
@@ -219,10 +231,6 @@
     "parkenharbor": {
       "n": 2,
       "score": 120.6
-    },
-    "Elina": {
-      "n": 1,
-      "score": 0.75
     },
     "luality": {
       "n": 1,
@@ -251,8 +259,8 @@
   },
   "source": {
     "creator": {
-      "n": 14,
-      "score": 3.95
+      "n": 15,
+      "score": 1
     },
     "comparison": {
       "n": 2,
@@ -263,12 +271,12 @@
       "score": 1
     },
     "streamer": {
-      "n": 181,
-      "score": 0.02
+      "n": 199,
+      "score": 0.01
     },
     "guide": {
-      "n": 33,
-      "score": 35.38
+      "n": 34,
+      "score": 76.27
     },
     "viral": {
       "n": 11,
@@ -281,34 +289,34 @@
       "score": 5.58
     },
     "statement": {
-      "n": 181,
-      "score": 0.02
+      "n": 199,
+      "score": 0.01
     },
     "setup-payoff": {
-      "n": 7,
-      "score": 112.88
+      "n": 8,
+      "score": 117.24
     },
     "tip": {
-      "n": 22,
-      "score": 71.47
+      "n": 23,
+      "score": 73.46
     }
   },
   "length": {
     "≤20s": {
-      "n": 124,
-      "score": 0.19
+      "n": 135,
+      "score": 0.18
     },
     "21-35s": {
-      "n": 70,
-      "score": 1
+      "n": 78,
+      "score": 5.81
     },
     ">50s": {
       "n": 26,
       "score": 0.18
     },
     "36-50s": {
-      "n": 15,
-      "score": 0.17
+      "n": 16,
+      "score": 0.16
     }
   },
   "hour": {
@@ -329,64 +337,64 @@
       "score": 0.56
     },
     "9": {
-      "n": 19,
+      "n": 21,
       "score": 1.36
     },
     "10": {
-      "n": 16,
-      "score": 1
+      "n": 17,
+      "score": 0.5
     },
     "11": {
-      "n": 21,
-      "score": 0.13
+      "n": 22,
+      "score": 0.19
     },
     "12": {
-      "n": 11,
-      "score": 0.21
+      "n": 13,
+      "score": 0.19
     },
     "13": {
-      "n": 9,
-      "score": 0.25
+      "n": 10,
+      "score": 0.23
     },
     "14": {
-      "n": 23,
-      "score": 0.12
+      "n": 25,
+      "score": 0.11
     },
     "15": {
-      "n": 18,
+      "n": 19,
       "score": 0.57
     },
     "16": {
-      "n": 8,
+      "n": 10,
       "score": 1
     },
     "17": {
-      "n": 22,
-      "score": 1
+      "n": 24,
+      "score": 2.26
     },
     "18": {
-      "n": 12,
-      "score": 104.6
+      "n": 13,
+      "score": 101.75
     },
     "19": {
-      "n": 12,
-      "score": 0.2
+      "n": 13,
+      "score": 0.19
     },
     "20": {
-      "n": 9,
+      "n": 10,
       "score": 1
     },
     "21": {
-      "n": 10,
-      "score": 64.85
+      "n": 11,
+      "score": 52.86
     },
     "22": {
-      "n": 12,
-      "score": 96.2
+      "n": 13,
+      "score": 1
     },
     "23": {
-      "n": 12,
-      "score": 0.2
+      "n": 13,
+      "score": 0.19
     }
   },
   "best_hooks": [
@@ -405,8 +413,8 @@
     {
       "hook": "GTA 6 horses have the exact same physics as RDR2",
       "platform": "youtube",
-      "views": 6424,
-      "score": 857
+      "views": 6431,
+      "score": 857.6
     },
     {
       "hook": "This GTA 6 mission failure is a classic reference",

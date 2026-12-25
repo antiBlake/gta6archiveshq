@@ -262,3 +262,11 @@
 - Length: 21-35s 1× (70), ≤20s 0.19× (124), >50s 0.18× (26), 36-50s 0.17× (15)
 - Best hours (WAT): 18 104.6× (12), 3 97.5× (3), 22 96.2× (12), 21 64.85× (10), 9 1.36× (19), 10 1× (16), 16 1× (8), 17 1× (22), 20 1× (9), 15 0.57× (18), 8 0.56× (22), 13 0.25× (9), 12 0.21× (11), 19 0.2× (12), 23 0.2× (12), 11 0.13× (21), 14 0.12× (23)
 - Top hooks: "PatStaresAt exploring the back of a liquor store" (instagram 1844 views); "Don't waste money on car upgrades in GTA 6 yet" (youtube 8537 views); "GTA 6 horses have the exact same physics as RDR2" (youtube 6424 views); "This GTA 6 mission failure is a classic reference" (tiktok 677 views); "Lucia really hates robocallers in GTA 6" (tiktok 418 views)
+
+### 2026-12-25 — 263 posts scored
+- Streamers: ohnePixel 126.09× (8), Dahlia 109× (6), Stormfall33 107.33× (6), Vinesauce 101.63× (5), SypherPK 91.5× (3), kyootbot 78.5× (5), TheBurntPeanut 77.5× (3), Aryssa614 75.38× (5), MissMikkaa 1.72× (6), Maximilian_DOOD 1.72× (6), HutchMF 1.29× (3), AdrianaChechik_ 1× (6), Ludwig 1× (7), Lacy 1× (9), DarkViperAU 0.75× (3), CohhCarnage 0.64× (8), Kai Cenat 0.5× (3), HasanAbi 0.5× (3), vanillamace 0.5× (3), Tminnzy 0.5× (3), Quin69 0.5× (3), sashagrey 0.48× (5), PatStaresAt 0.43× (4), Joe_Bartolozzi 0.33× (6), Ryvandal 0.33× (6), NickEh30 0.27× (8), CaseOh 0.14× (18)
+- Source types: guide 76.27× (34), creator 1× (15), viral 0.21× (11), streamer 0.01× (199)
+- Hook styles: setup-payoff 117.24× (8), tip 73.46× (23), all-caps 5.58× (33), statement 0.01× (199)
+- Length: 21-35s 5.81× (78), ≤20s 0.18× (135), >50s 0.18× (26), 36-50s 0.16× (16)
+- Best hours (WAT): 18 101.75× (13), 3 97.5× (3), 21 52.86× (11), 17 2.26× (24), 9 1.36× (21), 16 1× (10), 20 1× (10), 22 1× (13), 15 0.57× (19), 8 0.56× (22), 10 0.5× (17), 13 0.23× (10), 11 0.19× (22), 12 0.19× (13), 19 0.19× (13), 23 0.19× (13), 14 0.11× (25)
+- Top hooks: "PatStaresAt exploring the back of a liquor store" (instagram 1844 views); "Don't waste money on car upgrades in GTA 6 yet" (youtube 8537 views); "GTA 6 horses have the exact same physics as RDR2" (youtube 6431 views); "This GTA 6 mission failure is a classic reference" (tiktok 677 views); "Lucia really hates robocallers in GTA 6" (tiktok 418 views)

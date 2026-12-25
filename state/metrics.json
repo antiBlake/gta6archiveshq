@@ -3494,5 +3494,361 @@
    "averageTimeWatched": 0,
    "reach": 0
   }
+ },
+ "C11-instagram": {
+  "id": "C11",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T09:01:07.369Z",
+  "read": "2026-12-25T00:01:43.427Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0,
+   "reach": 0
+  }
+ },
+ "S159-instagram": {
+  "id": "S159",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T20:04:02.915Z",
+  "read": "2026-12-25T00:01:43.586Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0,
+   "reach": 0
+  }
+ },
+ "S161-instagram": {
+  "id": "S161",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T21:03:04.240Z",
+  "read": "2026-12-25T00:01:43.787Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0,
+   "reach": 0
+  }
+ },
+ "S219-tiktok": {
+  "id": "S219",
+  "service": "tiktok",
+  "stage": 1,
+  "sentAt": "2026-12-22T15:03:51.265Z",
+  "read": "2026-12-25T00:01:43.931Z",
+  "m": {
+   "reactions": 9,
+   "comments": 0,
+   "engagementRate": 5.26,
+   "views": 171,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 34.45,
+   "averageTimeWatched": 9.71
+  }
+ },
+ "S219-instagram": {
+  "id": "S219",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T15:03:16.260Z",
+  "read": "2026-12-25T00:01:44.078Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0,
+   "reach": 0
+  }
+ },
+ "S259-tiktok": {
+  "id": "S259",
+  "service": "tiktok",
+  "stage": 1,
+  "sentAt": "2026-12-22T11:01:15.715Z",
+  "read": "2026-12-25T00:01:44.215Z",
+  "m": {
+   "reactions": 5,
+   "comments": 0,
+   "engagementRate": 3.23,
+   "views": 155,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 20.7,
+   "averageTimeWatched": 6.18
+  }
+ },
+ "S259-instagram": {
+  "id": "S259",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T11:02:01.827Z",
+  "read": "2026-12-25T00:01:44.355Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0,
+   "reach": 0
+  }
+ },
+ "S261-instagram": {
+  "id": "S261",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T17:04:47.367Z",
+  "read": "2026-12-25T00:01:44.512Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 125,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 10.42,
+   "averageTimeWatched": 6.13,
+   "reach": 103
+  }
+ },
+ "S262-instagram": {
+  "id": "S262",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T08:43:52.738Z",
+  "read": "2026-12-25T00:01:44.642Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0,
+   "reach": 0
+  }
+ },
+ "S263-instagram": {
+  "id": "S263",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T19:03:14.726Z",
+  "read": "2026-12-25T00:01:44.786Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0,
+   "reach": 0
+  }
+ },
+ "S264-instagram": {
+  "id": "S264",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T10:00:47.397Z",
+  "read": "2026-12-25T00:01:44.929Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 133,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 17.41,
+   "averageTimeWatched": 9.5,
+   "reach": 111
+  }
+ },
+ "S265-tiktok": {
+  "id": "S265",
+  "service": "tiktok",
+  "stage": 1,
+  "sentAt": "2026-12-22T16:02:25.167Z",
+  "read": "2026-12-25T00:01:45.129Z",
+  "m": {
+   "reactions": 5,
+   "comments": 1,
+   "engagementRate": 3.31,
+   "views": 181,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 23.32,
+   "averageTimeWatched": 6.28
+  }
+ },
+ "S265-instagram": {
+  "id": "S265",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T16:03:43.501Z",
+  "read": "2026-12-25T00:01:45.298Z",
+  "m": {
+   "reactions": 1,
+   "comments": 0,
+   "engagementRate": 0.92,
+   "views": 117,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 10.08,
+   "averageTimeWatched": 5.6,
+   "reach": 109
+  }
+ },
+ "S266-instagram": {
+  "id": "S266",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T18:03:16.928Z",
+  "read": "2026-12-25T00:01:45.428Z",
+  "m": {
+   "reactions": 1,
+   "comments": 0,
+   "engagementRate": 0.85,
+   "views": 137,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 14.37,
+   "averageTimeWatched": 7.19,
+   "reach": 118
+  }
+ },
+ "S267-instagram": {
+  "id": "S267",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T14:02:56.742Z",
+  "read": "2026-12-25T00:01:45.578Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 141,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 10.73,
+   "averageTimeWatched": 5.75,
+   "reach": 112
+  }
+ },
+ "S268-instagram": {
+  "id": "S268",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T12:02:56.847Z",
+  "read": "2026-12-25T00:01:45.742Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0,
+   "reach": 0
+  }
+ },
+ "S270-instagram": {
+  "id": "S270",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T08:42:05.565Z",
+  "read": "2026-12-25T00:01:45.899Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 118,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 13.58,
+   "averageTimeWatched": 7.61,
+   "reach": 106
+  }
+ },
+ "S271-tiktok": {
+  "id": "S271",
+  "service": "tiktok",
+  "stage": 1,
+  "sentAt": "2026-12-22T13:02:49.718Z",
+  "read": "2026-12-25T00:01:46.039Z",
+  "m": {
+   "reactions": 20,
+   "comments": 0,
+   "engagementRate": 13.51,
+   "views": 148,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 36,
+   "averageTimeWatched": 11.13
+  }
+ },
+ "S271-instagram": {
+  "id": "S271",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T13:01:58.320Z",
+  "read": "2026-12-25T00:01:46.185Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0,
+   "reach": 0
+  }
+ },
+ "T43-instagram": {
+  "id": "T43",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-22T22:02:06.077Z",
+  "read": "2026-12-25T00:01:46.327Z",
+  "m": {
+   "reactions": 2,
+   "comments": 0,
+   "engagementRate": 2.78,
+   "views": 140,
+   "shares": 0,
+   "saves": 1,
+   "totalTimeWatched": 15.51,
+   "averageTimeWatched": 8.69,
+   "reach": 108
+  }
  }
 }

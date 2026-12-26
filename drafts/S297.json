@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-26T16:00:00+01:00",
   "credit": "Aryssa614",
@@ -98,5 +98,24 @@
       }
     }
   },
-  "notes": "quality 8/10. Aryssa614 explores a festive house in GTA 6 and finds a pet dog dressed in a Christmas outfit. Source: https://www.twitch.tv/aryssa614/clip/SmellyObliqueSoybeanBudBlast-fKwJ4PuJK6TA3Lkc (436 views). Change the on-screen hook with: hook S297: NEW TEXT"
+  "notes": "quality 8/10. Aryssa614 explores a festive house in GTA 6 and finds a pet dog dressed in a Christmas outfit. Source: https://www.twitch.tv/aryssa614/clip/SmellyObliqueSoybeanBudBlast-fKwJ4PuJK6TA3Lkc (436 views). Change the on-screen hook with: hook S297: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b2fc7b120526577bbceafe9",
+      "status": "scheduled",
+      "dueAt": "2026-12-26T15:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b2fc7b29150bd720ab459c8",
+      "status": "scheduled",
+      "dueAt": "2026-12-26T15:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

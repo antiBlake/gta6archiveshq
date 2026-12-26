@@ -1,0 +1,71 @@
+{
+  "id": "S298",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-27T08:00:00+01:00",
+  "credit": "DarkViperAU",
+  "category": "streamer",
+  "media": "media/edits/S298.mp4",
+  "media_x": "media/edits/S298_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-26_S298.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-26_S298_x.mp4",
+  "hook": "When GTA 6 spawns a tiger directly on top of you",
+  "captions": {
+    "x": "DarkViperAU didn't stand a chance against this sudden tiger spawn 🐅\n\n🎥 DarkViperAU on Twitch",
+    "tiktok": "DarkViperAU didn't stand a chance against this sudden tiger spawn 🐅 🎥 DarkViperAU on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "DarkViperAU didn't stand a chance against this sudden tiger spawn 🐅 🎥 DarkViperAU on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "DarkViperAU didn't stand a chance against this sudden tiger spawn 🐅\n\n🎥 DarkViperAU on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "DarkViperAU tiger spawn death in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "DarkViperAU enters a room in GTA 6 where a tiger spawns right on top of him and kills him instantly.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "It's gotta be up here."
+      },
+      {
+        "start": 1.5,
+        "end": 2.5,
+        "text": "Oh, he ready to tear..."
+      },
+      {
+        "start": 2.5,
+        "end": 5.5,
+        "text": "Oh he spawned in on top of me!"
+      },
+      {
+        "start": 11,
+        "end": 12.5,
+        "text": "Rude."
+      }
+    ],
+    "file": "media/raw/tw_FurtiveFlirtyLapwingUWot-ZG3i8fEKEAq_gZ-7.mp4",
+    "start": 0,
+    "end": 13,
+    "credit": "twitch.tv/darkviperau",
+    "caption": "Instant tiger spawn",
+    "url": "https://www.twitch.tv/darkviperau/clip/FurtiveFlirtyLapwingUWot-ZG3i8fEKEAq_gZ-7",
+    "twitch": "darkviperau",
+    "views": 307,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. DarkViperAU enters a room in GTA 6 where a tiger spawns right on top of him and kills him instantly. Source: https://www.twitch.tv/darkviperau/clip/FurtiveFlirtyLapwingUWot-ZG3i8fEKEAq_gZ-7 (307 views). Change the on-screen hook with: hook S298: NEW TEXT"
+}

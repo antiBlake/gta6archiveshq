@@ -1,0 +1,61 @@
+{
+  "id": "S295",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-26T08:00:00+01:00",
+  "credit": "Vinesauce",
+  "category": "streamer",
+  "media": "media/edits/S295.mp4",
+  "media_x": "media/edits/S295_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-26_S295.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-26_S295_x.mp4",
+  "hook": "Trying to parachute in GTA 6 for the first time",
+  "captions": {
+    "x": "Vinesauce tried parachuting off a rooftop in GTA 6 with instant regret. 🪂\n\n🎥 Vinesauce on Twitch",
+    "tiktok": "Vinesauce tried parachuting off a rooftop in GTA 6 with instant regret. 🪂 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Vinesauce tried parachuting off a rooftop in GTA 6 with instant regret. 🪂 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Vinesauce tried parachuting off a rooftop in GTA 6 with instant regret. 🪂\n\n🎥 Vinesauce on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "First Parachute Attempt in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Vinesauce asks how to parachute in GTA 6 right before jumping off a rooftop into an immediate crash.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3.8,
+        "end": 5.8,
+        "text": "I don't think I've ever parachuted in this game."
+      },
+      {
+        "start": 5.8,
+        "end": 7,
+        "text": "How do you do it?"
+      }
+    ],
+    "file": "media/raw/tw_PeacefulColdbloodedEyeballTTours-CPdu_-M3zPj8ZJ0p.mp4",
+    "start": 3.2,
+    "end": 22.8,
+    "credit": "twitch.tv/vinesauce",
+    "caption": "First time parachuting",
+    "url": "https://www.twitch.tv/vinesauce/clip/PeacefulColdbloodedEyeballTTours-CPdu_-M3zPj8ZJ0p",
+    "twitch": "vinesauce",
+    "views": 475,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. Vinesauce asks how to parachute in GTA 6 right before jumping off a rooftop into an immediate crash. Source: https://www.twitch.tv/vinesauce/clip/PeacefulColdbloodedEyeballTTours-CPdu_-M3zPj8ZJ0p (475 views). Change the on-screen hook with: hook S295: NEW TEXT"
+}

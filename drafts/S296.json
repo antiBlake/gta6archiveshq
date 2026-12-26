@@ -1,0 +1,76 @@
+{
+  "id": "S296",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-26T09:00:00+01:00",
+  "credit": "DarkViperAU",
+  "category": "streamer",
+  "media": "media/edits/S296.mp4",
+  "media_x": "media/edits/S296_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-26_S296.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-26_S296_x.mp4",
+  "hook": "DarkViperAU found out you can pet cats in GTA 6",
+  "captions": {
+    "x": "DarkViperAU took some time during his GTA 6 playthrough to pet a stray cat. 🐱\n\n🎥 DarkViperAU on Twitch",
+    "tiktok": "DarkViperAU took some time during his GTA 6 playthrough to pet a stray cat. 🐱 🎥 DarkViperAU on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "DarkViperAU took some time during his GTA 6 playthrough to pet a stray cat. 🐱 🎥 DarkViperAU on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "DarkViperAU took some time during his GTA 6 playthrough to pet a stray cat. 🐱\n\n🎥 DarkViperAU on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "DarkViperAU Pets a Stray Cat in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "DarkViperAU plays GTA 6 as Jason and pets a stray cat found on the street.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 6.6,
+        "end": 8,
+        "text": "Got green eyes."
+      },
+      {
+        "start": 8.1,
+        "end": 10,
+        "text": "I bet you like me."
+      },
+      {
+        "start": 18.5,
+        "end": 20.5,
+        "text": "Oh, you like that."
+      },
+      {
+        "start": 24.5,
+        "end": 26.5,
+        "text": "At least you're not zombies."
+      },
+      {
+        "start": 27,
+        "end": 29,
+        "text": "There's been a lot of cats."
+      }
+    ],
+    "file": "media/raw/tw_SavageWildSmoothieCharlietheUnicorn-TjbsSxZVd2s_jOb7.mp4",
+    "start": 5.7,
+    "end": 29,
+    "credit": "twitch.tv/darkviperau",
+    "caption": "Petting stray cats in GTA 6",
+    "url": "https://www.twitch.tv/darkviperau/clip/SavageWildSmoothieCharlietheUnicorn-TjbsSxZVd2s_jOb7",
+    "twitch": "darkviperau",
+    "views": 342,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 7/10. DarkViperAU plays GTA 6 as Jason and pets a stray cat found on the street. Source: https://www.twitch.tv/darkviperau/clip/SavageWildSmoothieCharlietheUnicorn-TjbsSxZVd2s_jOb7 (342 views). Change the on-screen hook with: hook S296: NEW TEXT"
+}

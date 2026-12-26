@@ -1,0 +1,102 @@
+{
+  "id": "S297",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-26T16:00:00+01:00",
+  "credit": "Aryssa614",
+  "category": "streamer",
+  "media": "media/edits/S297.mp4",
+  "media_x": "media/edits/S297_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-26_S297.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-26_S297_x.mp4",
+  "hook": "Finding a Christmas dog in GTA 6",
+  "captions": {
+    "x": "Aryssa614 found a dog dressed up for Christmas in GTA 6 🎄\n\n🎥 Aryssa614 on Twitch",
+    "tiktok": "Aryssa614 found a dog dressed up for Christmas in GTA 6 🎄 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Aryssa614 found a dog dressed up for Christmas in GTA 6 🎄 🎥 Aryssa614 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Aryssa614 found a dog dressed up for Christmas in GTA 6 🎄\n\n🎥 Aryssa614 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Finding a Christmas dog in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Aryssa614 explores a festive house in GTA 6 and finds a pet dog dressed in a Christmas outfit.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 36,
+        "end": 38,
+        "text": "There used to be a dog?"
+      },
+      {
+        "start": 38,
+        "end": 40,
+        "text": "Oh, look at the dog!"
+      },
+      {
+        "start": 40,
+        "end": 42,
+        "text": "It's a Christmas dog!"
+      },
+      {
+        "start": 42,
+        "end": 45,
+        "text": "Now you're a big mush, aren't you?"
+      },
+      {
+        "start": 47,
+        "end": 50,
+        "text": "Merry Christmas, chat! Here is a Christmas dog for you."
+      },
+      {
+        "start": 50,
+        "end": 52,
+        "text": "We're gonna feed it some treatos."
+      },
+      {
+        "start": 52,
+        "end": 54,
+        "text": "You want this?"
+      },
+      {
+        "start": 54,
+        "end": 56,
+        "text": "Merry Christmas, guys!"
+      },
+      {
+        "start": 56,
+        "end": 59,
+        "text": "Do you want another one?"
+      }
+    ],
+    "file": "media/raw/tw_SmellyObliqueSoybeanBudBlast-fKwJ4PuJK6TA3Lkc.mp4",
+    "start": 34.7,
+    "end": 59.8,
+    "credit": "twitch.tv/aryssa614",
+    "caption": "GTA 6 Christmas dog",
+    "url": "https://www.twitch.tv/aryssa614/clip/SmellyObliqueSoybeanBudBlast-fKwJ4PuJK6TA3Lkc",
+    "twitch": "aryssa614",
+    "views": 436,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.61,
+        "w": 0.2,
+        "x": 0,
+        "y": 0.19
+      }
+    }
+  },
+  "notes": "quality 8/10. Aryssa614 explores a festive house in GTA 6 and finds a pet dog dressed in a Christmas outfit. Source: https://www.twitch.tv/aryssa614/clip/SmellyObliqueSoybeanBudBlast-fKwJ4PuJK6TA3Lkc (436 views). Change the on-screen hook with: hook S297: NEW TEXT"
+}

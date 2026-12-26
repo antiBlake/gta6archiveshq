@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-26T09:00:00+01:00",
   "credit": "DarkViperAU",
@@ -72,5 +72,24 @@
       "layout": "full"
     }
   },
-  "notes": "quality 7/10. DarkViperAU plays GTA 6 as Jason and pets a stray cat found on the street. Source: https://www.twitch.tv/darkviperau/clip/SavageWildSmoothieCharlietheUnicorn-TjbsSxZVd2s_jOb7 (342 views). Change the on-screen hook with: hook S296: NEW TEXT"
+  "notes": "quality 7/10. DarkViperAU plays GTA 6 as Jason and pets a stray cat found on the street. Source: https://www.twitch.tv/darkviperau/clip/SavageWildSmoothieCharlietheUnicorn-TjbsSxZVd2s_jOb7 (342 views). Change the on-screen hook with: hook S296: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b2f7b796a8dfd2bf72224e8",
+      "status": "sending",
+      "dueAt": "2026-12-26T08:31:53.653Z",
+      "mode": "now"
+    },
+    "instagram": {
+      "id": "6b2f7b842b0a8710742c01d7",
+      "status": "sending",
+      "dueAt": "2026-12-26T08:32:04.305Z",
+      "mode": "now"
+    }
+  },
+  "x_status": "pending"
 }

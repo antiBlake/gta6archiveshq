@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-26T08:00:00+01:00",
   "credit": "Vinesauce",
@@ -57,5 +57,24 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. Vinesauce asks how to parachute in GTA 6 right before jumping off a rooftop into an immediate crash. Source: https://www.twitch.tv/vinesauce/clip/PeacefulColdbloodedEyeballTTours-CPdu_-M3zPj8ZJ0p (475 views). Change the on-screen hook with: hook S295: NEW TEXT"
+  "notes": "quality 8/10. Vinesauce asks how to parachute in GTA 6 right before jumping off a rooftop into an immediate crash. Source: https://www.twitch.tv/vinesauce/clip/PeacefulColdbloodedEyeballTTours-CPdu_-M3zPj8ZJ0p (475 views). Change the on-screen hook with: hook S295: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b2f7b64b240e18b87da7b35",
+      "status": "sending",
+      "dueAt": "2026-12-26T08:31:32.344Z",
+      "mode": "now"
+    },
+    "instagram": {
+      "id": "6b2f7b6e2b0a8710742bfa6a",
+      "status": "sending",
+      "dueAt": "2026-12-26T08:31:42.974Z",
+      "mode": "now"
+    }
+  },
+  "x_status": "pending"
 }

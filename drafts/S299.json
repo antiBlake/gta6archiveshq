@@ -1,0 +1,102 @@
+{
+  "id": "S299",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-27T09:00:00+01:00",
+  "credit": "TeaWithMandy",
+  "category": "streamer",
+  "media": "media/edits/S299.mp4",
+  "media_x": "media/edits/S299_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-27_S299.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-27_S299_x.mp4",
+  "hook": "GTA 6 shopping cart physics are actually hilarious",
+  "captions": {
+    "x": "TeaWithMandy found out the hard way that shopping carts aren't the safest mode of transport in GTA 6. 🛒\n\n🎥 TeaWithMandy on Twitch",
+    "tiktok": "TeaWithMandy found out the hard way that shopping carts aren't the safest mode of transport in GTA 6. 🛒 🎥 TeaWithMandy on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "TeaWithMandy found out the hard way that shopping carts aren't the safest mode of transport in GTA 6. 🛒 🎥 TeaWithMandy on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "TeaWithMandy found out the hard way that shopping carts aren't the safest mode of transport in GTA 6. 🛒\n\n🎥 TeaWithMandy on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 shopping cart physics and funny moments",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "TeaWithMandy uses the shopping cart pushing mechanic in GTA 6 to give Lucia a ride down the highway, resulting in a funny crash.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1.5,
+        "end": 3.5,
+        "text": "Get in the cart Lou"
+      },
+      {
+        "start": 3.5,
+        "end": 5.5,
+        "text": "Get in the cart"
+      },
+      {
+        "start": 5.5,
+        "end": 7.5,
+        "text": "That works so well"
+      },
+      {
+        "start": 7.5,
+        "end": 9.5,
+        "text": "Okay get in the cart"
+      },
+      {
+        "start": 9.5,
+        "end": 12,
+        "text": "Crouching won't work so she can just stay"
+      },
+      {
+        "start": 12,
+        "end": 13.5,
+        "text": "Okay oh Jay I'm"
+      },
+      {
+        "start": 16.5,
+        "end": 18.5,
+        "text": "Wheee Go Lou"
+      },
+      {
+        "start": 23.5,
+        "end": 25,
+        "text": "Sorry Lou sorry honey"
+      },
+      {
+        "start": 25,
+        "end": 26.5,
+        "text": "Sorry sorry you're okay right"
+      }
+    ],
+    "file": "media/raw/tw_DifficultColorfulOryxBIRB-HX0lOR-aOyjpzM-o.mp4",
+    "start": 1.2,
+    "end": 27.3,
+    "credit": "twitch.tv/teawithmandy",
+    "caption": "GTA 6 shopping cart fail",
+    "url": "https://www.twitch.tv/teawithmandy/clip/DifficultColorfulOryxBIRB-HX0lOR-aOyjpzM-o",
+    "twitch": "teawithmandy",
+    "views": 344,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.51,
+        "w": 0.23,
+        "x": 0.01,
+        "y": 0.24
+      }
+    }
+  },
+  "notes": "quality 8/10. TeaWithMandy uses the shopping cart pushing mechanic in GTA 6 to give Lucia a ride down the highway, resulting in a funny crash. Source: https://www.twitch.tv/teawithmandy/clip/DifficultColorfulOryxBIRB-HX0lOR-aOyjpzM-o (344 views). Change the on-screen hook with: hook S299: NEW TEXT"
+}

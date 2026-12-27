@@ -1,0 +1,97 @@
+{
+  "id": "S302",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-27T16:00:00+01:00",
+  "credit": "Berticuss",
+  "category": "streamer",
+  "media": "media/edits/S302.mp4",
+  "media_x": "media/edits/S302_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-27_S302.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-27_S302_x.mp4",
+  "hook": "Berticuss found out why you need a helmet in GTA 6",
+  "captions": {
+    "x": "Berticuss was just trying to have a nice moment on the bike before disaster struck. 🏍️\n\n🎥 Berticuss on Twitch",
+    "tiktok": "Berticuss was just trying to have a nice moment on the bike before disaster struck. 🏍️ 🎥 Berticuss on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Berticuss was just trying to have a nice moment on the bike before disaster struck. 🏍️ 🎥 Berticuss on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Berticuss was just trying to have a nice moment on the bike before disaster struck. 🏍️\n\n🎥 Berticuss on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Berticuss motorcycle crash in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Berticuss is riding a motorcycle through the city at sunset while listening to character dialogue before a sudden crash sends her flying off a bridge.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 2,
+        "text": "He came back home and tried"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "text": "to play happy family with us"
+      },
+      {
+        "start": 4,
+        "end": 5.5,
+        "text": "for a bit. And I was..."
+      },
+      {
+        "start": 5.5,
+        "end": 6.5,
+        "text": "happy."
+      },
+      {
+        "start": 8.5,
+        "end": 10,
+        "text": "What happened?"
+      },
+      {
+        "start": 10.5,
+        "end": 12,
+        "text": "That's not good."
+      },
+      {
+        "start": 18.5,
+        "end": 20.5,
+        "text": "What happened? No!"
+      },
+      {
+        "start": 24,
+        "end": 26,
+        "text": "I don't even know what I hit."
+      }
+    ],
+    "file": "media/raw/tw_TemperedMotionlessOpossumVoHiYo-x4Kdfsda8utQ5P0U.mp4",
+    "start": 0,
+    "end": 26.8,
+    "credit": "twitch.tv/berticuss",
+    "caption": "GTA 6 physics are wild",
+    "url": "https://www.twitch.tv/berticuss/clip/TemperedMotionlessOpossumVoHiYo-x4Kdfsda8utQ5P0U",
+    "twitch": "berticuss",
+    "views": 661,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.38,
+        "w": 0.15,
+        "x": 0.02,
+        "y": 0.31
+      }
+    }
+  },
+  "notes": "quality 8/10. Berticuss is riding a motorcycle through the city at sunset while listening to character dialogue before a sudden crash sends her flying off a bridge. Source: https://www.twitch.tv/berticuss/clip/TemperedMotionlessOpossumVoHiYo-x4Kdfsda8utQ5P0U (661 views). Change the on-screen hook with: hook S302: NEW TEXT"
+}

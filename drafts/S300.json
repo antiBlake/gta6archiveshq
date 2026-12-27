@@ -1,0 +1,106 @@
+{
+  "id": "S300",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-27T10:00:00+01:00",
+  "credit": "muvaellaivy",
+  "category": "streamer",
+  "media": "media/edits/S300.mp4",
+  "media_x": "media/edits/S300_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-27_S300.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-27_S300_x.mp4",
+  "hook": "Lucia and Jason are the most chaotic duo in GTA 6",
+  "captions": {
+    "x": "Lucia was just trying to sing her song before Jason ruined it. 😂\n\n🎥 muvaellaivy on Twitch",
+    "tiktok": "Lucia was just trying to sing her song before Jason ruined it. 😂 🎥 muvaellaivy on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Lucia was just trying to sing her song before Jason ruined it. 😂 🎥 muvaellaivy on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Lucia was just trying to sing her song before Jason ruined it. 😂\n\n🎥 muvaellaivy on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Lucia and Jason motorcycle crash argument in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Lucia is singing on the back of Jason's motorcycle before they crash into a car and get into a loud argument on the sidewalk.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 2,
+        "text": "All I need in this life of sin"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "text": "is me and my Caucasian man"
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "text": "me and my Caucasian man"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "text": "Down your ass!"
+      },
+      {
+        "start": 13,
+        "end": 14.5,
+        "text": "Are you serious?"
+      },
+      {
+        "start": 14.5,
+        "end": 16,
+        "text": "Can you stop that?"
+      },
+      {
+        "start": 16.5,
+        "end": 18.5,
+        "text": "You b***h what... you act like"
+      },
+      {
+        "start": 18.5,
+        "end": 20.5,
+        "text": "I do s*** on f***ing purpose"
+      },
+      {
+        "start": 20.5,
+        "end": 22,
+        "text": "you f***ing asshole!"
+      },
+      {
+        "start": 22,
+        "end": 23.5,
+        "text": "What the f*** is your problem?"
+      },
+      {
+        "start": 23.5,
+        "end": 25,
+        "text": "you stupid ass f***ing b***h!"
+      }
+    ],
+    "file": "media/raw/tw_MoistObedientLegSSSsss-vgZza0NrMeLPBftz.mp4",
+    "start": 0,
+    "end": 25.8,
+    "credit": "twitch.tv/muvaellaivy",
+    "caption": "The argument after the crash",
+    "url": "https://www.twitch.tv/muvaellaivy/clip/MoistObedientLegSSSsss-vgZza0NrMeLPBftz",
+    "twitch": "muvaellaivy",
+    "views": 311,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. Lucia is singing on the back of Jason's motorcycle before they crash into a car and get into a loud argument on the sidewalk. Source: https://www.twitch.tv/muvaellaivy/clip/MoistObedientLegSSSsss-vgZza0NrMeLPBftz (311 views). Change the on-screen hook with: hook S300: NEW TEXT"
+}

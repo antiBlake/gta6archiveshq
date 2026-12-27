@@ -286,3 +286,11 @@
 - Length: 21-35s 1.73× (97), ≤20s 0.18× (149), >50s 0.15× (26), 36-50s 0.12× (23)
 - Best hours (WAT): 18 36.14× (15), 3 21.68× (3), 9 8.9× (25), 21 5.63× (13), 8 1× (26), 17 1× (26), 16 0.28× (12), 10 0.27× (21), 13 0.26× (14), 22 0.25× (15), 23 0.25× (15), 19 0.24× (15), 20 0.2× (12), 11 0.19× (24), 12 0.17× (15), 15 0.17× (21), 14 0.1× (27)
 - Top hooks: "PatStaresAt exploring the back of a liquor store" (instagram 1844 views); "Don't waste money on car upgrades in GTA 6 yet" (youtube 8537 views); "GTA 6 horses have the exact same physics as RDR2" (youtube 6442 views); "You can actually take your dog on a jet ski in GTA 6" (youtube 2712 views); "GTA 6 has the most insane car details yet" (instagram 183 views)
+
+### 2026-12-27 — 323 posts scored
+- Streamers: Stormfall33 99.91× (8), kyootbot 78.5× (5), carmen 77.57× (4), TheBurntPeanut 77.5× (3), DarkViperAU 6.64× (4), Dahlia 6.02× (10), ohnePixel 5.49× (8), Vinesauce 4.21× (13), Aryssa614 4.07× (6), parkenharbor 3.32× (6), SypherPK 3.26× (3), Peter 2.98× (4), Jerma985 2.29× (4), MissMikkaa 1.72× (6), Maximilian_DOOD 1.72× (6), HutchMF 1.29× (3), DizzyKitten 1× (4), Elina 0.5× (3), Kai Cenat 0.5× (3), HasanAbi 0.5× (3), vanillamace 0.5× (3), Tminnzy 0.5× (3), Quin69 0.5× (3), sashagrey 0.48× (5), CohhCarnage 0.45× (8), Joe_Bartolozzi 0.33× (6), Ryvandal 0.33× (6), PatStaresAt 0.33× (6), Ludwig 0.31× (7), AdrianaChechik_ 0.27× (8), NickEh30 0.27× (8), Lacy 0.26× (9), CaseOh 0.14× (18)
+- Source types: guide 6.36× (37), creator 1× (17), viral 0.21× (11), streamer 0.02× (254)
+- Hook styles: tip 15.37× (24), setup-payoff 4.96× (17), all-caps 0.17× (33), statement 0.01× (249)
+- Length: 21-35s 1.28× (108), ≤20s 0.18× (158), 36-50s 0.12× (23), >50s 0.11× (26)
+- Best hours (WAT): 18 36.51× (16), 21 20.56× (14), 22 4.88× (16), 3 3.66× (3), 9 1.98× (27), 8 1× (28), 17 1× (27), 23 1× (16), 10 0.35× (23), 19 0.23× (16), 16 0.2× (13), 20 0.19× (13), 13 0.17× (15), 12 0.15× (17), 15 0.13× (22), 11 0.11× (25), 14 0.1× (28)
+- Top hooks: "PatStaresAt exploring the back of a liquor store" (instagram 1844 views); "Don't waste money on car upgrades in GTA 6 yet" (youtube 8537 views); "GTA 6 horses have the exact same physics as RDR2" (youtube 6453 views); "You can actually take your dog on a jet ski in GTA 6" (youtube 2712 views); "GTA 6 has the most insane car details yet" (instagram 183 views)

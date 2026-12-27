@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-26T23:30:40.924Z",
-  "posts": 303,
+  "updated": "2026-12-27T23:39:43.512Z",
+  "posts": 323,
   "platforms": {
     "tiktok": {
-      "median_engagement": 20,
-      "posts": 86
+      "median_engagement": 134,
+      "posts": 90
     },
     "instagram": {
       "median_engagement": 1,
-      "posts": 174
+      "posts": 190
     },
     "youtube": {
       "median_engagement": 12,
@@ -25,12 +25,12 @@
       "score": 0.6
     },
     "Vinesauce": {
-      "n": 11,
-      "score": 26.3
+      "n": 13,
+      "score": 4.21
     },
     "Saiiren": {
       "n": 2,
-      "score": 9.1
+      "score": 1.87
     },
     "Joe_Bartolozzi": {
       "n": 6,
@@ -38,7 +38,7 @@
     },
     "ohnePixel": {
       "n": 8,
-      "score": 35.22
+      "score": 5.49
     },
     "carmen": {
       "n": 4,
@@ -54,19 +54,19 @@
     },
     "Aryssa614": {
       "n": 6,
-      "score": 25.37
+      "score": 4.07
     },
     "MissMikkaa": {
       "n": 6,
       "score": 1.72
     },
     "DarkViperAU": {
-      "n": 3,
-      "score": 0.75
+      "n": 4,
+      "score": 6.64
     },
     "Dahlia": {
       "n": 10,
-      "score": 39.04
+      "score": 6.02
     },
     "CohhCarnage": {
       "n": 8,
@@ -85,8 +85,8 @@
       "score": 67
     },
     "Stormfall33": {
-      "n": 6,
-      "score": 93.67
+      "n": 8,
+      "score": 99.91
     },
     "CaseOh": {
       "n": 18,
@@ -105,8 +105,8 @@
       "score": 0.48
     },
     "AdrianaChechik_": {
-      "n": 7,
-      "score": 0.3
+      "n": 8,
+      "score": 0.27
     },
     "Juicy_Tao": {
       "n": 1,
@@ -126,15 +126,15 @@
     },
     "Ludwig": {
       "n": 7,
-      "score": 0.37
+      "score": 0.31
     },
     "Lacy": {
       "n": 9,
-      "score": 0.33
+      "score": 0.26
     },
     "IShowSpeed": {
       "n": 2,
-      "score": 3.92
+      "score": 1.1
     },
     "kattpaccino": {
       "n": 1,
@@ -144,6 +144,14 @@
       "n": 2,
       "score": 0.6
     },
+    "Jerma985": {
+      "n": 4,
+      "score": 2.29
+    },
+    "Peter": {
+      "n": 4,
+      "score": 2.98
+    },
     "BobbyPoffGaming": {
       "n": 2,
       "score": 63
@@ -152,13 +160,17 @@
       "n": 1,
       "score": 45.25
     },
+    "BarbarousKing": {
+      "n": 1,
+      "score": 1
+    },
     "DizzyKitten": {
       "n": 4,
       "score": 1
     },
     "PatStaresAt": {
-      "n": 5,
-      "score": 0.38
+      "n": 6,
+      "score": 0.33
     },
     "Elina": {
       "n": 3,
@@ -172,13 +184,9 @@
       "n": 1,
       "score": 30.25
     },
-    "Peter": {
-      "n": 3,
-      "score": 15.47
-    },
     "chiblee": {
       "n": 2,
-      "score": 1.3
+      "score": 0.7
     },
     "Chloe__IRL": {
       "n": 1,
@@ -197,12 +205,24 @@
       "score": 0.6
     },
     "parkenharbor": {
-      "n": 4,
-      "score": 17.57
+      "n": 6,
+      "score": 3.32
     },
     "andersonjph": {
       "n": 1,
       "score": 0.75
+    },
+    "NolzWanted": {
+      "n": 2,
+      "score": 45
+    },
+    "Avery": {
+      "n": 1,
+      "score": 0.75
+    },
+    "OhLivez": {
+      "n": 1,
+      "score": 39.25
     },
     "Jynxzi": {
       "n": 2,
@@ -250,11 +270,7 @@
     },
     "SypherPK": {
       "n": 3,
-      "score": 19.02
-    },
-    "Jerma985": {
-      "n": 2,
-      "score": 9.32
+      "score": 3.26
     },
     "Syndicate": {
       "n": 2,
@@ -312,15 +328,15 @@
     },
     "compilation": {
       "n": 2,
-      "score": 0.64
+      "score": 0.61
     },
     "streamer": {
-      "n": 237,
-      "score": 0.06
+      "n": 254,
+      "score": 0.02
     },
     "guide": {
-      "n": 34,
-      "score": 22.82
+      "n": 37,
+      "score": 6.36
     },
     "viral": {
       "n": 11,
@@ -330,33 +346,33 @@
   "hookStyle": {
     "all-caps": {
       "n": 33,
-      "score": 0.63
+      "score": 0.17
     },
     "statement": {
-      "n": 229,
+      "n": 249,
       "score": 0.01
     },
     "setup-payoff": {
       "n": 17,
-      "score": 32.36
+      "score": 4.96
     },
     "tip": {
       "n": 24,
-      "score": 30.73
+      "score": 15.37
     }
   },
   "length": {
     "≤20s": {
-      "n": 149,
+      "n": 158,
       "score": 0.18
     },
     "21-35s": {
-      "n": 97,
-      "score": 1.73
+      "n": 108,
+      "score": 1.28
     },
     ">50s": {
       "n": 26,
-      "score": 0.15
+      "score": 0.11
     },
     "36-50s": {
       "n": 23,
@@ -374,71 +390,71 @@
     },
     "3": {
       "n": 3,
-      "score": 21.68
+      "score": 3.66
     },
     "8": {
-      "n": 26,
+      "n": 28,
       "score": 1
     },
     "9": {
-      "n": 25,
-      "score": 8.9
+      "n": 27,
+      "score": 1.98
     },
     "10": {
-      "n": 21,
-      "score": 0.27
+      "n": 23,
+      "score": 0.35
     },
     "11": {
-      "n": 24,
-      "score": 0.19
+      "n": 25,
+      "score": 0.11
     },
     "12": {
+      "n": 17,
+      "score": 0.15
+    },
+    "13": {
       "n": 15,
       "score": 0.17
     },
-    "13": {
-      "n": 14,
-      "score": 0.26
-    },
     "14": {
-      "n": 27,
+      "n": 28,
       "score": 0.1
     },
     "15": {
-      "n": 21,
-      "score": 0.17
+      "n": 22,
+      "score": 0.13
     },
     "16": {
-      "n": 12,
-      "score": 0.28
+      "n": 13,
+      "score": 0.2
     },
     "17": {
-      "n": 26,
+      "n": 27,
       "score": 1
     },
     "18": {
-      "n": 15,
-      "score": 36.14
+      "n": 16,
+      "score": 36.51
     },
     "19": {
-      "n": 15,
-      "score": 0.24
+      "n": 16,
+      "score": 0.23
     },
     "20": {
-      "n": 12,
-      "score": 0.2
+      "n": 13,
+      "score": 0.19
     },
     "21": {
-      "n": 13,
-      "score": 5.63
+      "n": 14,
+      "score": 20.56
     },
     "22": {
-      "n": 15,
-      "score": 0.25
+      "n": 16,
+      "score": 4.88
     },
     "23": {
-      "n": 15,
-      "score": 0.25
+      "n": 16,
+      "score": 1
     }
   },
   "best_hooks": [
@@ -457,8 +473,8 @@
     {
       "hook": "GTA 6 horses have the exact same physics as RDR2",
       "platform": "youtube",
-      "views": 6442,
-      "score": 858.5
+      "views": 6453,
+      "score": 859.4
     },
     {
       "hook": "You can actually take your dog on a jet ski in GTA 6",

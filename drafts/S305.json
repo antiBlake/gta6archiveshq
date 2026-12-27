@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "draft",
+  "status": "sent",
   "auto_approved": false,
   "slot": "2026-12-27T22:00:00+01:00",
   "credit": "SnapsCube",
@@ -82,5 +82,7 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10; text flags: glitch, exploit, mod or cheat. SnapsCube shoves an overturned vehicle on the road, causing a physics glitch that launches the vehicle flying into the sky. Source: https://www.twitch.tv/snapscube/clip/BlightedTastyMelonRuleFive-onDzJL0fa30z0thq (340 views). Change the on-screen hook with: hook S305: NEW TEXT"
+  "notes": "quality 8/10; text flags: glitch, exploit, mod or cheat. SnapsCube shoves an overturned vehicle on the road, causing a physics glitch that launches the vehicle flying into the sky. Source: https://www.twitch.tv/snapscube/clip/BlightedTastyMelonRuleFive-onDzJL0fa30z0thq (340 views). Change the on-screen hook with: hook S305: NEW TEXT",
+  "sent_at": "27/12/2026, 20:14:22 WAT",
+  "message_id": 259
 }

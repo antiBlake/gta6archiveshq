@@ -1,0 +1,86 @@
+{
+  "id": "S305",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "draft",
+  "auto_approved": false,
+  "slot": "2026-12-27T22:00:00+01:00",
+  "credit": "SnapsCube",
+  "category": "streamer",
+  "media": "media/edits/S305.mp4",
+  "media_x": "media/edits/S305_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-27_S305.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-27_S305_x.mp4",
+  "hook": "SnapsCube pushed a car and sent it into orbit in GTA 6",
+  "captions": {
+    "x": "SnapsCube tried shoving an overturned truck in GTA 6 and accidentally sent it to space. 🚀\n\n🎥 SnapsCube on Twitch",
+    "tiktok": "SnapsCube tried shoving an overturned truck in GTA 6 and accidentally sent it to space. 🚀 🎥 SnapsCube on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "SnapsCube tried shoving an overturned truck in GTA 6 and accidentally sent it to space. 🚀 🎥 SnapsCube on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "SnapsCube tried shoving an overturned truck in GTA 6 and accidentally sent it to space. 🚀\n\n🎥 SnapsCube on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 crazy car launch glitch SnapsCube",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.92,
+    "reasons": [],
+    "what": "SnapsCube shoves an overturned vehicle on the road, causing a physics glitch that launches the vehicle flying into the sky.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3,
+        "end": 4.2,
+        "text": "It's actually the"
+      },
+      {
+        "start": 4.2,
+        "end": 5.2,
+        "text": "worst game of"
+      },
+      {
+        "start": 5.2,
+        "end": 6.2,
+        "text": "all time."
+      },
+      {
+        "start": 10.5,
+        "end": 12,
+        "text": "It's still pretty"
+      },
+      {
+        "start": 12,
+        "end": 14,
+        "text": "good though, it's"
+      },
+      {
+        "start": 14,
+        "end": 16.2,
+        "text": "still pretty f***ing"
+      },
+      {
+        "start": 16.2,
+        "end": 18,
+        "text": "good though."
+      }
+    ],
+    "file": "media/raw/tw_BlightedTastyMelonRuleFive-onDzJL0fa30z0thq.mp4",
+    "start": 2.2,
+    "end": 19,
+    "credit": "twitch.tv/snapscube",
+    "caption": "GTA 6 car launch physics glitch",
+    "url": "https://www.twitch.tv/snapscube/clip/BlightedTastyMelonRuleFive-onDzJL0fa30z0thq",
+    "twitch": "snapscube",
+    "views": 340,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10; text flags: glitch, exploit, mod or cheat. SnapsCube shoves an overturned vehicle on the road, causing a physics glitch that launches the vehicle flying into the sky. Source: https://www.twitch.tv/snapscube/clip/BlightedTastyMelonRuleFive-onDzJL0fa30z0thq (340 views). Change the on-screen hook with: hook S305: NEW TEXT"
+}

@@ -1,0 +1,122 @@
+{
+  "id": "S303",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-27T17:00:00+01:00",
+  "credit": "dorozea",
+  "category": "streamer",
+  "media": "media/edits/S303.mp4",
+  "media_x": "media/edits/S303_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-27_S303.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-27_S303_x.mp4",
+  "hook": "This GTA 6 side mission movie set caught dorozea off guard",
+  "captions": {
+    "x": "dorozea stumbled upon a movie crew filming a pool scene in GTA 6. 🎬\n\n🎥 dorozea on Twitch",
+    "tiktok": "dorozea stumbled upon a movie crew filming a pool scene in GTA 6. 🎬 🎥 dorozea on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "dorozea stumbled upon a movie crew filming a pool scene in GTA 6. 🎬 🎥 dorozea on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "dorozea stumbled upon a movie crew filming a pool scene in GTA 6. 🎬\n\n🎥 dorozea on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "dorozea finds pool movie set in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "dorozea watches a movie crew film a cheesy pool boy scene by a mansion pool in GTA 6.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 10.5,
+        "end": 12.5,
+        "text": "Jason! Don't look at another lady!"
+      },
+      {
+        "start": 13,
+        "end": 15.5,
+        "text": "Do you mind putting this on my back?"
+      },
+      {
+        "start": 15.5,
+        "end": 17.5,
+        "text": "I think I'm burning."
+      },
+      {
+        "start": 20,
+        "end": 22,
+        "text": "Jason! Oh, please."
+      },
+      {
+        "start": 24,
+        "end": 26,
+        "text": "Oh, there you look at another girl!"
+      },
+      {
+        "start": 29.5,
+        "end": 31,
+        "text": "They talking about you?"
+      },
+      {
+        "start": 31,
+        "end": 32.5,
+        "text": "Hey, pool boy!"
+      },
+      {
+        "start": 33,
+        "end": 34.5,
+        "text": "Oh hell no!"
+      },
+      {
+        "start": 34.5,
+        "end": 37,
+        "text": "Do you mind doing our backs?"
+      },
+      {
+        "start": 38.5,
+        "end": 41,
+        "text": "Not close up on the pool boy!"
+      },
+      {
+        "start": 44.5,
+        "end": 46.5,
+        "text": "And cut! Okay, we're going..."
+      },
+      {
+        "start": 46.5,
+        "end": 48.5,
+        "text": "...directly into the lotion scene."
+      },
+      {
+        "start": 48.5,
+        "end": 50.5,
+        "text": "Pool boy, get into position."
+      }
+    ],
+    "file": "media/raw/tw_OutstandingPowerfulBobaPanicBasket-0IgkMCoybi_QrB6i.mp4",
+    "start": 9.7,
+    "end": 51.8,
+    "credit": "twitch.tv/dorozea",
+    "caption": "GTA 6 pool movie set",
+    "url": "https://www.twitch.tv/dorozea/clip/OutstandingPowerfulBobaPanicBasket-0IgkMCoybi_QrB6i",
+    "twitch": "dorozea",
+    "views": 394,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.265,
+        "w": 0.175,
+        "x": 0.025,
+        "y": 0.5
+      }
+    }
+  },
+  "notes": "quality 7/10. dorozea watches a movie crew film a cheesy pool boy scene by a mansion pool in GTA 6. Source: https://www.twitch.tv/dorozea/clip/OutstandingPowerfulBobaPanicBasket-0IgkMCoybi_QrB6i (394 views). Change the on-screen hook with: hook S303: NEW TEXT"
+}

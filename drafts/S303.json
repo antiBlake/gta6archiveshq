@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-27T17:00:00+01:00",
   "credit": "dorozea",
@@ -118,5 +118,17 @@
       }
     }
   },
-  "notes": "quality 7/10. dorozea watches a movie crew film a cheesy pool boy scene by a mansion pool in GTA 6. Source: https://www.twitch.tv/dorozea/clip/OutstandingPowerfulBobaPanicBasket-0IgkMCoybi_QrB6i (394 views). Change the on-screen hook with: hook S303: NEW TEXT"
+  "notes": "quality 7/10. dorozea watches a movie crew film a cheesy pool boy scene by a mansion pool in GTA 6. Source: https://www.twitch.tv/dorozea/clip/OutstandingPowerfulBobaPanicBasket-0IgkMCoybi_QrB6i (394 views). Change the on-screen hook with: hook S303: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b313646463a1e367870af27",
+      "status": "sending",
+      "dueAt": "2026-12-27T16:01:10.281Z",
+      "mode": "now"
+    }
+  },
+  "x_status": "pending"
 }

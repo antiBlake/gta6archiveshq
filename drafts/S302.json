@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-27T16:00:00+01:00",
   "credit": "Berticuss",
@@ -93,5 +93,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Berticuss is riding a motorcycle through the city at sunset while listening to character dialogue before a sudden crash sends her flying off a bridge. Source: https://www.twitch.tv/berticuss/clip/TemperedMotionlessOpossumVoHiYo-x4Kdfsda8utQ5P0U (661 views). Change the on-screen hook with: hook S302: NEW TEXT"
+  "notes": "quality 8/10. Berticuss is riding a motorcycle through the city at sunset while listening to character dialogue before a sudden crash sends her flying off a bridge. Source: https://www.twitch.tv/berticuss/clip/TemperedMotionlessOpossumVoHiYo-x4Kdfsda8utQ5P0U (661 views). Change the on-screen hook with: hook S302: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b313638099bea9d0315306c",
+      "status": "sending",
+      "dueAt": "2026-12-27T16:00:56.578Z",
+      "mode": "now"
+    }
+  },
+  "x_status": "pending"
 }

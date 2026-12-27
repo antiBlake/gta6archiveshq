@@ -1,0 +1,122 @@
+{
+  "id": "S301",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-27T11:00:00+01:00",
+  "credit": "LuckyChamu",
+  "category": "streamer",
+  "media": "media/edits/S301.mp4",
+  "media_x": "media/edits/S301_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-27_S301.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-27_S301_x.mp4",
+  "hook": "LuckyChamu explains his weirdest gym habit in GTA 6",
+  "captions": {
+    "x": "LuckyChamu really has a unique way of staying motivated at the gym. 💩\n\n🎥 LuckyChamu on Twitch",
+    "tiktok": "LuckyChamu really has a unique way of staying motivated at the gym. 💩 🎥 LuckyChamu on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "LuckyChamu really has a unique way of staying motivated at the gym. 💩 🎥 LuckyChamu on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "LuckyChamu really has a unique way of staying motivated at the gym. 💩\n\n🎥 LuckyChamu on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 gym minigame and LuckyChamu reaction",
+  "judge": {
+    "complete": true,
+    "quality": 6,
+    "confidence": 0.8,
+    "reasons": [],
+    "what": "LuckyChamu talks about his habit of waiting until the last second to use the bathroom while bench pressing in a GTA 6 gym.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.2,
+        "text": "Listen listen"
+      },
+      {
+        "start": 1.2,
+        "end": 2.8,
+        "text": "You guys don't know about me bro"
+      },
+      {
+        "start": 2.8,
+        "end": 4.2,
+        "text": "When it comes to sh*tting"
+      },
+      {
+        "start": 4.2,
+        "end": 5.5,
+        "text": "when it comes to sh*tting"
+      },
+      {
+        "start": 5.5,
+        "end": 7.5,
+        "text": "I literally will wait to the"
+      },
+      {
+        "start": 7.5,
+        "end": 9,
+        "text": "very last second"
+      },
+      {
+        "start": 9,
+        "end": 10.5,
+        "text": "as it's turtle peaking"
+      },
+      {
+        "start": 10.5,
+        "end": 12.5,
+        "text": "Put a one inch if you know"
+      },
+      {
+        "start": 12.5,
+        "end": 14,
+        "text": "what turtle peaking is"
+      },
+      {
+        "start": 14,
+        "end": 15.5,
+        "text": "Once it starts turtle peaking"
+      },
+      {
+        "start": 15.5,
+        "end": 17.5,
+        "text": "then I understand you got to go"
+      },
+      {
+        "start": 17.5,
+        "end": 19,
+        "text": "Lux You got to go"
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "text": "And I turtle peek"
+      }
+    ],
+    "file": "media/raw/tw_PunchyFlirtySushiDancingBanana-FvZEiQg-GRUDZ6Hx.mp4",
+    "start": 0,
+    "end": 20,
+    "credit": "twitch.tv/luckychamu",
+    "caption": "GTA 6 gym minigame is wild",
+    "url": "https://www.twitch.tv/luckychamu/clip/PunchyFlirtySushiDancingBanana-FvZEiQg-GRUDZ6Hx",
+    "twitch": "luckychamu",
+    "views": 305,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.28,
+        "w": 0.18,
+        "x": 0.81,
+        "y": 0.18
+      }
+    }
+  },
+  "notes": "quality 6/10. LuckyChamu talks about his habit of waiting until the last second to use the bathroom while bench pressing in a GTA 6 gym. Source: https://www.twitch.tv/luckychamu/clip/PunchyFlirtySushiDancingBanana-FvZEiQg-GRUDZ6Hx (305 views). Change the on-screen hook with: hook S301: NEW TEXT"
+}

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-27T11:00:00+01:00",
   "credit": "LuckyChamu",
@@ -118,5 +118,24 @@
       }
     }
   },
-  "notes": "quality 6/10. LuckyChamu talks about his habit of waiting until the last second to use the bathroom while bench pressing in a GTA 6 gym. Source: https://www.twitch.tv/luckychamu/clip/PunchyFlirtySushiDancingBanana-FvZEiQg-GRUDZ6Hx (305 views). Change the on-screen hook with: hook S301: NEW TEXT"
+  "notes": "quality 6/10. LuckyChamu talks about his habit of waiting until the last second to use the bathroom while bench pressing in a GTA 6 gym. Source: https://www.twitch.tv/luckychamu/clip/PunchyFlirtySushiDancingBanana-FvZEiQg-GRUDZ6Hx (305 views). Change the on-screen hook with: hook S301: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b30a9eeeecc05c0d3d52d08",
+      "status": "scheduled",
+      "dueAt": "2026-12-27T10:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b30a9eeeecc05c0d3d52d52",
+      "status": "scheduled",
+      "dueAt": "2026-12-27T10:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-27T10:00:00+01:00",
   "credit": "muvaellaivy",
@@ -102,5 +102,24 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. Lucia is singing on the back of Jason's motorcycle before they crash into a car and get into a loud argument on the sidewalk. Source: https://www.twitch.tv/muvaellaivy/clip/MoistObedientLegSSSsss-vgZza0NrMeLPBftz (311 views). Change the on-screen hook with: hook S300: NEW TEXT"
+  "notes": "quality 8/10. Lucia is singing on the back of Jason's motorcycle before they crash into a car and get into a loud argument on the sidewalk. Source: https://www.twitch.tv/muvaellaivy/clip/MoistObedientLegSSSsss-vgZza0NrMeLPBftz (311 views). Change the on-screen hook with: hook S300: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b30a9ec08ffecf39ecb157b",
+      "status": "scheduled",
+      "dueAt": "2026-12-27T09:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b30a9ed6a8dfd2bf78dba74",
+      "status": "scheduled",
+      "dueAt": "2026-12-27T09:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

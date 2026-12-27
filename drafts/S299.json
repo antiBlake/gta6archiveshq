@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-27T09:00:00+01:00",
   "credit": "TeaWithMandy",
@@ -98,5 +98,24 @@
       }
     }
   },
-  "notes": "quality 8/10. TeaWithMandy uses the shopping cart pushing mechanic in GTA 6 to give Lucia a ride down the highway, resulting in a funny crash. Source: https://www.twitch.tv/teawithmandy/clip/DifficultColorfulOryxBIRB-HX0lOR-aOyjpzM-o (344 views). Change the on-screen hook with: hook S299: NEW TEXT"
+  "notes": "quality 8/10. TeaWithMandy uses the shopping cart pushing mechanic in GTA 6 to give Lucia a ride down the highway, resulting in a funny crash. Source: https://www.twitch.tv/teawithmandy/clip/DifficultColorfulOryxBIRB-HX0lOR-aOyjpzM-o (344 views). Change the on-screen hook with: hook S299: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b30a9ebb240e18b8745bc24",
+      "status": "scheduled",
+      "dueAt": "2026-12-27T08:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b30a9ec7c55a0d3257cd1f0",
+      "status": "scheduled",
+      "dueAt": "2026-12-27T08:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

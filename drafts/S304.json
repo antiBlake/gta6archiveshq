@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-27T21:00:00+01:00",
   "credit": "xAlisa",
@@ -52,5 +52,17 @@
       }
     }
   },
-  "notes": "quality 6/10. A streamer drives a pink supercar onto train tracks in GTA 6 and gets destroyed head-on by an oncoming train. Source: https://www.twitch.tv/xalisa/clip/UnsightlyDeafFloofPeteZaroll-u9yKv1cjx8BwTLUe (661 views). Change the on-screen hook with: hook S304: NEW TEXT"
+  "notes": "quality 6/10. A streamer drives a pink supercar onto train tracks in GTA 6 and gets destroyed head-on by an oncoming train. Source: https://www.twitch.tv/xalisa/clip/UnsightlyDeafFloofPeteZaroll-u9yKv1cjx8BwTLUe (661 views). Change the on-screen hook with: hook S304: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b3181c431208f43e1b3d2b1",
+      "status": "sending",
+      "dueAt": "2026-12-27T21:23:16.567Z",
+      "mode": "now"
+    }
+  },
+  "x_status": "pending"
 }

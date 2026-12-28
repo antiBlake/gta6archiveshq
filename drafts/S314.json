@@ -1,0 +1,87 @@
+{
+  "id": "S314",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-29T11:00:00+01:00",
+  "credit": "Lemonbun",
+  "category": "streamer",
+  "media": "media/edits/S314.mp4",
+  "media_x": "media/edits/S314_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S314.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S314_x.mp4",
+  "hook": "Never open random suspicious vans in GTA 6",
+  "captions": {
+    "x": "Lemonbun found out the hard way why you do not open strange vans in GTA 6 🐅\n\n🎥 Lemonbun on Twitch",
+    "tiktok": "Lemonbun found out the hard way why you do not open strange vans in GTA 6 🐅 🎥 Lemonbun on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Lemonbun found out the hard way why you do not open strange vans in GTA 6 🐅 🎥 Lemonbun on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Lemonbun found out the hard way why you do not open strange vans in GTA 6 🐅\n\n🎥 Lemonbun on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 Opening Van with Tiger Inside",
+  "judge": {
+    "complete": true,
+    "quality": 9,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Lemonbun opens the back of a suspicious van, accidentally releasing a tiger that mauls nearby NPCs before turning on her and causing a wasted screen.",
+    "model": "gemini-3.7-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 2,
+        "text": "Oh holy sh*t! No no"
+      },
+      {
+        "start": 2,
+        "end": 4.5,
+        "text": "wait! Get the hell away"
+      },
+      {
+        "start": 4.5,
+        "end": 6.8,
+        "text": "from there! Oh sh*t!"
+      },
+      {
+        "start": 7,
+        "end": 10,
+        "text": "Bad kitty! Bad kitty!"
+      },
+      {
+        "start": 20,
+        "end": 22,
+        "text": "Bad kitty!"
+      },
+      {
+        "start": 22,
+        "end": 24,
+        "text": "Ah!"
+      }
+    ],
+    "file": "media/raw/tw_FrailLuckyWalrusTheTarFu-yorh6WNjBAKDi3Dz.mp4",
+    "start": 0,
+    "end": 28.8,
+    "credit": "twitch.tv/lemonbun",
+    "caption": "Worst surprise ever in GTA 6",
+    "url": "https://www.twitch.tv/lemonbun/clip/FrailLuckyWalrusTheTarFu-yorh6WNjBAKDi3Dz",
+    "twitch": "lemonbun",
+    "views": 308,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.35,
+        "w": 0.19,
+        "x": 0.01,
+        "y": 0.17
+      }
+    }
+  },
+  "notes": "quality 9/10. Lemonbun opens the back of a suspicious van, accidentally releasing a tiger that mauls nearby NPCs before turning on her and causing a wasted screen. Source: https://www.twitch.tv/lemonbun/clip/FrailLuckyWalrusTheTarFu-yorh6WNjBAKDi3Dz (308 views). Change the on-screen hook with: hook S314: NEW TEXT"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "S306",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-28T08:00:00+01:00",
+  "credit": "nightblossomnico",
+  "category": "streamer",
+  "media": "media/edits/S306.mp4",
+  "media_x": "media/edits/S306_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S306.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S306_x.mp4",
+  "hook": "This dogfight in GTA 6 got intense fast",
+  "captions": {
+    "x": "nightblossomnico barely survived a missile strike while dogfighting enemy jets ✈️\n\n🎥 nightblossomnico on Twitch",
+    "tiktok": "nightblossomnico barely survived a missile strike while dogfighting enemy jets ✈️ 🎥 nightblossomnico on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "nightblossomnico barely survived a missile strike while dogfighting enemy jets ✈️ 🎥 nightblossomnico on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "nightblossomnico barely survived a missile strike while dogfighting enemy jets ✈️\n\n🎥 nightblossomnico on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 Fighter Jet Dogfight Missile Hit",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "nightblossomnico gets targeted and hit by a missile during a high-stakes jet dogfight in GTA 6.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 7.5,
+        "end": 9,
+        "text": "Where are they?"
+      },
+      {
+        "start": 9.5,
+        "end": 11,
+        "text": "Here they are"
+      },
+      {
+        "start": 11.2,
+        "end": 13,
+        "text": "Oh no"
+      },
+      {
+        "start": 21.5,
+        "end": 24.5,
+        "text": "I got hit! I got hit!"
+      }
+    ],
+    "file": "media/raw/tw_CoweringFaithfulDragonflyPunchTrees-hAEXFg0HG5Djh6GE.mp4",
+    "start": 6.7,
+    "end": 28.8,
+    "credit": "twitch.tv/nightblossomnico",
+    "caption": "GTA 6 dogfights are insane",
+    "url": "https://www.twitch.tv/nightblossomnico/clip/CoweringFaithfulDragonflyPunchTrees-hAEXFg0HG5Djh6GE",
+    "twitch": "nightblossomnico",
+    "views": 361,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 7/10. nightblossomnico gets targeted and hit by a missile during a high-stakes jet dogfight in GTA 6. Source: https://www.twitch.tv/nightblossomnico/clip/CoweringFaithfulDragonflyPunchTrees-hAEXFg0HG5Djh6GE (361 views). Change the on-screen hook with: hook S306: NEW TEXT"
+}

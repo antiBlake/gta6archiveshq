@@ -1,0 +1,87 @@
+{
+  "id": "S313",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-29T10:00:00+01:00",
+  "credit": "NolzWanted",
+  "category": "streamer",
+  "media": "media/edits/S313.mp4",
+  "media_x": "media/edits/S313_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S313.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S313_x.mp4",
+  "hook": "Bailing out of a burning jet in GTA 6 went wrong",
+  "captions": {
+    "x": "NolzWanted thought he was safely escaping a 5-star chase in GTA 6 until disaster struck. 💥\n\n🎥 NolzWanted on Twitch",
+    "tiktok": "NolzWanted thought he was safely escaping a 5-star chase in GTA 6 until disaster struck. 💥 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "NolzWanted thought he was safely escaping a 5-star chase in GTA 6 until disaster struck. 💥 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "NolzWanted thought he was safely escaping a 5-star chase in GTA 6 until disaster struck. 💥\n\n🎥 NolzWanted on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 5-star jet escape fail",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A player tries to eject from a burning jet during a five-star police chase in GTA 6 but gets immediately wiped out.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 10.5,
+        "end": 12.5,
+        "text": "Oh, they almost got me."
+      },
+      {
+        "start": 17.5,
+        "end": 19.5,
+        "text": "Oh cap, it's time to go."
+      },
+      {
+        "start": 19.8,
+        "end": 21.5,
+        "text": "Peace out!"
+      },
+      {
+        "start": 21.8,
+        "end": 23,
+        "text": "I'm out."
+      },
+      {
+        "start": 24.5,
+        "end": 26.5,
+        "text": "Yo, I actually thought I was"
+      },
+      {
+        "start": 25.8,
+        "end": 26.5,
+        "text": "going to escape!"
+      }
+    ],
+    "file": "media/raw/tw_FurtivePopularTermiteDendiFace-6kd9Q6OIStRtqjs3.mp4",
+    "start": 8.2,
+    "end": 26,
+    "credit": "twitch.tv/nolzwanted",
+    "caption": "Worst bailout ever in GTA 6",
+    "url": "https://www.twitch.tv/nolzwanted/clip/FurtivePopularTermiteDendiFace-6kd9Q6OIStRtqjs3",
+    "twitch": "nolzwanted",
+    "views": 313,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.28,
+        "w": 0.17,
+        "x": 0.05,
+        "y": 0.34
+      }
+    }
+  },
+  "notes": "quality 8/10. A player tries to eject from a burning jet during a five-star police chase in GTA 6 but gets immediately wiped out. Source: https://www.twitch.tv/nolzwanted/clip/FurtivePopularTermiteDendiFace-6kd9Q6OIStRtqjs3 (313 views). Change the on-screen hook with: hook S313: NEW TEXT"
+}

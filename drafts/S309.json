@@ -1,0 +1,77 @@
+{
+  "id": "S309",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-28T19:00:00+01:00",
+  "credit": "parkenharbor",
+  "category": "streamer",
+  "media": "media/edits/S309.mp4",
+  "media_x": "media/edits/S309_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S309.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S309_x.mp4",
+  "hook": "She wasn't paying attention to the road at all",
+  "captions": {
+    "x": "Parkenharbor got a little too distracted while riding on the overpass 😭\n\n🎥 parkenharbor on Twitch",
+    "tiktok": "Parkenharbor got a little too distracted while riding on the overpass 😭 🎥 parkenharbor on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Parkenharbor got a little too distracted while riding on the overpass 😭 🎥 parkenharbor on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Parkenharbor got a little too distracted while riding on the overpass 😭\n\n🎥 parkenharbor on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 Highway Motorcycle Crash Fail",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Parkenharbor clips a car while riding a motorcycle on a GTA 6 overpass and falls over the edge to her death.",
+    "model": "gemini-3.5-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 10,
+        "end": 12,
+        "text": "And then I went on her"
+      },
+      {
+        "start": 12,
+        "end": 15,
+        "text": "Goodreads and saw these books..."
+      },
+      {
+        "start": 19.5,
+        "end": 21,
+        "text": "Oh f***!"
+      },
+      {
+        "start": 27,
+        "end": 29.5,
+        "text": "That was crazy."
+      }
+    ],
+    "file": "media/raw/tw_VictoriousUgliestSpaghettiBleedPurple-QewJ7664EM2FBQbg.mp4",
+    "start": 9.7,
+    "end": 30,
+    "credit": "twitch.tv/parkenharbor",
+    "caption": "Watch out for the guardrail",
+    "url": "https://www.twitch.tv/parkenharbor/clip/VictoriousUgliestSpaghettiBleedPurple-QewJ7664EM2FBQbg",
+    "twitch": "parkenharbor",
+    "views": 361,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.35,
+        "w": 0.21,
+        "x": 0.77,
+        "y": 0.17
+      }
+    }
+  },
+  "notes": "quality 7/10. Parkenharbor clips a car while riding a motorcycle on a GTA 6 overpass and falls over the edge to her death. Source: https://www.twitch.tv/parkenharbor/clip/VictoriousUgliestSpaghettiBleedPurple-QewJ7664EM2FBQbg (361 views). Change the on-screen hook with: hook S309: NEW TEXT"
+}

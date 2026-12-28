@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-28T08:00:00+01:00",
   "credit": "nightblossomnico",
@@ -67,5 +67,24 @@
       "layout": "full"
     }
   },
-  "notes": "quality 7/10. nightblossomnico gets targeted and hit by a missile during a high-stakes jet dogfight in GTA 6. Source: https://www.twitch.tv/nightblossomnico/clip/CoweringFaithfulDragonflyPunchTrees-hAEXFg0HG5Djh6GE (361 views). Change the on-screen hook with: hook S306: NEW TEXT"
+  "notes": "quality 7/10. nightblossomnico gets targeted and hit by a missile during a high-stakes jet dogfight in GTA 6. Source: https://www.twitch.tv/nightblossomnico/clip/CoweringFaithfulDragonflyPunchTrees-hAEXFg0HG5Djh6GE (361 views). Change the on-screen hook with: hook S306: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b31b74c7b4f623d92b27e31",
+      "status": "scheduled",
+      "dueAt": "2026-12-28T07:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b31b74dda623337d261d101",
+      "status": "scheduled",
+      "dueAt": "2026-12-28T07:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

@@ -1,0 +1,72 @@
+{
+  "id": "S312",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-29T08:00:00+01:00",
+  "credit": "krysttl",
+  "category": "streamer",
+  "media": "media/edits/S312.mp4",
+  "media_x": "media/edits/S312_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S312.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S312_x.mp4",
+  "hook": "NPCs in GTA 6 have way too much confidence",
+  "captions": {
+    "x": "krysttl shows this NPC exactly what happens when you taunt the wrong driver. 😂\n\n🎥 krysttl on Twitch",
+    "tiktok": "krysttl shows this NPC exactly what happens when you taunt the wrong driver. 😂 🎥 krysttl on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "krysttl shows this NPC exactly what happens when you taunt the wrong driver. 😂 🎥 krysttl on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "krysttl shows this NPC exactly what happens when you taunt the wrong driver. 😂\n\n🎥 krysttl on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 NPC interaction near tunnel",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "krysttl runs over an NPC who was taunting her by a tunnel.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5.3,
+        "end": 7.4,
+        "text": "Ha! You couldn't even hit me!"
+      },
+      {
+        "start": 8.1,
+        "end": 9.3,
+        "text": "God damn it!"
+      },
+      {
+        "start": 9.5,
+        "end": 11,
+        "text": "Oh my god!"
+      }
+    ],
+    "file": "media/raw/tw_DepressedMiniatureWatercressSoonerLater--0sLasBU1axe6MM6.mp4",
+    "start": 0,
+    "end": 23,
+    "credit": "twitch.tv/krysttl",
+    "caption": "He asked for it",
+    "url": "https://www.twitch.tv/krysttl/clip/DepressedMiniatureWatercressSoonerLater--0sLasBU1axe6MM6",
+    "twitch": "krysttl",
+    "views": 303,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.444,
+        "w": 0.266,
+        "x": 0.734,
+        "y": 0.556
+      }
+    }
+  },
+  "notes": "quality 7/10. krysttl runs over an NPC who was taunting her by a tunnel. Source: https://www.twitch.tv/krysttl/clip/DepressedMiniatureWatercressSoonerLater--0sLasBU1axe6MM6 (303 views). Change the on-screen hook with: hook S312: NEW TEXT"
+}

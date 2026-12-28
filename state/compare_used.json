@@ -164,5 +164,23 @@
  "w3yYw7eItAM": {
   "uses": 0,
   "features": []
+ },
+ "gb1TYweHeJM": {
+  "uses": 0,
+  "features": [],
+  "bad": true
+ },
+ "DiTLBPLKWLM": {
+  "uses": 0,
+  "features": [],
+  "bad": true
+ },
+ "XGE9zjRr_Hk": {
+  "uses": 1,
+  "features": [
+   "Vault opening animation",
+   "Looting cash inside vault",
+   "Intimidating bank hostages"
+  ]
  }
 }

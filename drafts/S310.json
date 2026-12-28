@@ -8,79 +8,105 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-28T21:00:00+01:00",
+  "slot": "2026-12-28T22:00:00+01:00",
   "credit": "NolzWanted",
   "category": "streamer",
   "media": "media/edits/S310.mp4",
   "media_x": "media/edits/S310_x.mp4",
   "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S310.mp4",
   "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S310_x.mp4",
-  "hook": "Hiding behind a store counter in GTA 6 actually works",
+  "hook": "Hiding from GTA 6 cops is actually terrifying now",
   "captions": {
-    "x": "NolzWanted tries hiding behind a restaurant counter to lose the cops in GTA 6. 🫣\n\n🎥 NolzWanted on Twitch",
-    "tiktok": "NolzWanted tries hiding behind a restaurant counter to lose the cops in GTA 6. 🫣 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
-    "youtube": "NolzWanted tries hiding behind a restaurant counter to lose the cops in GTA 6. 🫣 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
-    "instagram": "NolzWanted tries hiding behind a restaurant counter to lose the cops in GTA 6. 🫣\n\n🎥 NolzWanted on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+    "x": "NolzWanted barely survived this intense police search. 👮\n\n🎥 NolzWanted on Twitch",
+    "tiktok": "NolzWanted barely survived this intense police search. 👮 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "NolzWanted barely survived this intense police search. 👮 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "NolzWanted barely survived this intense police search. 👮\n\n🎥 NolzWanted on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
   },
-  "youtube_title": "Hiding from cops in GTA 6 restaurant",
+  "youtube_title": "Hiding from police in GTA 6",
   "judge": {
     "complete": true,
     "quality": 7,
-    "confidence": 0.9,
+    "confidence": 0.8,
     "reasons": [],
-    "what": "Streamer NolzWanted hides behind a restaurant counter in GTA 6 while a police officer searches outside right in front of the door without spotting him.",
-    "model": "gemini-3.6-flash",
-    "layout": "full"
+    "what": "NolzWanted hides behind a restaurant counter while a GTA 6 police officer searches the building just feet away from him.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
   },
   "source": {
     "subs": [
       {
-        "start": 33.5,
-        "end": 35.5,
-        "text": "Oh my gosh, the cops are right here."
+        "start": 16,
+        "end": 18,
+        "text": "Oh my gosh they're here."
       },
       {
-        "start": 35.5,
-        "end": 37,
-        "text": "Where is he? Oh, he's right there."
+        "start": 18,
+        "end": 20.5,
+        "text": "Please do not accept the existence"
       },
       {
-        "start": 37.5,
-        "end": 39,
+        "start": 20.5,
+        "end": 22.5,
+        "text": "of emotional support alligators."
+      },
+      {
+        "start": 22.5,
+        "end": 24,
+        "text": "What? What was that noise?"
+      },
+      {
+        "start": 30,
+        "end": 32.5,
+        "text": "Oh my gosh the cops are here."
+      },
+      {
+        "start": 32.5,
+        "end": 34.5,
+        "text": "Where is he? Oh he's there."
+      },
+      {
+        "start": 34.5,
+        "end": 36.5,
         "text": "He's looking around."
       },
       {
-        "start": 39.2,
+        "start": 36.5,
+        "end": 39,
+        "text": "Oh my gosh don't look in here."
+      },
+      {
+        "start": 39,
         "end": 41.5,
-        "text": "Oh my gosh, don't look in here, sir."
+        "text": "Yeah he's walking. Perfect."
       },
       {
-        "start": 41.8,
-        "end": 43.2,
-        "text": "Yeah, he's walking."
+        "start": 41.5,
+        "end": 43.5,
+        "text": "Almost got him."
       },
       {
-        "start": 43.3,
-        "end": 44.2,
-        "text": "Perfect."
-      },
-      {
-        "start": 45,
-        "end": 48,
-        "text": "Now we're good. I think we're good."
+        "start": 43.5,
+        "end": 45,
+        "text": "That felt good."
       }
     ],
     "file": "media/raw/tw_GeniusLaconicBisonDogFace-jweOSwLYgQK0A7vN.mp4",
-    "start": 32.7,
+    "start": 15.7,
     "end": 48.8,
     "credit": "twitch.tv/nolzwanted",
-    "caption": "GTA 6 stealth vision test",
+    "caption": "He's literally right there",
     "url": "https://www.twitch.tv/nolzwanted/clip/GeniusLaconicBisonDogFace-jweOSwLYgQK0A7vN",
     "twitch": "nolzwanted",
-    "views": 392,
+    "views": 456,
     "layout": {
-      "layout": "full"
+      "layout": "stack",
+      "cam": {
+        "h": 0.28,
+        "w": 0.2,
+        "x": 0.01,
+        "y": 0.31
+      }
     }
   },
-  "notes": "quality 7/10. Streamer NolzWanted hides behind a restaurant counter in GTA 6 while a police officer searches outside right in front of the door without spotting him. Source: https://www.twitch.tv/nolzwanted/clip/GeniusLaconicBisonDogFace-jweOSwLYgQK0A7vN (392 views). Change the on-screen hook with: hook S310: NEW TEXT"
+  "notes": "quality 7/10. NolzWanted hides behind a restaurant counter while a GTA 6 police officer searches the building just feet away from him. Source: https://www.twitch.tv/nolzwanted/clip/GeniusLaconicBisonDogFace-jweOSwLYgQK0A7vN (456 views). Change the on-screen hook with: hook S310: NEW TEXT"
 }

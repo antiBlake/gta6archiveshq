@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-28T23:00:00+01:00",
   "credit": "WhatifJulia",
@@ -83,5 +83,24 @@
       }
     }
   },
-  "notes": "quality 8/10. WhatifJulia drives a heavily damaged car into a park pavilion to see if the physics allow for even more destruction. Source: https://www.twitch.tv/whatifjulia/clip/SleepyCleverSlothMrDestructoid-bcEOyagqXosN_diB (395 views). Change the on-screen hook with: hook S311: NEW TEXT"
+  "notes": "quality 8/10. WhatifJulia drives a heavily damaged car into a park pavilion to see if the physics allow for even more destruction. Source: https://www.twitch.tv/whatifjulia/clip/SleepyCleverSlothMrDestructoid-bcEOyagqXosN_diB (395 views). Change the on-screen hook with: hook S311: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b32c54f342c77b88150146b",
+      "status": "scheduled",
+      "dueAt": "2026-12-28T22:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b32c54f61da62bb5d2f443f",
+      "status": "scheduled",
+      "dueAt": "2026-12-28T22:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

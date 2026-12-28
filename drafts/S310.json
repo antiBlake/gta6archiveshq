@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-28T22:00:00+01:00",
   "credit": "NolzWanted",
@@ -108,5 +108,17 @@
       }
     }
   },
-  "notes": "quality 7/10. NolzWanted hides behind a restaurant counter while a GTA 6 police officer searches the building just feet away from him. Source: https://www.twitch.tv/nolzwanted/clip/GeniusLaconicBisonDogFace-jweOSwLYgQK0A7vN (456 views). Change the on-screen hook with: hook S310: NEW TEXT"
+  "notes": "quality 7/10. NolzWanted hides behind a restaurant counter while a GTA 6 police officer searches the building just feet away from him. Source: https://www.twitch.tv/nolzwanted/clip/GeniusLaconicBisonDogFace-jweOSwLYgQK0A7vN (456 views). Change the on-screen hook with: hook S310: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b32c550fc98c371424fcaa4",
+      "status": "scheduled",
+      "dueAt": "2026-12-28T21:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

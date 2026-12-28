@@ -8,60 +8,80 @@
   ],
   "status": "approved",
   "auto_approved": true,
-  "slot": "2026-12-28T22:00:00+01:00",
+  "slot": "2026-12-28T23:00:00+01:00",
   "credit": "WhatifJulia",
   "category": "streamer",
   "media": "media/edits/S311.mp4",
   "media_x": "media/edits/S311_x.mp4",
   "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S311.mp4",
   "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S311_x.mp4",
-  "hook": "WhatifJulia tested GTA 6 crash physics and got unexpected results",
+  "hook": "WhatifJulia tests the GTA 6 car damage physics",
   "captions": {
-    "x": "WhatifJulia lost control of her supercar in GTA 6 and wiped out a park full of pedestrians 🚗\n\n🎥 WhatifJulia on Twitch",
-    "tiktok": "WhatifJulia lost control of her supercar in GTA 6 and wiped out a park full of pedestrians 🚗 🎥 WhatifJulia on Twitch #GTA6 #GTAVI #ViceCity",
-    "youtube": "WhatifJulia lost control of her supercar in GTA 6 and wiped out a park full of pedestrians 🚗 🎥 WhatifJulia on Twitch #GTA6 #GTAVI #ViceCity",
-    "instagram": "WhatifJulia lost control of her supercar in GTA 6 and wiped out a park full of pedestrians 🚗\n\n🎥 WhatifJulia on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+    "x": "WhatifJulia found out exactly how much more damage this car could take. 🏎️\n\n🎥 WhatifJulia on Twitch",
+    "tiktok": "WhatifJulia found out exactly how much more damage this car could take. 🏎️ 🎥 WhatifJulia on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "WhatifJulia found out exactly how much more damage this car could take. 🏎️ 🎥 WhatifJulia on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "WhatifJulia found out exactly how much more damage this car could take. 🏎️\n\n🎥 WhatifJulia on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
   },
-  "youtube_title": "WhatifJulia Car Crash into Park in GTA 6",
+  "youtube_title": "GTA 6 car crash physics into gazebo WhatifJulia",
   "judge": {
     "complete": true,
-    "quality": 7,
-    "confidence": 0.85,
+    "quality": 8,
+    "confidence": 1,
     "reasons": [],
-    "what": "WhatifJulia accidentally flips her damaged supercar into a park full of pedestrians in GTA 6.",
-    "model": "gemini-3.6-flash",
+    "what": "WhatifJulia drives a heavily damaged car into a park pavilion to see if the physics allow for even more destruction.",
+    "model": "gemini-3-flash-preview",
     "layout": "stack"
   },
   "source": {
     "subs": [
       {
-        "start": 6.5,
-        "end": 9.5,
-        "text": "nice car thank you so much"
+        "start": 0,
+        "end": 1.6,
+        "text": "But I just want to see"
       },
       {
-        "start": 9.5,
-        "end": 11,
-        "text": "it works"
+        "start": 1.6,
+        "end": 3.2,
+        "text": "if you can crunch it anymore."
+      },
+      {
+        "start": 3.2,
+        "end": 4.6,
+        "text": "What happened to the front?"
+      },
+      {
+        "start": 4.6,
+        "end": 6,
+        "text": "I forgot to show that..."
+      },
+      {
+        "start": 7.5,
+        "end": 8.5,
+        "text": "Nice car..."
+      },
+      {
+        "start": 8.5,
+        "end": 10.5,
+        "text": "Thank you so much, it works!"
       }
     ],
     "file": "media/raw/tw_SleepyCleverSlothMrDestructoid-bcEOyagqXosN_diB.mp4",
     "start": 0,
-    "end": 20,
+    "end": 11.5,
     "credit": "twitch.tv/whatifjulia",
-    "caption": "GTA 6 car crash physics",
+    "caption": "The physics are insane",
     "url": "https://www.twitch.tv/whatifjulia/clip/SleepyCleverSlothMrDestructoid-bcEOyagqXosN_diB",
     "twitch": "whatifjulia",
-    "views": 384,
+    "views": 395,
     "layout": {
       "layout": "stack",
       "cam": {
-        "h": 0.35,
-        "w": 0.2,
-        "x": 0.78,
+        "h": 0.36,
+        "w": 0.19,
+        "x": 0.79,
         "y": 0.24
       }
     }
   },
-  "notes": "quality 7/10. WhatifJulia accidentally flips her damaged supercar into a park full of pedestrians in GTA 6. Source: https://www.twitch.tv/whatifjulia/clip/SleepyCleverSlothMrDestructoid-bcEOyagqXosN_diB (384 views). Change the on-screen hook with: hook S311: NEW TEXT"
+  "notes": "quality 8/10. WhatifJulia drives a heavily damaged car into a park pavilion to see if the physics allow for even more destruction. Source: https://www.twitch.tv/whatifjulia/clip/SleepyCleverSlothMrDestructoid-bcEOyagqXosN_diB (395 views). Change the on-screen hook with: hook S311: NEW TEXT"
 }

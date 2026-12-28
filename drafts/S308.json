@@ -1,0 +1,82 @@
+{
+  "id": "S308",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-28T10:00:00+01:00",
+  "credit": "Berticuss",
+  "category": "streamer",
+  "media": "media/edits/S308.mp4",
+  "media_x": "media/edits/S308_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S308.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-28_S308_x.mp4",
+  "hook": "Berticuss finds out GTA 6 physics are no joke",
+  "captions": {
+    "x": "Berticuss found out the hard way that railroad gates are the ultimate enemy in GTA 6. 🏍️\n\n🎥 Berticuss on Twitch",
+    "tiktok": "Berticuss found out the hard way that railroad gates are the ultimate enemy in GTA 6. 🏍️ 🎥 Berticuss on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Berticuss found out the hard way that railroad gates are the ultimate enemy in GTA 6. 🏍️ 🎥 Berticuss on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Berticuss found out the hard way that railroad gates are the ultimate enemy in GTA 6. 🏍️\n\n🎥 Berticuss on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Berticuss motorcycle crash in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "Berticuss crashes her motorcycle into a railroad crossing gate and reacts with frustration.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 3.3,
+        "end": 4.5,
+        "text": "Sh*t"
+      },
+      {
+        "start": 6.3,
+        "end": 7.5,
+        "text": "God d*mn it"
+      },
+      {
+        "start": 8,
+        "end": 9.5,
+        "text": "For crying out loud"
+      },
+      {
+        "start": 10,
+        "end": 11.5,
+        "text": "God d*mn it"
+      },
+      {
+        "start": 12.3,
+        "end": 13.8,
+        "text": "Come here big boy"
+      }
+    ],
+    "file": "media/raw/tw_FaithfulSuperPangolinPunchTrees-jyU1TLPfQckjgihr.mp4",
+    "start": 0,
+    "end": 15.3,
+    "credit": "twitch.tv/berticuss",
+    "caption": "Physics 1 Berticuss 0",
+    "url": "https://www.twitch.tv/berticuss/clip/FaithfulSuperPangolinPunchTrees-jyU1TLPfQckjgihr",
+    "twitch": "berticuss",
+    "views": 301,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.37,
+        "w": 0.17,
+        "x": 0.005,
+        "y": 0.31
+      }
+    }
+  },
+  "notes": "quality 8/10. Berticuss crashes her motorcycle into a railroad crossing gate and reacts with frustration. Source: https://www.twitch.tv/berticuss/clip/FaithfulSuperPangolinPunchTrees-jyU1TLPfQckjgihr (301 views). Change the on-screen hook with: hook S308: NEW TEXT"
+}

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-28T10:00:00+01:00",
   "credit": "Berticuss",
@@ -78,5 +78,24 @@
       }
     }
   },
-  "notes": "quality 8/10. Berticuss crashes her motorcycle into a railroad crossing gate and reacts with frustration. Source: https://www.twitch.tv/berticuss/clip/FaithfulSuperPangolinPunchTrees-jyU1TLPfQckjgihr (301 views). Change the on-screen hook with: hook S308: NEW TEXT"
+  "notes": "quality 8/10. Berticuss crashes her motorcycle into a railroad crossing gate and reacts with frustration. Source: https://www.twitch.tv/berticuss/clip/FaithfulSuperPangolinPunchTrees-jyU1TLPfQckjgihr (301 views). Change the on-screen hook with: hook S308: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b322e4771989f39880e06e3",
+      "status": "sending",
+      "dueAt": "2026-12-28T09:39:19.737Z",
+      "mode": "now"
+    },
+    "instagram": {
+      "id": "6b322e52f9cc51f51ec98f25",
+      "status": "sending",
+      "dueAt": "2026-12-28T09:39:30.374Z",
+      "mode": "now"
+    }
+  },
+  "x_status": "pending"
 }

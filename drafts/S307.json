@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-28T09:00:00+01:00",
   "credit": "Apollolol",
@@ -57,5 +57,24 @@
       "layout": "full"
     }
   },
-  "notes": "quality 7/10. Apollolol tries to get into an ambulance in GTA 6, but it drives off and ragdolls her character. Source: https://www.twitch.tv/apollolol/clip/OilyBlushingEyeballNotATK-BygF-Pp95VztnYQb (334 views). Change the on-screen hook with: hook S307: NEW TEXT"
+  "notes": "quality 7/10. Apollolol tries to get into an ambulance in GTA 6, but it drives off and ragdolls her character. Source: https://www.twitch.tv/apollolol/clip/OilyBlushingEyeballNotATK-BygF-Pp95VztnYQb (334 views). Change the on-screen hook with: hook S307: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b322e5c292e10551fcc1deb",
+      "status": "sending",
+      "dueAt": "2026-12-28T09:39:40.975Z",
+      "mode": "now"
+    },
+    "instagram": {
+      "id": "6b322e67c62895d0de604449",
+      "status": "sending",
+      "dueAt": "2026-12-28T09:39:51.568Z",
+      "mode": "now"
+    }
+  },
+  "x_status": "pending"
 }

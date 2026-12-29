@@ -1,0 +1,106 @@
+{
+  "id": "S317",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-29T15:00:00+01:00",
+  "credit": "Loya",
+  "category": "streamer",
+  "media": "media/edits/S317.mp4",
+  "media_x": "media/edits/S317_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S317.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S317_x.mp4",
+  "hook": "GTA 6 cops are spawning right out of nowhere",
+  "captions": {
+    "x": "Loya couldn't believe how fast this Vice-Dale cop spawned behind her in GTA 6 😭\n\n🎥 Loya on Twitch",
+    "tiktok": "Loya couldn't believe how fast this Vice-Dale cop spawned behind her in GTA 6 😭 🎥 Loya on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Loya couldn't believe how fast this Vice-Dale cop spawned behind her in GTA 6 😭 🎥 Loya on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Loya couldn't believe how fast this Vice-Dale cop spawned behind her in GTA 6 😭\n\n🎥 Loya on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Cop Spawns Out Of Nowhere in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Loya gets suddenly tackled and arrested by a police officer while running down an alley in GTA 6.",
+    "model": "gemini-3.5-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1.5,
+        "end": 2.8,
+        "text": "Argh, I can't see!"
+      },
+      {
+        "start": 3,
+        "end": 4.5,
+        "text": "Urgh... shit..."
+      },
+      {
+        "start": 4.8,
+        "end": 5.8,
+        "text": "Whoa!"
+      },
+      {
+        "start": 6,
+        "end": 7.8,
+        "text": "Where did he come from?"
+      },
+      {
+        "start": 8,
+        "end": 9.8,
+        "text": "No!"
+      },
+      {
+        "start": 11.2,
+        "end": 13,
+        "text": "Oh come on!"
+      },
+      {
+        "start": 13.8,
+        "end": 16,
+        "text": "Where the f*** did he come from?"
+      },
+      {
+        "start": 17.5,
+        "end": 19.5,
+        "text": "You're gonna tell me that they"
+      },
+      {
+        "start": 19.5,
+        "end": 22,
+        "text": "didn't just put some motherf***ing..."
+      },
+      {
+        "start": 22,
+        "end": 24.2,
+        "text": "spawn point behind there?"
+      },
+      {
+        "start": 24.2,
+        "end": 26.5,
+        "text": "He got spawned in from hell bro."
+      }
+    ],
+    "file": "media/raw/tw_InspiringHeartlessPandaWholeWheat-HHci0vueXqF3oBFY.mp4",
+    "start": 1.2,
+    "end": 27.3,
+    "credit": "twitch.tv/loya",
+    "caption": "Where did he come from",
+    "url": "https://www.twitch.tv/loya/clip/InspiringHeartlessPandaWholeWheat-HHci0vueXqF3oBFY",
+    "twitch": "loya",
+    "views": 334,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. Loya gets suddenly tackled and arrested by a police officer while running down an alley in GTA 6. Source: https://www.twitch.tv/loya/clip/InspiringHeartlessPandaWholeWheat-HHci0vueXqF3oBFY (334 views). Change the on-screen hook with: hook S317: NEW TEXT"
+}

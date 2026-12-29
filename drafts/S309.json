@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-29T09:00:00+01:00",
   "credit": "parkenharbor",
@@ -73,5 +73,24 @@
       }
     }
   },
-  "notes": "quality 7/10. Parkenharbor clips a car while riding a motorcycle on a GTA 6 overpass and falls over the edge to her death. Source: https://www.twitch.tv/parkenharbor/clip/VictoriousUgliestSpaghettiBleedPurple-QewJ7664EM2FBQbg (361 views). Change the on-screen hook with: hook S309: NEW TEXT"
+  "notes": "quality 7/10. Parkenharbor clips a car while riding a motorcycle on a GTA 6 overpass and falls over the edge to her death. Source: https://www.twitch.tv/parkenharbor/clip/VictoriousUgliestSpaghettiBleedPurple-QewJ7664EM2FBQbg (361 views). Change the on-screen hook with: hook S309: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b32f9af1d477da4c752e7bc",
+      "status": "scheduled",
+      "dueAt": "2026-12-29T08:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b32f9b07cf40506c85fd932",
+      "status": "scheduled",
+      "dueAt": "2026-12-29T08:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

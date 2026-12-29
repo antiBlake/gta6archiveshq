@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-29T22:00:00+01:00",
   "credit": "Vinesauce",
@@ -45,5 +45,17 @@
       "layout": "full"
     }
   },
-  "notes": "quality 9/10. Vinesauce rents an e-scooter on the sidewalk and gets immediately launched high into the sky, landing safely on top of a building rooftop. Source: https://www.twitch.tv/vinesauce/clip/BelovedNiceWaterStoneLightning-JCCW04C7MLwd6obB (524 views). Change the on-screen hook with: hook S319: NEW TEXT"
+  "notes": "quality 9/10. Vinesauce rents an e-scooter on the sidewalk and gets immediately launched high into the sky, landing safely on top of a building rooftop. Source: https://www.twitch.tv/vinesauce/clip/BelovedNiceWaterStoneLightning-JCCW04C7MLwd6obB (524 views). Change the on-screen hook with: hook S319: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b3416bb131484acae26f417",
+      "status": "scheduled",
+      "dueAt": "2026-12-29T21:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

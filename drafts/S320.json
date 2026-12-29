@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-29T23:00:00+01:00",
   "credit": "NolzWanted",
@@ -118,5 +118,17 @@
       }
     }
   },
-  "notes": "quality 8/10. A streamer repeatedly attempts to throw grenades out of a control tower window in GTA 6, but they bounce back into the room until one eventually blows him up. Source: https://www.twitch.tv/nolzwanted/clip/NastyLaconicWoodpeckerYouDontSay-xCxj8r2plJiH7g5L (407 views). Change the on-screen hook with: hook S320: NEW TEXT"
+  "notes": "quality 8/10. A streamer repeatedly attempts to throw grenades out of a control tower window in GTA 6, but they bounce back into the room until one eventually blows him up. Source: https://www.twitch.tv/nolzwanted/clip/NastyLaconicWoodpeckerYouDontSay-xCxj8r2plJiH7g5L (407 views). Change the on-screen hook with: hook S320: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b3416bb2a68e87cc682281e",
+      "status": "scheduled",
+      "dueAt": "2026-12-29T22:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

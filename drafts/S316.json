@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-29T13:00:00+01:00",
   "credit": "BluKitsune9",
@@ -78,5 +78,17 @@
       }
     }
   },
-  "notes": "quality 7/10. The streamer BluKitsune9 starts laughing hysterically after her character Lucia accidentally trips and face-plants while sneaking around a building at night. Source: https://www.twitch.tv/blukitsune9/clip/ExpensiveFlaccidDogeMikeHogu-516KWW91yc52LzJM (308 views). Change the on-screen hook with: hook S316: NEW TEXT"
+  "notes": "quality 7/10. The streamer BluKitsune9 starts laughing hysterically after her character Lucia accidentally trips and face-plants while sneaking around a building at night. Source: https://www.twitch.tv/blukitsune9/clip/ExpensiveFlaccidDogeMikeHogu-516KWW91yc52LzJM (308 views). Change the on-screen hook with: hook S316: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b3352cf13c76ae06224401e",
+      "status": "scheduled",
+      "dueAt": "2026-12-29T12:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

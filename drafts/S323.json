@@ -1,0 +1,96 @@
+{
+  "id": "S323",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-30T10:00:00+01:00",
+  "credit": "muvaellaivy",
+  "category": "streamer",
+  "media": "media/edits/S323.mp4",
+  "media_x": "media/edits/S323_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S323.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S323_x.mp4",
+  "hook": "She really claimed she wasn't a crashout in GTA 6",
+  "captions": {
+    "x": "muvaellaivy claims she isn't a crashout and then immediately proves herself wrong 💀\n\n🎥 muvaellaivy on Twitch",
+    "tiktok": "muvaellaivy claims she isn't a crashout and then immediately proves herself wrong 💀 🎥 muvaellaivy on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "muvaellaivy claims she isn't a crashout and then immediately proves herself wrong 💀 🎥 muvaellaivy on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "muvaellaivy claims she isn't a crashout and then immediately proves herself wrong 💀\n\n🎥 muvaellaivy on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "muvaellaivy crashing out in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 9,
+    "confidence": 1,
+    "reasons": [],
+    "what": "A streamer claims she isn't a crashout while entering a store, then immediately shoots the clerk and attacks customers.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 2,
+        "text": "I'm not a crashout though."
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "text": "Y'all act like I just"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "text": "go up to people and"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "text": "f***ing spaz out on them."
+      },
+      {
+        "start": 10,
+        "end": 11.5,
+        "text": "Can I get an order?"
+      },
+      {
+        "start": 11.5,
+        "end": 13.5,
+        "text": "Thank you so much."
+      },
+      {
+        "start": 18.5,
+        "end": 20.5,
+        "text": "Bitch you made me miss"
+      },
+      {
+        "start": 20.5,
+        "end": 22.5,
+        "text": "my slap! F*** you!"
+      },
+      {
+        "start": 24,
+        "end": 26.5,
+        "text": "Bitch I threw my cigarette"
+      }
+    ],
+    "file": "media/raw/tw_HeartlessAffluentAdminKappaWealth-SYDJKrsG2fCB48Lw.mp4",
+    "start": 0,
+    "end": 27.8,
+    "credit": "twitch.tv/muvaellaivy",
+    "caption": "She immediately crashed out",
+    "url": "https://www.twitch.tv/muvaellaivy/clip/HeartlessAffluentAdminKappaWealth-SYDJKrsG2fCB48Lw",
+    "twitch": "muvaellaivy",
+    "views": 300,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 9/10. A streamer claims she isn't a crashout while entering a store, then immediately shoots the clerk and attacks customers. Source: https://www.twitch.tv/muvaellaivy/clip/HeartlessAffluentAdminKappaWealth-SYDJKrsG2fCB48Lw (300 views). Change the on-screen hook with: hook S323: NEW TEXT"
+}

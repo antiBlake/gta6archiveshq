@@ -1,0 +1,82 @@
+{
+  "id": "S322",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-30T09:00:00+01:00",
+  "credit": "Marzzzzy",
+  "category": "streamer",
+  "media": "media/edits/S322.mp4",
+  "media_x": "media/edits/S322_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S322.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S322_x.mp4",
+  "hook": "Marzzzzy was not ready for these GTA 6 raccoons",
+  "captions": {
+    "x": "Marzzzzy was just trying to enjoy a peaceful night ride in GTA 6. 😂\n\n🎥 Marzzzzy on Twitch",
+    "tiktok": "Marzzzzy was just trying to enjoy a peaceful night ride in GTA 6. 😂 🎥 Marzzzzy on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Marzzzzy was just trying to enjoy a peaceful night ride in GTA 6. 😂 🎥 Marzzzzy on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Marzzzzy was just trying to enjoy a peaceful night ride in GTA 6. 😂\n\n🎥 Marzzzzy on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 raccoon jump scare Marzzzzy",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "Marzzzzy gets jumpscared by a raccoon while riding a motorcycle at night in GTA 6.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 2,
+        "end": 4,
+        "text": "on this cat thing"
+      },
+      {
+        "start": 6,
+        "end": 7.5,
+        "text": "A lot of raccoons"
+      },
+      {
+        "start": 7.5,
+        "end": 9,
+        "text": "[screams]"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "text": "No!"
+      },
+      {
+        "start": 10.5,
+        "end": 12.5,
+        "text": "Oh my god"
+      }
+    ],
+    "file": "media/raw/tw_PiliableLittleCurryVoteYea-aGFuMhoDOx3-oXne.mp4",
+    "start": 1.7,
+    "end": 13.3,
+    "credit": "twitch.tv/marzzzzy",
+    "caption": "GTA 6 jump scare",
+    "url": "https://www.twitch.tv/marzzzzy/clip/PiliableLittleCurryVoteYea-aGFuMhoDOx3-oXne",
+    "twitch": "marzzzzy",
+    "views": 338,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.5,
+        "w": 0.18,
+        "x": 0.81,
+        "y": 0.2
+      }
+    }
+  },
+  "notes": "quality 8/10. Marzzzzy gets jumpscared by a raccoon while riding a motorcycle at night in GTA 6. Source: https://www.twitch.tv/marzzzzy/clip/PiliableLittleCurryVoteYea-aGFuMhoDOx3-oXne (338 views). Change the on-screen hook with: hook S322: NEW TEXT"
+}

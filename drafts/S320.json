@@ -1,0 +1,122 @@
+{
+  "id": "S320",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-29T23:00:00+01:00",
+  "credit": "NolzWanted",
+  "category": "streamer",
+  "media": "media/edits/S320.mp4",
+  "media_x": "media/edits/S320_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S320.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S320_x.mp4",
+  "hook": "Trying to throw grenades out a window in GTA 6",
+  "captions": {
+    "x": "NolzWanted learned the hard way that tight windows in GTA 6 do not make good grenade slots. 💣\n\n🎥 NolzWanted on Twitch",
+    "tiktok": "NolzWanted learned the hard way that tight windows in GTA 6 do not make good grenade slots. 💣 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "NolzWanted learned the hard way that tight windows in GTA 6 do not make good grenade slots. 💣 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "NolzWanted learned the hard way that tight windows in GTA 6 do not make good grenade slots. 💣\n\n🎥 NolzWanted on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Grenade physics backfire in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "A streamer repeatedly attempts to throw grenades out of a control tower window in GTA 6, but they bounce back into the room until one eventually blows him up.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 2,
+        "text": "Frag grenade time."
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "text": "It's time for the cops..."
+      },
+      {
+        "start": 4,
+        "end": 5.5,
+        "text": "...to say goodnight."
+      },
+      {
+        "start": 5.5,
+        "end": 7.5,
+        "text": "Oh my god!"
+      },
+      {
+        "start": 7.5,
+        "end": 9,
+        "text": "Holy crap!"
+      },
+      {
+        "start": 9,
+        "end": 10.5,
+        "text": "That was close."
+      },
+      {
+        "start": 12,
+        "end": 14,
+        "text": "Time for the cops..."
+      },
+      {
+        "start": 14,
+        "end": 15.5,
+        "text": "...to say goodbye."
+      },
+      {
+        "start": 15.5,
+        "end": 18,
+        "text": "Oh my god!"
+      },
+      {
+        "start": 18,
+        "end": 20,
+        "text": "Holy crap!"
+      },
+      {
+        "start": 20,
+        "end": 22,
+        "text": "Time for the cops to say..."
+      },
+      {
+        "start": 22,
+        "end": 24.5,
+        "text": "What is going on here?!"
+      },
+      {
+        "start": 25,
+        "end": 28,
+        "text": "Bruh..."
+      }
+    ],
+    "file": "media/raw/tw_NastyLaconicWoodpeckerYouDontSay-xCxj8r2plJiH7g5L.mp4",
+    "start": 0,
+    "end": 29.3,
+    "credit": "twitch.tv/nolzwanted",
+    "caption": "Grenades vs windows in GTA 6",
+    "url": "https://www.twitch.tv/nolzwanted/clip/NastyLaconicWoodpeckerYouDontSay-xCxj8r2plJiH7g5L",
+    "twitch": "nolzwanted",
+    "views": 407,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.25,
+        "w": 0.21,
+        "x": 0.015,
+        "y": 0.35
+      }
+    }
+  },
+  "notes": "quality 8/10. A streamer repeatedly attempts to throw grenades out of a control tower window in GTA 6, but they bounce back into the room until one eventually blows him up. Source: https://www.twitch.tv/nolzwanted/clip/NastyLaconicWoodpeckerYouDontSay-xCxj8r2plJiH7g5L (407 views). Change the on-screen hook with: hook S320: NEW TEXT"
+}

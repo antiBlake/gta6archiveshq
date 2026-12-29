@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-29T15:00:00+01:00",
   "credit": "Loya",
@@ -102,5 +102,17 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. Loya gets suddenly tackled and arrested by a police officer while running down an alley in GTA 6. Source: https://www.twitch.tv/loya/clip/InspiringHeartlessPandaWholeWheat-HHci0vueXqF3oBFY (334 views). Change the on-screen hook with: hook S317: NEW TEXT"
+  "notes": "quality 8/10. Loya gets suddenly tackled and arrested by a police officer while running down an alley in GTA 6. Source: https://www.twitch.tv/loya/clip/InspiringHeartlessPandaWholeWheat-HHci0vueXqF3oBFY (334 views). Change the on-screen hook with: hook S317: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b33b108131484acaef7abe1",
+      "status": "scheduled",
+      "dueAt": "2026-12-29T14:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

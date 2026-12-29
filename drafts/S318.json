@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-29T16:00:00+01:00",
   "credit": "muvaellaivy",
@@ -92,5 +92,17 @@
       "layout": "full"
     }
   },
-  "notes": "quality 6/10. An NPC insults the player character on the Vice City boardwalk, prompting a quick street fight where the player knocks out both NPCs. Source: https://www.twitch.tv/muvaellaivy/clip/DepressedFunArugulaFrankerZ-7PahSFOS6HD3PELS (320 views). Change the on-screen hook with: hook S318: NEW TEXT"
+  "notes": "quality 6/10. An NPC insults the player character on the Vice City boardwalk, prompting a quick street fight where the player knocks out both NPCs. Source: https://www.twitch.tv/muvaellaivy/clip/DepressedFunArugulaFrankerZ-7PahSFOS6HD3PELS (320 views). Change the on-screen hook with: hook S318: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b33b10a816c717eb71abd23",
+      "status": "scheduled",
+      "dueAt": "2026-12-29T15:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

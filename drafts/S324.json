@@ -1,0 +1,137 @@
+{
+  "id": "S324",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-30T11:00:00+01:00",
+  "credit": "Elina",
+  "category": "streamer",
+  "media": "media/edits/S324.mp4",
+  "media_x": "media/edits/S324_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S324.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S324_x.mp4",
+  "hook": "This GTA 6 NPC has some wild theories",
+  "captions": {
+    "x": "Elina found the most opinionated NPC in all of Leonida. 😂\n\n🎥 Elina on Twitch",
+    "tiktok": "Elina found the most opinionated NPC in all of Leonida. 😂 🎥 Elina on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Elina found the most opinionated NPC in all of Leonida. 😂 🎥 Elina on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Elina found the most opinionated NPC in all of Leonida. 😂\n\n🎥 Elina on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Funny NPC conspiracy rant in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Jason encounters a conspiracy theorist NPC who rants about the deep state until he eventually punches her twice.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 23.8,
+        "end": 25.5,
+        "text": "Never thought I'd catch a"
+      },
+      {
+        "start": 25.5,
+        "end": 26.5,
+        "text": "deep state"
+      },
+      {
+        "start": 26.5,
+        "end": 28.5,
+        "text": "trouble makin' agent like you"
+      },
+      {
+        "start": 28.5,
+        "end": 30,
+        "text": "out in public"
+      },
+      {
+        "start": 30,
+        "end": 31.5,
+        "text": "but here we f***in' are"
+      },
+      {
+        "start": 31.5,
+        "end": 33,
+        "text": "I feel like punching her."
+      },
+      {
+        "start": 33,
+        "end": 34.5,
+        "text": "I don't know if I should."
+      },
+      {
+        "start": 34.5,
+        "end": 36,
+        "text": "What is this?"
+      },
+      {
+        "start": 36,
+        "end": 38,
+        "text": "Some kind of silent protest?"
+      },
+      {
+        "start": 38,
+        "end": 39.5,
+        "text": "Pft. P***y."
+      },
+      {
+        "start": 41,
+        "end": 42.5,
+        "text": "I'm gonna punch her."
+      },
+      {
+        "start": 43,
+        "end": 44.5,
+        "text": "That hurt!"
+      },
+      {
+        "start": 44.5,
+        "end": 46.5,
+        "text": "That don't make me a snowflake!"
+      },
+      {
+        "start": 46.5,
+        "end": 48.5,
+        "text": "It makes you a degenerate!"
+      },
+      {
+        "start": 50.5,
+        "end": 53,
+        "text": "No, I'm not doing this anymore!"
+      },
+      {
+        "start": 54.5,
+        "end": 57,
+        "text": "I'm not doing this anymore!"
+      }
+    ],
+    "file": "media/raw/tw_RealDependableMarjoramCharlieBitMe-J8Nc3bA9YaQ9DO8k.mp4",
+    "start": 22.7,
+    "end": 60,
+    "credit": "twitch.tv/elina",
+    "caption": "Jason vs the deep state",
+    "url": "https://www.twitch.tv/elina/clip/RealDependableMarjoramCharlieBitMe-J8Nc3bA9YaQ9DO8k",
+    "twitch": "elina",
+    "views": 315,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.6,
+        "w": 0.24,
+        "x": 0.76,
+        "y": 0.4
+      }
+    }
+  },
+  "notes": "quality 8/10. Jason encounters a conspiracy theorist NPC who rants about the deep state until he eventually punches her twice. Source: https://www.twitch.tv/elina/clip/RealDependableMarjoramCharlieBitMe-J8Nc3bA9YaQ9DO8k (315 views). Change the on-screen hook with: hook S324: NEW TEXT"
+}

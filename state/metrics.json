@@ -4918,5 +4918,110 @@
    "averageTimeWatched": 9.07,
    "reach": 129
   }
+ },
+ "S295-tiktok": {
+  "id": "S295",
+  "service": "tiktok",
+  "stage": 1,
+  "sentAt": "2026-12-26T08:33:16.053Z",
+  "read": "2026-12-29T02:52:41.954Z",
+  "m": {
+   "reactions": 10,
+   "comments": 0,
+   "engagementRate": 2.81,
+   "views": 356,
+   "shares": 0,
+   "reach": 186,
+   "totalTimeWatched": 41.53,
+   "averageTimeWatched": 4.65
+  }
+ },
+ "S295-instagram": {
+  "id": "S295",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-26T08:32:24.891Z",
+  "read": "2026-12-29T02:52:42.097Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 118,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 11.52,
+   "averageTimeWatched": 6.17,
+   "reach": 112
+  }
+ },
+ "S296-tiktok": {
+  "id": "S296",
+  "service": "tiktok",
+  "stage": 1,
+  "sentAt": "2026-12-26T08:33:36.753Z",
+  "read": "2026-12-29T02:52:42.265Z",
+  "m": {
+   "reactions": 7,
+   "comments": 0,
+   "engagementRate": 1.19,
+   "views": 586,
+   "shares": 0,
+   "reach": 355,
+   "totalTimeWatched": 53.85,
+   "averageTimeWatched": 3.9
+  }
+ },
+ "S296-instagram": {
+  "id": "S296",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-26T08:32:40.041Z",
+  "read": "2026-12-29T02:52:42.413Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0.94,
+   "views": 110,
+   "shares": 0,
+   "saves": 1,
+   "totalTimeWatched": 9.6,
+   "averageTimeWatched": 5.48,
+   "reach": 106
+  }
+ },
+ "S297-tiktok": {
+  "id": "S297",
+  "service": "tiktok",
+  "stage": 1,
+  "sentAt": "2026-12-26T15:02:27.292Z",
+  "read": "2026-12-29T02:52:42.535Z",
+  "m": {
+   "reactions": 43,
+   "comments": 0,
+   "engagementRate": 6.47,
+   "views": 680,
+   "shares": 1,
+   "reach": 276,
+   "totalTimeWatched": 87.87,
+   "averageTimeWatched": 5.96
+  }
+ },
+ "S297-instagram": {
+  "id": "S297",
+  "service": "instagram",
+  "stage": 1,
+  "sentAt": "2026-12-26T15:01:35.750Z",
+  "read": "2026-12-29T02:52:42.653Z",
+  "m": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0,
+   "reach": 0
+  }
  }
 }

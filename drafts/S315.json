@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-29T12:00:00+01:00",
   "credit": "NolzWanted",
@@ -133,5 +133,17 @@
       }
     }
   },
-  "notes": "quality 7/10. NolzWanted fights several NPCs while making jokes about celebrities before stealing a car that changes color as he enters it. Source: https://www.twitch.tv/nolzwanted/clip/LongKathishElephantRlyTho-CWKXH7QXr4dwYUYH (371 views). Change the on-screen hook with: hook S315: NEW TEXT"
+  "notes": "quality 7/10. NolzWanted fights several NPCs while making jokes about celebrities before stealing a car that changes color as he enters it. Source: https://www.twitch.tv/nolzwanted/clip/LongKathishElephantRlyTho-CWKXH7QXr4dwYUYH (371 views). Change the on-screen hook with: hook S315: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b332add2e0f5d2fa04f217d",
+      "status": "scheduled",
+      "dueAt": "2026-12-29T11:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

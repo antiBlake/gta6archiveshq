@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-29T11:00:00+01:00",
   "credit": "Lemonbun",
@@ -83,5 +83,24 @@
       }
     }
   },
-  "notes": "quality 9/10. Lemonbun opens the back of a suspicious van, accidentally releasing a tiger that mauls nearby NPCs before turning on her and causing a wasted screen. Source: https://www.twitch.tv/lemonbun/clip/FrailLuckyWalrusTheTarFu-yorh6WNjBAKDi3Dz (308 views). Change the on-screen hook with: hook S314: NEW TEXT"
+  "notes": "quality 9/10. Lemonbun opens the back of a suspicious van, accidentally releasing a tiger that mauls nearby NPCs before turning on her and causing a wasted screen. Source: https://www.twitch.tv/lemonbun/clip/FrailLuckyWalrusTheTarFu-yorh6WNjBAKDi3Dz (308 views). Change the on-screen hook with: hook S314: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b332adb13c76ae06216b6e4",
+      "status": "scheduled",
+      "dueAt": "2026-12-29T10:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b332adbf01cea63a0cee1ff",
+      "status": "scheduled",
+      "dueAt": "2026-12-29T10:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

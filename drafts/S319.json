@@ -1,0 +1,49 @@
+{
+  "id": "S319",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-29T22:00:00+01:00",
+  "credit": "Vinesauce",
+  "category": "streamer",
+  "media": "media/edits/S319.mp4",
+  "media_x": "media/edits/S319_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S319.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S319_x.mp4",
+  "hook": "Renting an e-scooter in GTA 6 is a bit wild",
+  "captions": {
+    "x": "Vinesauce found the fastest way to get onto a rooftop in GTA 6. 🛴\n\n🎥 Vinesauce on Twitch",
+    "tiktok": "Vinesauce found the fastest way to get onto a rooftop in GTA 6. 🛴 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Vinesauce found the fastest way to get onto a rooftop in GTA 6. 🛴 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Vinesauce found the fastest way to get onto a rooftop in GTA 6. 🛴\n\n🎥 Vinesauce on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Vinesauce E-Scooter Glitch in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 9,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Vinesauce rents an e-scooter on the sidewalk and gets immediately launched high into the sky, landing safely on top of a building rooftop.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "file": "media/raw/tw_BelovedNiceWaterStoneLightning-JCCW04C7MLwd6obB.mp4",
+    "start": 6.7,
+    "end": 28.8,
+    "credit": "twitch.tv/vinesauce",
+    "caption": "Best $10 ever spent",
+    "url": "https://www.twitch.tv/vinesauce/clip/BelovedNiceWaterStoneLightning-JCCW04C7MLwd6obB",
+    "twitch": "vinesauce",
+    "views": 524,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 9/10. Vinesauce rents an e-scooter on the sidewalk and gets immediately launched high into the sky, landing safely on top of a building rooftop. Source: https://www.twitch.tv/vinesauce/clip/BelovedNiceWaterStoneLightning-JCCW04C7MLwd6obB (524 views). Change the on-screen hook with: hook S319: NEW TEXT"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "S316",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-29T13:00:00+01:00",
+  "credit": "BluKitsune9",
+  "category": "streamer",
+  "media": "media/edits/S316.mp4",
+  "media_x": "media/edits/S316_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S316.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S316_x.mp4",
+  "hook": "The way characters trip in GTA 6 is too realistic",
+  "captions": {
+    "x": "BluKitsune9 couldn't handle the physics in GTA 6 after this unexpected fall 😂\n\n🎥 BluKitsune9 on Twitch",
+    "tiktok": "BluKitsune9 couldn't handle the physics in GTA 6 after this unexpected fall 😂 🎥 BluKitsune9 on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "BluKitsune9 couldn't handle the physics in GTA 6 after this unexpected fall 😂 🎥 BluKitsune9 on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "BluKitsune9 couldn't handle the physics in GTA 6 after this unexpected fall 😂\n\n🎥 BluKitsune9 on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Funny character tripping physics in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "The streamer BluKitsune9 starts laughing hysterically after her character Lucia accidentally trips and face-plants while sneaking around a building at night.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5.4,
+        "end": 6.8,
+        "text": "Did you trip?"
+      },
+      {
+        "start": 6.8,
+        "end": 8.5,
+        "text": "How did you trip?"
+      },
+      {
+        "start": 8.5,
+        "end": 11,
+        "text": "How do you make her trip?"
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "text": "How do you trip?"
+      },
+      {
+        "start": 13,
+        "end": 15.5,
+        "text": "I didn't know they could do that"
+      }
+    ],
+    "file": "media/raw/tw_ExpensiveFlaccidDogeMikeHogu-516KWW91yc52LzJM.mp4",
+    "start": 0,
+    "end": 17.3,
+    "credit": "twitch.tv/blukitsune9",
+    "caption": "She really just face-planted",
+    "url": "https://www.twitch.tv/blukitsune9/clip/ExpensiveFlaccidDogeMikeHogu-516KWW91yc52LzJM",
+    "twitch": "blukitsune9",
+    "views": 308,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.55,
+        "w": 0.23,
+        "x": 0.01,
+        "y": 0.2
+      }
+    }
+  },
+  "notes": "quality 7/10. The streamer BluKitsune9 starts laughing hysterically after her character Lucia accidentally trips and face-plants while sneaking around a building at night. Source: https://www.twitch.tv/blukitsune9/clip/ExpensiveFlaccidDogeMikeHogu-516KWW91yc52LzJM (308 views). Change the on-screen hook with: hook S316: NEW TEXT"
+}

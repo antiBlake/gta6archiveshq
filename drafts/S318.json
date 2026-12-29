@@ -1,0 +1,96 @@
+{
+  "id": "S318",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-29T16:00:00+01:00",
+  "credit": "muvaellaivy",
+  "category": "streamer",
+  "media": "media/edits/S318.mp4",
+  "media_x": "media/edits/S318_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S318.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S318_x.mp4",
+  "hook": "NPCs in GTA 6 have way too much attitude",
+  "captions": {
+    "x": "Muvaellaivy showed this Vice City NPC what happens when you talk trash on the street. 👊\n\n🎥 muvaellaivy on Twitch",
+    "tiktok": "Muvaellaivy showed this Vice City NPC what happens when you talk trash on the street. 👊 🎥 muvaellaivy on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Muvaellaivy showed this Vice City NPC what happens when you talk trash on the street. 👊 🎥 muvaellaivy on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Muvaellaivy showed this Vice City NPC what happens when you talk trash on the street. 👊\n\n🎥 muvaellaivy on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 NPC Fight on Vice City Boardwalk",
+  "judge": {
+    "complete": true,
+    "quality": 6,
+    "confidence": 0.85,
+    "reasons": [],
+    "what": "An NPC insults the player character on the Vice City boardwalk, prompting a quick street fight where the player knocks out both NPCs.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 2.2,
+        "text": "Look at Miss humble braggin ho."
+      },
+      {
+        "start": 2.5,
+        "end": 4.8,
+        "text": "Who the f*** are you talking to?"
+      },
+      {
+        "start": 4.9,
+        "end": 7.5,
+        "text": "Who the f*** you talking to, bitch?"
+      },
+      {
+        "start": 7.6,
+        "end": 10.2,
+        "text": "Who the f*** call me that,"
+      },
+      {
+        "start": 10.3,
+        "end": 12.2,
+        "text": "you little pussy ass bitch?"
+      },
+      {
+        "start": 12.3,
+        "end": 14.5,
+        "text": "Who the f*** you talking to?"
+      },
+      {
+        "start": 15,
+        "end": 16.8,
+        "text": "What do you think?"
+      },
+      {
+        "start": 16.9,
+        "end": 18.8,
+        "text": "What you wanna do, bitch?"
+      },
+      {
+        "start": 18.9,
+        "end": 21,
+        "text": "You little pussy!"
+      }
+    ],
+    "file": "media/raw/tw_DepressedFunArugulaFrankerZ-7PahSFOS6HD3PELS.mp4",
+    "start": 0,
+    "end": 21.8,
+    "credit": "twitch.tv/muvaellaivy",
+    "caption": "Never talk trash in Vice City",
+    "url": "https://www.twitch.tv/muvaellaivy/clip/DepressedFunArugulaFrankerZ-7PahSFOS6HD3PELS",
+    "twitch": "muvaellaivy",
+    "views": 320,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 6/10. An NPC insults the player character on the Vice City boardwalk, prompting a quick street fight where the player knocks out both NPCs. Source: https://www.twitch.tv/muvaellaivy/clip/DepressedFunArugulaFrankerZ-7PahSFOS6HD3PELS (320 views). Change the on-screen hook with: hook S318: NEW TEXT"
+}

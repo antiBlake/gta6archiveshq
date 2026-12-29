@@ -182,5 +182,10 @@
    "Looting cash inside vault",
    "Intimidating bank hostages"
   ]
+ },
+ "d78qBMbNITA": {
+  "uses": 0,
+  "features": [],
+  "bad": true
  }
 }

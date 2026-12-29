@@ -1,0 +1,82 @@
+{
+  "id": "S321",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-30T08:00:00+01:00",
+  "credit": "Kruzadar",
+  "category": "streamer",
+  "media": "media/edits/S321.mp4",
+  "media_x": "media/edits/S321_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S321.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-29_S321_x.mp4",
+  "hook": "When a stunt jump goes horribly wrong in GTA 6",
+  "captions": {
+    "x": "Kruzadar overshot the jump so hard that GTA 6 forced an immediate character switch 😂\n\n🎥 Kruzadar on Twitch",
+    "tiktok": "Kruzadar overshot the jump so hard that GTA 6 forced an immediate character switch 😂 🎥 Kruzadar on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Kruzadar overshot the jump so hard that GTA 6 forced an immediate character switch 😂 🎥 Kruzadar on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Kruzadar overshot the jump so hard that GTA 6 forced an immediate character switch 😂\n\n🎥 Kruzadar on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Insane motorcycle jump fail in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Kruzadar launches a motorcycle off a dirt ramp in GTA 6, crashes hard into the street, and triggers an immediate character switch.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1,
+        "end": 2,
+        "text": "Yep, I see it."
+      },
+      {
+        "start": 3,
+        "end": 5.5,
+        "text": "Oh my god, oh my god!"
+      },
+      {
+        "start": 7,
+        "end": 8.8,
+        "text": "Too far! Too far!"
+      },
+      {
+        "start": 9,
+        "end": 10.8,
+        "text": "Man, all these damn buildings!"
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "text": "I just crashed the bike."
+      }
+    ],
+    "file": "media/raw/tw_GracefulHelplessSquidMau5-zuzMhfDQy61I4J7S.mp4",
+    "start": 0.7,
+    "end": 13.8,
+    "credit": "twitch.tv/kruzadar",
+    "caption": "Instant character switch crash",
+    "url": "https://www.twitch.tv/kruzadar/clip/GracefulHelplessSquidMau5-zuzMhfDQy61I4J7S",
+    "twitch": "kruzadar",
+    "views": 349,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.3,
+        "w": 0.18,
+        "x": 0.8,
+        "y": 0.2
+      }
+    }
+  },
+  "notes": "quality 8/10. Kruzadar launches a motorcycle off a dirt ramp in GTA 6, crashes hard into the street, and triggers an immediate character switch. Source: https://www.twitch.tv/kruzadar/clip/GracefulHelplessSquidMau5-zuzMhfDQy61I4J7S (349 views). Change the on-screen hook with: hook S321: NEW TEXT"
+}

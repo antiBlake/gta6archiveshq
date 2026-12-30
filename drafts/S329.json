@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-30T17:00:00+01:00",
   "credit": "NolzWanted",
@@ -97,5 +97,17 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. Streamer NolzWanted attempts to drive a large city bus across an elevated obstacle course track high above Vice City before plunging off the edge into the water. Source: https://www.twitch.tv/nolzwanted/clip/CloudyRoundScorpionMoreCowbell-XaneLroHCBC0Vpig (306 views). Change the on-screen hook with: hook S329: NEW TEXT"
+  "notes": "quality 8/10. Streamer NolzWanted attempts to drive a large city bus across an elevated obstacle course track high above Vice City before plunging off the edge into the water. Source: https://www.twitch.tv/nolzwanted/clip/CloudyRoundScorpionMoreCowbell-XaneLroHCBC0Vpig (306 views). Change the on-screen hook with: hook S329: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b351bb16fcef7f14c03ffaa",
+      "status": "scheduled",
+      "dueAt": "2026-12-30T16:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

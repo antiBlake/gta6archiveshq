@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-30T15:00:00+01:00",
   "credit": "Loya",
@@ -73,5 +73,17 @@
       }
     }
   },
-  "notes": "quality 7/10. Loya repeatedly runs over an NPC with a pickup truck in GTA 6, but the NPC keeps getting back up unharmed, leading Loya to realize the NPC is invincible. Source: https://www.twitch.tv/loya/clip/BoringGleamingWaffleSuperVinlin-gnout4HcQoWxXUkl (350 views). Change the on-screen hook with: hook S328: NEW TEXT"
+  "notes": "quality 7/10. Loya repeatedly runs over an NPC with a pickup truck in GTA 6, but the NPC keeps getting back up unharmed, leading Loya to realize the NPC is invincible. Source: https://www.twitch.tv/loya/clip/BoringGleamingWaffleSuperVinlin-gnout4HcQoWxXUkl (350 views). Change the on-screen hook with: hook S328: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b350ff81ce30ac4b7ed0dd7",
+      "status": "sending",
+      "dueAt": "2026-12-30T14:06:48.360Z",
+      "mode": "now"
+    }
+  },
+  "x_status": "pending"
 }

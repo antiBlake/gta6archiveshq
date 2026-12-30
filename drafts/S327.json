@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-30T14:00:00+01:00",
   "credit": "CashNastyGaming",
@@ -78,5 +78,17 @@
       }
     }
   },
-  "notes": "quality 8/10. CashNastyGaming crashes his car into a river during a high-speed race in GTA 6. Source: https://www.twitch.tv/cashnastygaming/clip/BumblingEmpathicDragonfruitPartyTime-zWJZQYCg_KNmAkqs (346 views). Change the on-screen hook with: hook S327: NEW TEXT"
+  "notes": "quality 8/10. CashNastyGaming crashes his car into a river during a high-speed race in GTA 6. Source: https://www.twitch.tv/cashnastygaming/clip/BumblingEmpathicDragonfruitPartyTime-zWJZQYCg_KNmAkqs (346 views). Change the on-screen hook with: hook S327: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b34acbb131484acae5f5286",
+      "status": "scheduled",
+      "dueAt": "2026-12-30T13:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

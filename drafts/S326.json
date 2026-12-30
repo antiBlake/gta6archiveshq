@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-30T13:00:00+01:00",
   "credit": "chrismelberger",
@@ -83,5 +83,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Chrismelberger calls for his car in GTA 6 and is shocked to see it arrive as a tiny, glitched-out green vehicle. Source: https://www.twitch.tv/chrismelberger/clip/AbrasiveProductiveSandpiperSuperVinlin-8MVOVWqCWCSJ5W22 (376 views). Change the on-screen hook with: hook S326: NEW TEXT"
+  "notes": "quality 8/10. Chrismelberger calls for his car in GTA 6 and is shocked to see it arrive as a tiny, glitched-out green vehicle. Source: https://www.twitch.tv/chrismelberger/clip/AbrasiveProductiveSandpiperSuperVinlin-8MVOVWqCWCSJ5W22 (376 views). Change the on-screen hook with: hook S326: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b34acbaee76f8b08e594f3f",
+      "status": "scheduled",
+      "dueAt": "2026-12-30T12:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

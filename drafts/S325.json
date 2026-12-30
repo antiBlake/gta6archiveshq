@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-30T12:00:00+01:00",
   "credit": "Vinesauce",
@@ -68,5 +68,24 @@
       }
     }
   },
-  "notes": "quality 8/10. Jason attempts to flip an overturned yellow truck on a busy highway, causing it to land on top of a passing vehicle and trigger a pile-up. Source: https://www.twitch.tv/vinesauce/clip/IcyGentleSeahorseOhMyDog-PXv6TNOCrW6XXYSG (327 views). Change the on-screen hook with: hook S325: NEW TEXT"
+  "notes": "quality 8/10. Jason attempts to flip an overturned yellow truck on a busy highway, causing it to land on top of a passing vehicle and trigger a pile-up. Source: https://www.twitch.tv/vinesauce/clip/IcyGentleSeahorseOhMyDog-PXv6TNOCrW6XXYSG (327 views). Change the on-screen hook with: hook S325: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b34acb9ee76f8b08e594d1d",
+      "status": "scheduled",
+      "dueAt": "2026-12-30T11:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b34acba131484acae5f5086",
+      "status": "scheduled",
+      "dueAt": "2026-12-30T11:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

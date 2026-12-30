@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-30T11:00:00+01:00",
   "credit": "Elina",
@@ -133,5 +133,17 @@
       }
     }
   },
-  "notes": "quality 8/10. Jason encounters a conspiracy theorist NPC who rants about the deep state until he eventually punches her twice. Source: https://www.twitch.tv/elina/clip/RealDependableMarjoramCharlieBitMe-J8Nc3bA9YaQ9DO8k (315 views). Change the on-screen hook with: hook S324: NEW TEXT"
+  "notes": "quality 8/10. Jason encounters a conspiracy theorist NPC who rants about the deep state until he eventually punches her twice. Source: https://www.twitch.tv/elina/clip/RealDependableMarjoramCharlieBitMe-J8Nc3bA9YaQ9DO8k (315 views). Change the on-screen hook with: hook S324: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b34acbc929979eff7a66246",
+      "status": "scheduled",
+      "dueAt": "2026-12-30T10:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

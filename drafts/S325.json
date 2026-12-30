@@ -1,0 +1,72 @@
+{
+  "id": "S325",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-30T12:00:00+01:00",
+  "credit": "Vinesauce",
+  "category": "streamer",
+  "media": "media/edits/S325.mp4",
+  "media_x": "media/edits/S325_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-30_S325.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-30_S325_x.mp4",
+  "hook": "Jason tried to flip his truck and this happened",
+  "captions": {
+    "x": "Vinesauce finds out that flipping a truck in the middle of traffic might not be the best idea. 🚛\n\n🎥 Vinesauce on Twitch",
+    "tiktok": "Vinesauce finds out that flipping a truck in the middle of traffic might not be the best idea. 🚛 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Vinesauce finds out that flipping a truck in the middle of traffic might not be the best idea. 🚛 🎥 Vinesauce on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Vinesauce finds out that flipping a truck in the middle of traffic might not be the best idea. 🚛\n\n🎥 Vinesauce on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Flipping an overturned truck in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Jason attempts to flip an overturned yellow truck on a busy highway, causing it to land on top of a passing vehicle and trigger a pile-up.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "Get in a vehicle"
+      },
+      {
+        "start": 8.5,
+        "end": 10.5,
+        "text": "Jason, shove."
+      },
+      {
+        "start": 24.5,
+        "end": 26.5,
+        "text": "Wait, f***ing space."
+      }
+    ],
+    "file": "media/raw/tw_IcyGentleSeahorseOhMyDog-PXv6TNOCrW6XXYSG.mp4",
+    "start": 0,
+    "end": 29.8,
+    "credit": "twitch.tv/vinesauce",
+    "caption": "GTA 6 physics are something else",
+    "url": "https://www.twitch.tv/vinesauce/clip/IcyGentleSeahorseOhMyDog-PXv6TNOCrW6XXYSG",
+    "twitch": "vinesauce",
+    "views": 327,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.23,
+        "w": 0.17,
+        "x": 0.015,
+        "y": 0.55
+      }
+    }
+  },
+  "notes": "quality 8/10. Jason attempts to flip an overturned yellow truck on a busy highway, causing it to land on top of a passing vehicle and trigger a pile-up. Source: https://www.twitch.tv/vinesauce/clip/IcyGentleSeahorseOhMyDog-PXv6TNOCrW6XXYSG (327 views). Change the on-screen hook with: hook S325: NEW TEXT"
+}

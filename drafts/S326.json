@@ -1,0 +1,87 @@
+{
+  "id": "S326",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-30T13:00:00+01:00",
+  "credit": "chrismelberger",
+  "category": "streamer",
+  "media": "media/edits/S326.mp4",
+  "media_x": "media/edits/S326_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-30_S326.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-30_S326_x.mp4",
+  "hook": "Chrismelberger's GTA 6 car delivery went completely wrong",
+  "captions": {
+    "x": "Chrismelberger was not expecting his car to look like this when he called for it. 😂\n\n🎥 chrismelberger on Twitch",
+    "tiktok": "Chrismelberger was not expecting his car to look like this when he called for it. 😂 🎥 chrismelberger on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Chrismelberger was not expecting his car to look like this when he called for it. 😂 🎥 chrismelberger on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Chrismelberger was not expecting his car to look like this when he called for it. 😂\n\n🎥 chrismelberger on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Funny GTA 6 car delivery glitch with chrismelberger",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Chrismelberger calls for his car in GTA 6 and is shocked to see it arrive as a tiny, glitched-out green vehicle.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 1,
+        "end": 2,
+        "text": "Call my vehicle."
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "text": "The Cypher? Sure."
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "text": "Oh, brings you all the way down?"
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "text": "Oh, that... is stupid."
+      },
+      {
+        "start": 22,
+        "end": 25,
+        "text": "Why'd it give me this f***ing thing?"
+      },
+      {
+        "start": 29,
+        "end": 33,
+        "text": "Why'd it give me my isosceles f***ing triangle car?"
+      }
+    ],
+    "file": "media/raw/tw_AbrasiveProductiveSandpiperSuperVinlin-8MVOVWqCWCSJ5W22.mp4",
+    "start": 0,
+    "end": 37,
+    "credit": "twitch.tv/chrismelberger",
+    "caption": "What is that car",
+    "url": "https://www.twitch.tv/chrismelberger/clip/AbrasiveProductiveSandpiperSuperVinlin-8MVOVWqCWCSJ5W22",
+    "twitch": "chrismelberger",
+    "views": 376,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.35,
+        "w": 0.22,
+        "x": 0.775,
+        "y": 0.33
+      }
+    }
+  },
+  "notes": "quality 8/10. Chrismelberger calls for his car in GTA 6 and is shocked to see it arrive as a tiny, glitched-out green vehicle. Source: https://www.twitch.tv/chrismelberger/clip/AbrasiveProductiveSandpiperSuperVinlin-8MVOVWqCWCSJ5W22 (376 views). Change the on-screen hook with: hook S326: NEW TEXT"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "S327",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-30T14:00:00+01:00",
+  "credit": "CashNastyGaming",
+  "category": "streamer",
+  "media": "media/edits/S327.mp4",
+  "media_x": "media/edits/S327_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-30_S327.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-30_S327_x.mp4",
+  "hook": "CashNastyGaming learns that GTA 6 water is no joke",
+  "captions": {
+    "x": "CashNastyGaming was winning the race until the Muspachee River had other plans 🌊\n\n🎥 CashNastyGaming on Twitch",
+    "tiktok": "CashNastyGaming was winning the race until the Muspachee River had other plans 🌊 🎥 CashNastyGaming on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "CashNastyGaming was winning the race until the Muspachee River had other plans 🌊 🎥 CashNastyGaming on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "CashNastyGaming was winning the race until the Muspachee River had other plans 🌊\n\n🎥 CashNastyGaming on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "CashNastyGaming car crash into Muspachee River in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "CashNastyGaming crashes his car into a river during a high-speed race in GTA 6.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 14,
+        "end": 16,
+        "text": "Ahhhhh!"
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "text": "Ahhhhh!"
+      },
+      {
+        "start": 20,
+        "end": 21,
+        "text": "No!"
+      },
+      {
+        "start": 25,
+        "end": 26,
+        "text": "No!"
+      },
+      {
+        "start": 28,
+        "end": 30,
+        "text": "I won the race!"
+      }
+    ],
+    "file": "media/raw/tw_BumblingEmpathicDragonfruitPartyTime-zWJZQYCg_KNmAkqs.mp4",
+    "start": 7.7,
+    "end": 30.8,
+    "credit": "twitch.tv/cashnastygaming",
+    "caption": "He sent it into the river",
+    "url": "https://www.twitch.tv/cashnastygaming/clip/BumblingEmpathicDragonfruitPartyTime-zWJZQYCg_KNmAkqs",
+    "twitch": "cashnastygaming",
+    "views": 346,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.32,
+        "w": 0.19,
+        "x": 0.79,
+        "y": 0.22
+      }
+    }
+  },
+  "notes": "quality 8/10. CashNastyGaming crashes his car into a river during a high-speed race in GTA 6. Source: https://www.twitch.tv/cashnastygaming/clip/BumblingEmpathicDragonfruitPartyTime-zWJZQYCg_KNmAkqs (346 views). Change the on-screen hook with: hook S327: NEW TEXT"
+}

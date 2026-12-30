@@ -1,0 +1,101 @@
+{
+  "id": "S329",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-30T17:00:00+01:00",
+  "credit": "NolzWanted",
+  "category": "streamer",
+  "media": "media/edits/S329.mp4",
+  "media_x": "media/edits/S329_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-30_S329.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-30_S329_x.mp4",
+  "hook": "Can a bus actually clear this GTA 6 sky ramp",
+  "captions": {
+    "x": "NolzWanted tried driving a full size bus across a sky ramp in GTA 6 with catastrophic results 🚌\n\n🎥 NolzWanted on Twitch",
+    "tiktok": "NolzWanted tried driving a full size bus across a sky ramp in GTA 6 with catastrophic results 🚌 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "NolzWanted tried driving a full size bus across a sky ramp in GTA 6 with catastrophic results 🚌 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "NolzWanted tried driving a full size bus across a sky ramp in GTA 6 with catastrophic results 🚌\n\n🎥 NolzWanted on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Can a Bus Clear a Sky Ramp in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Streamer NolzWanted attempts to drive a large city bus across an elevated obstacle course track high above Vice City before plunging off the edge into the water.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 7,
+        "end": 11,
+        "text": "I wonder, can the bus make it"
+      },
+      {
+        "start": 11,
+        "end": 13.5,
+        "text": "to the other side?"
+      },
+      {
+        "start": 13.5,
+        "end": 15.5,
+        "text": "This is what we're gonna find out."
+      },
+      {
+        "start": 15.5,
+        "end": 17,
+        "text": "Go to the left."
+      },
+      {
+        "start": 17,
+        "end": 18.5,
+        "text": "Go to the right."
+      },
+      {
+        "start": 18.5,
+        "end": 20,
+        "text": "Perfect."
+      },
+      {
+        "start": 20,
+        "end": 22,
+        "text": "That's it, let's go!"
+      },
+      {
+        "start": 22,
+        "end": 25,
+        "text": "Oh damn!"
+      },
+      {
+        "start": 25,
+        "end": 26.5,
+        "text": "Are we good though? We good."
+      },
+      {
+        "start": 26.5,
+        "end": 29.5,
+        "text": "Oh no, we not good."
+      }
+    ],
+    "file": "media/raw/tw_CloudyRoundScorpionMoreCowbell-XaneLroHCBC0Vpig.mp4",
+    "start": 6.7,
+    "end": 30,
+    "credit": "twitch.tv/nolzwanted",
+    "caption": "Bus vs GTA 6 sky ramp",
+    "url": "https://www.twitch.tv/nolzwanted/clip/CloudyRoundScorpionMoreCowbell-XaneLroHCBC0Vpig",
+    "twitch": "nolzwanted",
+    "views": 306,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. Streamer NolzWanted attempts to drive a large city bus across an elevated obstacle course track high above Vice City before plunging off the edge into the water. Source: https://www.twitch.tv/nolzwanted/clip/CloudyRoundScorpionMoreCowbell-XaneLroHCBC0Vpig (306 views). Change the on-screen hook with: hook S329: NEW TEXT"
+}

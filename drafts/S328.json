@@ -1,0 +1,77 @@
+{
+  "id": "S328",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-30T15:00:00+01:00",
+  "credit": "Loya",
+  "category": "streamer",
+  "media": "media/edits/S328.mp4",
+  "media_x": "media/edits/S328_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-30_S328.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-30_S328_x.mp4",
+  "hook": "This GTA 6 NPC somehow survived being run over",
+  "captions": {
+    "x": "Loya discovered an invincible NPC in GTA 6 that refuses to die after getting run over. 🚗\n\n🎥 Loya on Twitch",
+    "tiktok": "Loya discovered an invincible NPC in GTA 6 that refuses to die after getting run over. 🚗 🎥 Loya on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Loya discovered an invincible NPC in GTA 6 that refuses to die after getting run over. 🚗 🎥 Loya on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Loya discovered an invincible NPC in GTA 6 that refuses to die after getting run over. 🚗\n\n🎥 Loya on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Invincible NPC glitch in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Loya repeatedly runs over an NPC with a pickup truck in GTA 6, but the NPC keeps getting back up unharmed, leading Loya to realize the NPC is invincible.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 25.8,
+        "end": 27.8,
+        "text": "She's still alive!"
+      },
+      {
+        "start": 28,
+        "end": 29.5,
+        "text": "Don't do that!"
+      },
+      {
+        "start": 36.5,
+        "end": 38,
+        "text": "I can't kill her!"
+      },
+      {
+        "start": 38.1,
+        "end": 40,
+        "text": "She's got god mode!"
+      }
+    ],
+    "file": "media/raw/tw_BoringGleamingWaffleSuperVinlin-gnout4HcQoWxXUkl.mp4",
+    "start": 22.7,
+    "end": 41.8,
+    "credit": "twitch.tv/loya",
+    "caption": "NPC has god mode",
+    "url": "https://www.twitch.tv/loya/clip/BoringGleamingWaffleSuperVinlin-gnout4HcQoWxXUkl",
+    "twitch": "loya",
+    "views": 350,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.312,
+        "w": 0.188,
+        "x": 0.805,
+        "y": 0.228
+      }
+    }
+  },
+  "notes": "quality 7/10. Loya repeatedly runs over an NPC with a pickup truck in GTA 6, but the NPC keeps getting back up unharmed, leading Loya to realize the NPC is invincible. Source: https://www.twitch.tv/loya/clip/BoringGleamingWaffleSuperVinlin-gnout4HcQoWxXUkl (350 views). Change the on-screen hook with: hook S328: NEW TEXT"
+}

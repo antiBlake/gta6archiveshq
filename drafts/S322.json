@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-30T09:00:00+01:00",
   "credit": "Marzzzzy",
@@ -78,5 +78,24 @@
       }
     }
   },
-  "notes": "quality 8/10. Marzzzzy gets jumpscared by a raccoon while riding a motorcycle at night in GTA 6. Source: https://www.twitch.tv/marzzzzy/clip/PiliableLittleCurryVoteYea-aGFuMhoDOx3-oXne (338 views). Change the on-screen hook with: hook S322: NEW TEXT"
+  "notes": "quality 8/10. Marzzzzy gets jumpscared by a raccoon while riding a motorcycle at night in GTA 6. Source: https://www.twitch.tv/marzzzzy/clip/PiliableLittleCurryVoteYea-aGFuMhoDOx3-oXne (338 views). Change the on-screen hook with: hook S322: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b345bb4131484acae43a3cc",
+      "status": "scheduled",
+      "dueAt": "2026-12-30T08:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b345bb557756705bf878fc7",
+      "status": "scheduled",
+      "dueAt": "2026-12-30T08:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-30T08:00:00+01:00",
   "credit": "Kruzadar",
@@ -78,5 +78,24 @@
       }
     }
   },
-  "notes": "quality 8/10. Kruzadar launches a motorcycle off a dirt ramp in GTA 6, crashes hard into the street, and triggers an immediate character switch. Source: https://www.twitch.tv/kruzadar/clip/GracefulHelplessSquidMau5-zuzMhfDQy61I4J7S (349 views). Change the on-screen hook with: hook S321: NEW TEXT"
+  "notes": "quality 8/10. Kruzadar launches a motorcycle off a dirt ramp in GTA 6, crashes hard into the street, and triggers an immediate character switch. Source: https://www.twitch.tv/kruzadar/clip/GracefulHelplessSquidMau5-zuzMhfDQy61I4J7S (349 views). Change the on-screen hook with: hook S321: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b345bb283506ddadd056fce",
+      "status": "scheduled",
+      "dueAt": "2026-12-30T07:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b345bb32a68e87cc69e0632",
+      "status": "scheduled",
+      "dueAt": "2026-12-30T07:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

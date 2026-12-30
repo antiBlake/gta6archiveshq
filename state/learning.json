@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-29T02:52:47.253Z",
-  "posts": 329,
+  "updated": "2026-12-30T01:16:48.639Z",
+  "posts": 340,
   "platforms": {
     "tiktok": {
-      "median_engagement": 134,
-      "posts": 93
+      "median_engagement": 173,
+      "posts": 97
     },
     "instagram": {
       "median_engagement": 1,
-      "posts": 193
+      "posts": 200
     },
     "youtube": {
       "median_engagement": 12,
@@ -26,11 +26,11 @@
     },
     "Vinesauce": {
       "n": 15,
-      "score": 4.3
+      "score": 3.37
     },
     "Saiiren": {
       "n": 2,
-      "score": 1.87
+      "score": 1.58
     },
     "Joe_Bartolozzi": {
       "n": 6,
@@ -38,7 +38,7 @@
     },
     "ohnePixel": {
       "n": 8,
-      "score": 5.49
+      "score": 4.31
     },
     "carmen": {
       "n": 4,
@@ -54,19 +54,19 @@
     },
     "Aryssa614": {
       "n": 8,
-      "score": 4.35
+      "score": 3.43
     },
     "MissMikkaa": {
       "n": 6,
       "score": 1.72
     },
     "DarkViperAU": {
-      "n": 6,
-      "score": 7.58
+      "n": 8,
+      "score": 6.4
     },
     "Dahlia": {
       "n": 10,
-      "score": 6.02
+      "score": 4.72
     },
     "CohhCarnage": {
       "n": 8,
@@ -134,23 +134,23 @@
     },
     "IShowSpeed": {
       "n": 2,
-      "score": 1.1
+      "score": 0.98
     },
     "kattpaccino": {
       "n": 1,
       "score": 0.75
     },
     "muvaellaivy": {
-      "n": 2,
-      "score": 0.6
+      "n": 4,
+      "score": 4.12
     },
     "Jerma985": {
       "n": 4,
-      "score": 2.29
+      "score": 1.87
     },
     "Peter": {
       "n": 4,
-      "score": 2.98
+      "score": 2.41
     },
     "BobbyPoffGaming": {
       "n": 2,
@@ -186,7 +186,7 @@
     },
     "chiblee": {
       "n": 2,
-      "score": 0.7
+      "score": 0.68
     },
     "Chloe__IRL": {
       "n": 1,
@@ -206,7 +206,7 @@
     },
     "parkenharbor": {
       "n": 6,
-      "score": 3.32
+      "score": 2.65
     },
     "andersonjph": {
       "n": 1,
@@ -224,9 +224,29 @@
       "n": 1,
       "score": 39.25
     },
+    "TeaWithMandy": {
+      "n": 2,
+      "score": 2.86
+    },
     "Jynxzi": {
       "n": 2,
       "score": 55.8
+    },
+    "LuckyChamu": {
+      "n": 2,
+      "score": 56.6
+    },
+    "Berticuss": {
+      "n": 1,
+      "score": 0.75
+    },
+    "dorozea": {
+      "n": 1,
+      "score": 0.75
+    },
+    "xAlisa": {
+      "n": 1,
+      "score": 32.75
     },
     "Kai Cenat": {
       "n": 3,
@@ -270,7 +290,7 @@
     },
     "SypherPK": {
       "n": 3,
-      "score": 3.26
+      "score": 2.64
     },
     "Syndicate": {
       "n": 2,
@@ -328,15 +348,15 @@
     },
     "compilation": {
       "n": 2,
-      "score": 0.61
+      "score": 0.6
     },
     "streamer": {
-      "n": 260,
-      "score": 0.03
+      "n": 271,
+      "score": 0.08
     },
     "guide": {
       "n": 37,
-      "score": 6.36
+      "score": 4.95
     },
     "viral": {
       "n": 11,
@@ -346,15 +366,15 @@
   "hookStyle": {
     "all-caps": {
       "n": 33,
-      "score": 0.17
+      "score": 0.15
     },
     "statement": {
-      "n": 255,
-      "score": 0.03
+      "n": 264,
+      "score": 0.02
     },
     "setup-payoff": {
-      "n": 17,
-      "score": 4.96
+      "n": 19,
+      "score": 4.91
     },
     "tip": {
       "n": 24,
@@ -363,20 +383,20 @@
   },
   "length": {
     "≤20s": {
-      "n": 160,
-      "score": 0.18
+      "n": 165,
+      "score": 0.43
     },
     "21-35s": {
-      "n": 112,
-      "score": 1.31
+      "n": 117,
+      "score": 1.08
     },
     ">50s": {
       "n": 26,
       "score": 0.11
     },
     "36-50s": {
-      "n": 23,
-      "score": 0.12
+      "n": 24,
+      "score": 0.11
     }
   },
   "hour": {
@@ -390,22 +410,22 @@
     },
     "3": {
       "n": 3,
-      "score": 3.66
+      "score": 2.95
     },
     "8": {
-      "n": 28,
-      "score": 1
+      "n": 30,
+      "score": 1.08
     },
     "9": {
-      "n": 31,
-      "score": 4.07
+      "n": 33,
+      "score": 3.18
     },
     "10": {
-      "n": 23,
-      "score": 0.35
+      "n": 25,
+      "score": 0.48
     },
     "11": {
-      "n": 25,
+      "n": 27,
       "score": 0.11
     },
     "12": {
@@ -429,8 +449,8 @@
       "score": 0.18
     },
     "17": {
-      "n": 27,
-      "score": 1
+      "n": 29,
+      "score": 0.24
     },
     "18": {
       "n": 16,
@@ -449,12 +469,12 @@
       "score": 20.56
     },
     "22": {
-      "n": 16,
-      "score": 4.88
+      "n": 17,
+      "score": 3.84
     },
     "23": {
       "n": 16,
-      "score": 1
+      "score": 0.97
     }
   },
   "best_hooks": [
@@ -473,8 +493,8 @@
     {
       "hook": "GTA 6 horses have the exact same physics as RDR2",
       "platform": "youtube",
-      "views": 6456,
-      "score": 859.7
+      "views": 6472,
+      "score": 861
     },
     {
       "hook": "You can actually take your dog on a jet ski in GTA 6",

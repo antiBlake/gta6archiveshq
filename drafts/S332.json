@@ -1,0 +1,116 @@
+{
+  "id": "S332",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-31T12:00:00+01:00",
+  "credit": "Bebahan",
+  "category": "streamer",
+  "media": "media/edits/S332.mp4",
+  "media_x": "media/edits/S332_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-31_S332.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-31_S332_x.mp4",
+  "hook": "The kids in GTA 6 are built completely different",
+  "captions": {
+    "x": "Bebahan could not believe what the kid did right after this headshot. 😅\n\n🎥 Bebahan on Twitch",
+    "tiktok": "Bebahan could not believe what the kid did right after this headshot. 😅 🎥 Bebahan on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Bebahan could not believe what the kid did right after this headshot. 😅 🎥 Bebahan on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Bebahan could not believe what the kid did right after this headshot. 😅\n\n🎥 Bebahan on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Kid Takes Photo of Body in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Bebahan watches a cutscene where a father executes a man on the highway and his young son immediately takes a photo of the corpse.",
+    "model": "gemini-3.5-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 18,
+        "end": 19.5,
+        "text": "Don't kill me!"
+      },
+      {
+        "start": 19.6,
+        "end": 22,
+        "text": "I'm begging you... please!"
+      },
+      {
+        "start": 23,
+        "end": 24.5,
+        "text": "Ah!"
+      },
+      {
+        "start": 25.5,
+        "end": 27,
+        "text": "Headshot."
+      },
+      {
+        "start": 27,
+        "end": 28.5,
+        "text": "Jesus, man."
+      },
+      {
+        "start": 28.5,
+        "end": 31,
+        "text": "What, bro? He kidnapped my son."
+      },
+      {
+        "start": 31,
+        "end": 32.5,
+        "text": "I can't have him talking sh*t."
+      },
+      {
+        "start": 32.5,
+        "end": 34,
+        "text": "Sick! I got it."
+      },
+      {
+        "start": 34.5,
+        "end": 36.5,
+        "text": "No way, let me see."
+      },
+      {
+        "start": 37.5,
+        "end": 39.5,
+        "text": "Can you believe this f***ing guy?"
+      },
+      {
+        "start": 40,
+        "end": 41.5,
+        "text": "Yeah, it's kinda nuts."
+      },
+      {
+        "start": 42,
+        "end": 44,
+        "text": "Whoa, good pan, buddy!"
+      },
+      {
+        "start": 44.5,
+        "end": 46,
+        "text": "You're a natural."
+      }
+    ],
+    "file": "media/raw/tw_OddRacyAlmondUnSane-ZHRY7ri8RCkNme9q.mp4",
+    "start": 17.7,
+    "end": 46.8,
+    "credit": "twitch.tv/bebahan",
+    "caption": "The kid really took a photo",
+    "url": "https://www.twitch.tv/bebahan/clip/OddRacyAlmondUnSane-ZHRY7ri8RCkNme9q",
+    "twitch": "bebahan",
+    "views": 308,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. Bebahan watches a cutscene where a father executes a man on the highway and his young son immediately takes a photo of the corpse. Source: https://www.twitch.tv/bebahan/clip/OddRacyAlmondUnSane-ZHRY7ri8RCkNme9q (308 views). Change the on-screen hook with: hook S332: NEW TEXT"
+}

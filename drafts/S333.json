@@ -1,0 +1,82 @@
+{
+  "id": "S333",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2026-12-31T15:00:00+01:00",
+  "credit": "kyootbot",
+  "category": "streamer",
+  "media": "media/edits/S333.mp4",
+  "media_x": "media/edits/S333_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-31_S333.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2026-12/2026-12-31_S333_x.mp4",
+  "hook": "Trying to punch an alligator in GTA 6",
+  "captions": {
+    "x": "kyootbot learned the hard way not to mess with alligators in GTA 6 🐊\n\n🎥 kyootbot on Twitch",
+    "tiktok": "kyootbot learned the hard way not to mess with alligators in GTA 6 🐊 🎥 kyootbot on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "kyootbot learned the hard way not to mess with alligators in GTA 6 🐊 🎥 kyootbot on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "kyootbot learned the hard way not to mess with alligators in GTA 6 🐊\n\n🎥 kyootbot on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 Punching an Alligator Gone Wrong",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "kyootbot tries to punch an alligator by the shore and gets mauled immediately.",
+    "model": "gemini-3.8-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "Can I have it?"
+      },
+      {
+        "start": 3.8,
+        "end": 5.2,
+        "text": "I'll kill you."
+      },
+      {
+        "start": 6.8,
+        "end": 8.5,
+        "text": "Wait, I can't punch it?"
+      },
+      {
+        "start": 9.8,
+        "end": 13.5,
+        "text": "Ow! Ow, ow, ow, ow, ow!"
+      },
+      {
+        "start": 14.8,
+        "end": 16,
+        "text": "It's gonna kill me."
+      }
+    ],
+    "file": "media/raw/tw_CallousEagerChinchillaPMSTwin-eYncB6nzOcOH41RE.mp4",
+    "start": 0,
+    "end": 16,
+    "credit": "twitch.tv/kyootbot",
+    "caption": "Never punch an alligator",
+    "url": "https://www.twitch.tv/kyootbot/clip/CallousEagerChinchillaPMSTwin-eYncB6nzOcOH41RE",
+    "twitch": "kyootbot",
+    "views": 341,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.41,
+        "w": 0.19,
+        "x": 0.8,
+        "y": 0.34
+      }
+    }
+  },
+  "notes": "quality 8/10. kyootbot tries to punch an alligator by the shore and gets mauled immediately. Source: https://www.twitch.tv/kyootbot/clip/CallousEagerChinchillaPMSTwin-eYncB6nzOcOH41RE (341 views). Change the on-screen hook with: hook S333: NEW TEXT"
+}

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-31T12:00:00+01:00",
   "credit": "Bebahan",
@@ -112,5 +112,24 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. Bebahan watches a cutscene where a father executes a man on the highway and his young son immediately takes a photo of the corpse. Source: https://www.twitch.tv/bebahan/clip/OddRacyAlmondUnSane-ZHRY7ri8RCkNme9q (308 views). Change the on-screen hook with: hook S332: NEW TEXT"
+  "notes": "quality 8/10. Bebahan watches a cutscene where a father executes a man on the highway and his young son immediately takes a photo of the corpse. Source: https://www.twitch.tv/bebahan/clip/OddRacyAlmondUnSane-ZHRY7ri8RCkNme9q (308 views). Change the on-screen hook with: hook S332: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b36244e2d966fc1e31b4cfc",
+      "status": "scheduled",
+      "dueAt": "2026-12-31T11:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b36244e897ea29066fcef18",
+      "status": "scheduled",
+      "dueAt": "2026-12-31T11:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

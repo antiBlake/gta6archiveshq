@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-31T11:00:00+01:00",
   "credit": "RealKatieB",
@@ -98,5 +98,24 @@
       }
     }
   },
-  "notes": "quality 8/10. RealKatieB claims running from cops on foot is easier than driving in GTA 6 right before a cop tackles her to the ground and arrests her. Source: https://www.twitch.tv/realkatieb/clip/PoliteCrepuscularShieldPicoMause-NQZZg8peJs8SqJ9H (509 views). Change the on-screen hook with: hook S331: NEW TEXT"
+  "notes": "quality 8/10. RealKatieB claims running from cops on foot is easier than driving in GTA 6 right before a cop tackles her to the ground and arrests her. Source: https://www.twitch.tv/realkatieb/clip/PoliteCrepuscularShieldPicoMause-NQZZg8peJs8SqJ9H (509 views). Change the on-screen hook with: hook S331: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b36244d1ce30ac4b764ca8b",
+      "status": "scheduled",
+      "dueAt": "2026-12-31T10:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b36244d066df54c82fd6388",
+      "status": "scheduled",
+      "dueAt": "2026-12-31T10:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2026-12-31T15:00:00+01:00",
   "credit": "kyootbot",
@@ -78,5 +78,24 @@
       }
     }
   },
-  "notes": "quality 8/10. kyootbot tries to punch an alligator by the shore and gets mauled immediately. Source: https://www.twitch.tv/kyootbot/clip/CallousEagerChinchillaPMSTwin-eYncB6nzOcOH41RE (341 views). Change the on-screen hook with: hook S333: NEW TEXT"
+  "notes": "quality 8/10. kyootbot tries to punch an alligator by the shore and gets mauled immediately. Source: https://www.twitch.tv/kyootbot/clip/CallousEagerChinchillaPMSTwin-eYncB6nzOcOH41RE (341 views). Change the on-screen hook with: hook S333: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b365a365871fb99d5e035d6",
+      "status": "scheduled",
+      "dueAt": "2026-12-31T14:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b365a36bb0f54f22de25093",
+      "status": "scheduled",
+      "dueAt": "2026-12-31T14:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

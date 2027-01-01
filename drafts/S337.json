@@ -1,0 +1,49 @@
+{
+  "id": "S337",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2027-01-02T09:00:00+01:00",
+  "credit": "NolzWanted",
+  "category": "streamer",
+  "media": "media/edits/S337.mp4",
+  "media_x": "media/edits/S337_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-01_S337.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-01_S337_x.mp4",
+  "hook": "Trying to ride a wheelchair down the giant ramp in GTA 6",
+  "captions": {
+    "x": "NolzWanted trusted the wheelchair physics in GTA 6 a little too much 💀\n\n🎥 NolzWanted on Twitch",
+    "tiktok": "NolzWanted trusted the wheelchair physics in GTA 6 a little too much 💀 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "NolzWanted trusted the wheelchair physics in GTA 6 a little too much 💀 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "NolzWanted trusted the wheelchair physics in GTA 6 a little too much 💀\n\n🎥 NolzWanted on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Wheelchair Stunt Fail in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "NolzWanted attempts to ride a wheelchair down a sky ramp in GTA 6, but falls off the edge to his death.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "file": "media/raw/tw_ThoughtfulTsundereCockroachBudBlast-muMaSefWt8BjyI04.mp4",
+    "start": 11.7,
+    "end": 30,
+    "credit": "twitch.tv/nolzwanted",
+    "caption": "Riding a wheelchair off a ramp",
+    "url": "https://www.twitch.tv/nolzwanted/clip/ThoughtfulTsundereCockroachBudBlast-muMaSefWt8BjyI04",
+    "twitch": "nolzwanted",
+    "views": 397,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. NolzWanted attempts to ride a wheelchair down a sky ramp in GTA 6, but falls off the edge to his death. Source: https://www.twitch.tv/nolzwanted/clip/ThoughtfulTsundereCockroachBudBlast-muMaSefWt8BjyI04 (397 views). Change the on-screen hook with: hook S337: NEW TEXT"
+}

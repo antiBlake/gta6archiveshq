@@ -15,123 +15,107 @@
   "media_x": "media/edits/S334_x.mp4",
   "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-01_S334.mp4",
   "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-01_S334_x.mp4",
-  "hook": "You won't believe where this GTA 6 stunt ends",
+  "hook": "Attempting a backflip out of a kayak in GTA 6",
   "captions": {
-    "x": "NolzWanted just pulled off the most satisfying pool landing in GTA 6 🤯\n\n🎥 NolzWanted on Twitch",
-    "tiktok": "NolzWanted just pulled off the most satisfying pool landing in GTA 6 🤯 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
-    "youtube": "NolzWanted just pulled off the most satisfying pool landing in GTA 6 🤯 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
-    "instagram": "NolzWanted just pulled off the most satisfying pool landing in GTA 6 🤯\n\n🎥 NolzWanted on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+    "x": "NolzWanted tried to pull off a kayak backflip high above the city with unexpected results. 🛶\n\n🎥 NolzWanted on Twitch",
+    "tiktok": "NolzWanted tried to pull off a kayak backflip high above the city with unexpected results. 🛶 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "NolzWanted tried to pull off a kayak backflip high above the city with unexpected results. 🛶 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "NolzWanted tried to pull off a kayak backflip high above the city with unexpected results. 🛶\n\n🎥 NolzWanted on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
   },
-  "youtube_title": "GTA 6 quad bike pool landing stunt",
+  "youtube_title": "GTA 6 Kayak Stunt Backflip Fail",
   "judge": {
     "complete": true,
-    "quality": 9,
+    "quality": 7,
     "confidence": 0.9,
     "reasons": [],
-    "what": "NolzWanted drives a quad bike off a massive sky ramp and lands a series of backflips directly into a backyard swimming pool.",
-    "model": "gemini-3-flash-preview",
-    "layout": "stack"
+    "what": "A streamer attempts a backflip out of a kayak after jumping off a high structure in GTA 6, resulting in a fatal crash.",
+    "model": "gemini-3.5-flash",
+    "layout": "full"
   },
   "source": {
     "subs": [
       {
         "start": 0,
-        "end": 1.5,
-        "text": "This thing might be crazy"
+        "end": 1.7,
+        "text": "here"
       },
       {
-        "start": 1.5,
-        "end": 3,
-        "text": "Here we go"
+        "start": 1.7,
+        "end": 3.2,
+        "text": "Oh, we good."
       },
       {
-        "start": 3.5,
-        "end": 5,
-        "text": "Take my time"
+        "start": 4.1,
+        "end": 5.9,
+        "text": "We sliding."
       },
       {
-        "start": 5.5,
-        "end": 7.5,
-        "text": "Actually I don't need to"
+        "start": 6.9,
+        "end": 8.6,
+        "text": "Oh, we stuck."
       },
       {
-        "start": 7.5,
-        "end": 10,
-        "text": "These bumps ain't gonna get me"
+        "start": 9.5,
+        "end": 11.2,
+        "text": "Okay, here we go off here."
       },
       {
-        "start": 10.5,
-        "end": 12,
-        "text": "Oh it's pretty smooth"
+        "start": 11.2,
+        "end": 12.9,
+        "text": "Let's go! Here we go!"
       },
       {
-        "start": 12,
-        "end": 13.5,
-        "text": "Pretty smooth"
+        "start": 13,
+        "end": 14.1,
+        "text": "OML!"
       },
       {
-        "start": 13.5,
+        "start": 14.1,
         "end": 15,
-        "text": "And the ramp's spawning in"
+        "text": "Backflip!"
       },
       {
         "start": 15,
-        "end": 16.5,
-        "text": "Oh my gosh backflip"
+        "end": 16.4,
+        "text": "First person back- Oh, damn!"
       },
       {
-        "start": 16.5,
-        "end": 18.5,
-        "text": "One backflip, two, three, four"
+        "start": 16.4,
+        "end": 18.1,
+        "text": "Oh damn, that didn't work!"
       },
       {
-        "start": 18.5,
-        "end": 20.5,
-        "text": "I don't know how many more"
+        "start": 18.1,
+        "end": 19.4,
+        "text": "Oh crap!"
       },
       {
-        "start": 20.5,
-        "end": 22,
-        "text": "Oh my gosh"
-      },
-      {
-        "start": 22,
-        "end": 23.5,
-        "text": "Are we gonna land good?"
-      },
-      {
-        "start": 23.5,
-        "end": 25,
-        "text": "Right in the pool!"
-      },
-      {
-        "start": 25,
-        "end": 26.5,
+        "start": 19.4,
+        "end": 20.7,
         "text": "Oh my gosh!"
       },
       {
-        "start": 26.5,
-        "end": 28,
-        "text": "I'm a freaking professional!"
+        "start": 20.7,
+        "end": 21.5,
+        "text": "Oh!"
+      },
+      {
+        "start": 24.4,
+        "end": 27,
+        "text": "Yeah, I think backflip wasn't a good idea."
       }
     ],
-    "file": "media/raw/tw_GeniusFunFiddleheadsAliens-f6yJrFQ6Giv3B_sT.mp4",
+    "file": "media/raw/tw_SlipperyHonestBadgerEagleEye--RDx-CKDQ5n3YabD.mp4",
     "start": 0,
-    "end": 28,
+    "end": 28.8,
     "credit": "twitch.tv/nolzwanted",
-    "caption": "Insane pool landing",
-    "url": "https://www.twitch.tv/nolzwanted/clip/GeniusFunFiddleheadsAliens-f6yJrFQ6Giv3B_sT",
+    "caption": "Kayak backflip in GTA 6",
+    "url": "https://www.twitch.tv/nolzwanted/clip/SlipperyHonestBadgerEagleEye--RDx-CKDQ5n3YabD",
     "twitch": "nolzwanted",
-    "views": 415,
+    "views": 305,
     "layout": {
-      "layout": "stack",
-      "cam": {
-        "h": 0.245,
-        "w": 0.188,
-        "x": 0.016,
-        "y": 0.352
-      }
+      "layout": "full"
     }
   },
-  "notes": "quality 9/10. NolzWanted drives a quad bike off a massive sky ramp and lands a series of backflips directly into a backyard swimming pool. Source: https://www.twitch.tv/nolzwanted/clip/GeniusFunFiddleheadsAliens-f6yJrFQ6Giv3B_sT (415 views). Change the on-screen hook with: hook S334: NEW TEXT"
+  "notes": "quality 7/10. A streamer attempts a backflip out of a kayak after jumping off a high structure in GTA 6, resulting in a fatal crash. Source: https://www.twitch.tv/nolzwanted/clip/SlipperyHonestBadgerEagleEye--RDx-CKDQ5n3YabD (305 views). Change the on-screen hook with: hook S334: NEW TEXT"
 }

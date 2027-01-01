@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2027-01-01T10:00:00+01:00",
   "credit": "NolzWanted",
@@ -117,5 +117,24 @@
       "layout": "full"
     }
   },
-  "notes": "quality 7/10. A streamer attempts a backflip out of a kayak after jumping off a high structure in GTA 6, resulting in a fatal crash. Source: https://www.twitch.tv/nolzwanted/clip/SlipperyHonestBadgerEagleEye--RDx-CKDQ5n3YabD (305 views). Change the on-screen hook with: hook S334: NEW TEXT"
+  "notes": "quality 7/10. A streamer attempts a backflip out of a kayak after jumping off a high structure in GTA 6, resulting in a fatal crash. Source: https://www.twitch.tv/nolzwanted/clip/SlipperyHonestBadgerEagleEye--RDx-CKDQ5n3YabD (305 views). Change the on-screen hook with: hook S334: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b3759d157624d7ef79e418f",
+      "status": "scheduled",
+      "dueAt": "2027-01-01T09:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b3759d25871fb99d54b5085",
+      "status": "scheduled",
+      "dueAt": "2027-01-01T09:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

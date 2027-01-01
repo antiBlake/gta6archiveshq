@@ -6,9 +6,9 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
-  "slot": "2027-01-01T11:00:00+01:00",
+  "slot": "2027-01-01T11:00:00+00:00",
   "credit": "NolzWanted",
   "category": "streamer",
   "media": "media/edits/S335.mp4",
@@ -77,5 +77,24 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. NolzWanted slides a kayak off a high sky track in GTA 6, jumps out to attempt a backflip, and falls to his death. Source: https://www.twitch.tv/nolzwanted/clip/SlipperyHonestBadgerEagleEye--RDx-CKDQ5n3YabD (303 views). Change the on-screen hook with: hook S335: NEW TEXT"
+  "notes": "quality 8/10. NolzWanted slides a kayak off a high sky track in GTA 6, jumps out to attempt a backflip, and falls to his death. Source: https://www.twitch.tv/nolzwanted/clip/SlipperyHonestBadgerEagleEye--RDx-CKDQ5n3YabD (303 views). Change the on-screen hook with: hook S335: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b3759d04ded4d9c91d305d5",
+      "status": "scheduled",
+      "dueAt": "2027-01-01T11:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b3759d0392b2fb2d3928ea2",
+      "status": "scheduled",
+      "dueAt": "2027-01-01T11:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

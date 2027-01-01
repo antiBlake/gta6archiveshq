@@ -1,0 +1,81 @@
+{
+  "id": "S338",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2027-01-02T10:00:00+01:00",
+  "credit": "NolzWanted",
+  "category": "streamer",
+  "media": "media/edits/S338.mp4",
+  "media_x": "media/edits/S338_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-01_S338.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-01_S338_x.mp4",
+  "hook": "NolzWanted claimed his GTA 6 flying was totally professional",
+  "captions": {
+    "x": "NolzWanted tried to defend his flying skills in GTA 6 seconds before total disaster 🚁\n\n🎥 NolzWanted on Twitch",
+    "tiktok": "NolzWanted tried to defend his flying skills in GTA 6 seconds before total disaster 🚁 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "NolzWanted tried to defend his flying skills in GTA 6 seconds before total disaster 🚁 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "NolzWanted tried to defend his flying skills in GTA 6 seconds before total disaster 🚁\n\n🎥 NolzWanted on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "NolzWanted gyrocopter crash in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Streamer NolzWanted questions why the game dispatch calls his gyrocopter flying dangerous, only to immediately crash into an airport archway and blow up.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 5.86,
+        "end": 7.37,
+        "text": "Well I ain't no trespasser"
+      },
+      {
+        "start": 7.37,
+        "end": 9.47,
+        "text": "What are they talking about?"
+      },
+      {
+        "start": 9.47,
+        "end": 11.23,
+        "text": "I ain't trespassing my life."
+      },
+      {
+        "start": 13,
+        "end": 16.03,
+        "text": "Unidentified aircraft flying dangerously..."
+      },
+      {
+        "start": 16.03,
+        "end": 18,
+        "text": "Dangerously? Bro, what's dangerous about this?"
+      },
+      {
+        "start": 18,
+        "end": 19.8,
+        "text": "Come on, I mean professionally..."
+      }
+    ],
+    "file": "media/raw/tw_OddTriumphantTrayTheTarFu-4Oj9C3IaY10gE1k7.mp4",
+    "start": 4.7,
+    "end": 25.8,
+    "credit": "twitch.tv/nolzwanted",
+    "caption": "He spoke way too soon",
+    "url": "https://www.twitch.tv/nolzwanted/clip/OddTriumphantTrayTheTarFu-4Oj9C3IaY10gE1k7",
+    "twitch": "nolzwanted",
+    "views": 361,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. Streamer NolzWanted questions why the game dispatch calls his gyrocopter flying dangerous, only to immediately crash into an airport archway and blow up. Source: https://www.twitch.tv/nolzwanted/clip/OddTriumphantTrayTheTarFu-4Oj9C3IaY10gE1k7 (361 views). Change the on-screen hook with: hook S338: NEW TEXT"
+}

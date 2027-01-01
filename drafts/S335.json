@@ -1,0 +1,81 @@
+{
+  "id": "S335",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2027-01-01T11:00:00+01:00",
+  "credit": "NolzWanted",
+  "category": "streamer",
+  "media": "media/edits/S335.mp4",
+  "media_x": "media/edits/S335_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-01_S335.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-01_S335_x.mp4",
+  "hook": "Trying a backflip out of a kayak in GTA 6",
+  "captions": {
+    "x": "NolzWanted tried to land a backflip after ejecting from a kayak in GTA 6. 🛶\n\n🎥 NolzWanted on Twitch",
+    "tiktok": "NolzWanted tried to land a backflip after ejecting from a kayak in GTA 6. 🛶 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "NolzWanted tried to land a backflip after ejecting from a kayak in GTA 6. 🛶 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "NolzWanted tried to land a backflip after ejecting from a kayak in GTA 6. 🛶\n\n🎥 NolzWanted on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Kayak Backflip Fail in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "NolzWanted slides a kayak off a high sky track in GTA 6, jumps out to attempt a backflip, and falls to his death.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 10,
+        "end": 11.2,
+        "text": "Okay, here we go."
+      },
+      {
+        "start": 11.2,
+        "end": 13,
+        "text": "Let's. go, we out!"
+      },
+      {
+        "start": 13,
+        "end": 15,
+        "text": "Oh man, backflip!"
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "text": "Oh damn, that didn't work."
+      },
+      {
+        "start": 18.1,
+        "end": 20.5,
+        "text": "Oh crap! Oh my gosh!"
+      },
+      {
+        "start": 24.5,
+        "end": 27.2,
+        "text": "Yeah, I think backflip wasn't a good idea."
+      }
+    ],
+    "file": "media/raw/tw_SlipperyHonestBadgerEagleEye--RDx-CKDQ5n3YabD.mp4",
+    "start": 9.2,
+    "end": 28.3,
+    "credit": "twitch.tv/nolzwanted",
+    "caption": "Kayak backflip attempt",
+    "url": "https://www.twitch.tv/nolzwanted/clip/SlipperyHonestBadgerEagleEye--RDx-CKDQ5n3YabD",
+    "twitch": "nolzwanted",
+    "views": 303,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. NolzWanted slides a kayak off a high sky track in GTA 6, jumps out to attempt a backflip, and falls to his death. Source: https://www.twitch.tv/nolzwanted/clip/SlipperyHonestBadgerEagleEye--RDx-CKDQ5n3YabD (303 views). Change the on-screen hook with: hook S335: NEW TEXT"
+}

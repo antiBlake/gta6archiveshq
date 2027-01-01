@@ -1,0 +1,137 @@
+{
+  "id": "S334",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2027-01-01T10:00:00+01:00",
+  "credit": "NolzWanted",
+  "category": "streamer",
+  "media": "media/edits/S334.mp4",
+  "media_x": "media/edits/S334_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-01_S334.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-01_S334_x.mp4",
+  "hook": "You won't believe where this GTA 6 stunt ends",
+  "captions": {
+    "x": "NolzWanted just pulled off the most satisfying pool landing in GTA 6 🤯\n\n🎥 NolzWanted on Twitch",
+    "tiktok": "NolzWanted just pulled off the most satisfying pool landing in GTA 6 🤯 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "NolzWanted just pulled off the most satisfying pool landing in GTA 6 🤯 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "NolzWanted just pulled off the most satisfying pool landing in GTA 6 🤯\n\n🎥 NolzWanted on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 quad bike pool landing stunt",
+  "judge": {
+    "complete": true,
+    "quality": 9,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "NolzWanted drives a quad bike off a massive sky ramp and lands a series of backflips directly into a backyard swimming pool.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "This thing might be crazy"
+      },
+      {
+        "start": 1.5,
+        "end": 3,
+        "text": "Here we go"
+      },
+      {
+        "start": 3.5,
+        "end": 5,
+        "text": "Take my time"
+      },
+      {
+        "start": 5.5,
+        "end": 7.5,
+        "text": "Actually I don't need to"
+      },
+      {
+        "start": 7.5,
+        "end": 10,
+        "text": "These bumps ain't gonna get me"
+      },
+      {
+        "start": 10.5,
+        "end": 12,
+        "text": "Oh it's pretty smooth"
+      },
+      {
+        "start": 12,
+        "end": 13.5,
+        "text": "Pretty smooth"
+      },
+      {
+        "start": 13.5,
+        "end": 15,
+        "text": "And the ramp's spawning in"
+      },
+      {
+        "start": 15,
+        "end": 16.5,
+        "text": "Oh my gosh backflip"
+      },
+      {
+        "start": 16.5,
+        "end": 18.5,
+        "text": "One backflip, two, three, four"
+      },
+      {
+        "start": 18.5,
+        "end": 20.5,
+        "text": "I don't know how many more"
+      },
+      {
+        "start": 20.5,
+        "end": 22,
+        "text": "Oh my gosh"
+      },
+      {
+        "start": 22,
+        "end": 23.5,
+        "text": "Are we gonna land good?"
+      },
+      {
+        "start": 23.5,
+        "end": 25,
+        "text": "Right in the pool!"
+      },
+      {
+        "start": 25,
+        "end": 26.5,
+        "text": "Oh my gosh!"
+      },
+      {
+        "start": 26.5,
+        "end": 28,
+        "text": "I'm a freaking professional!"
+      }
+    ],
+    "file": "media/raw/tw_GeniusFunFiddleheadsAliens-f6yJrFQ6Giv3B_sT.mp4",
+    "start": 0,
+    "end": 28,
+    "credit": "twitch.tv/nolzwanted",
+    "caption": "Insane pool landing",
+    "url": "https://www.twitch.tv/nolzwanted/clip/GeniusFunFiddleheadsAliens-f6yJrFQ6Giv3B_sT",
+    "twitch": "nolzwanted",
+    "views": 415,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.245,
+        "w": 0.188,
+        "x": 0.016,
+        "y": 0.352
+      }
+    }
+  },
+  "notes": "quality 9/10. NolzWanted drives a quad bike off a massive sky ramp and lands a series of backflips directly into a backyard swimming pool. Source: https://www.twitch.tv/nolzwanted/clip/GeniusFunFiddleheadsAliens-f6yJrFQ6Giv3B_sT (415 views). Change the on-screen hook with: hook S334: NEW TEXT"
+}

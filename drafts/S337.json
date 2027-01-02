@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2027-01-02T09:00:00+01:00",
   "credit": "NolzWanted",
@@ -45,5 +45,24 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. NolzWanted attempts to ride a wheelchair down a sky ramp in GTA 6, but falls off the edge to his death. Source: https://www.twitch.tv/nolzwanted/clip/ThoughtfulTsundereCockroachBudBlast-muMaSefWt8BjyI04 (397 views). Change the on-screen hook with: hook S337: NEW TEXT"
+  "notes": "quality 8/10. NolzWanted attempts to ride a wheelchair down a sky ramp in GTA 6, but falls off the edge to his death. Source: https://www.twitch.tv/nolzwanted/clip/ThoughtfulTsundereCockroachBudBlast-muMaSefWt8BjyI04 (397 views). Change the on-screen hook with: hook S337: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b3863175871fb99d5c18506",
+      "status": "scheduled",
+      "dueAt": "2027-01-02T08:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b3863174ded4d9c9148df4a",
+      "status": "scheduled",
+      "dueAt": "2027-01-02T08:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

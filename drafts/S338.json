@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2027-01-02T10:00:00+01:00",
   "credit": "NolzWanted",
@@ -77,5 +77,24 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. Streamer NolzWanted questions why the game dispatch calls his gyrocopter flying dangerous, only to immediately crash into an airport archway and blow up. Source: https://www.twitch.tv/nolzwanted/clip/OddTriumphantTrayTheTarFu-4Oj9C3IaY10gE1k7 (361 views). Change the on-screen hook with: hook S338: NEW TEXT"
+  "notes": "quality 8/10. Streamer NolzWanted questions why the game dispatch calls his gyrocopter flying dangerous, only to immediately crash into an airport archway and blow up. Source: https://www.twitch.tv/nolzwanted/clip/OddTriumphantTrayTheTarFu-4Oj9C3IaY10gE1k7 (361 views). Change the on-screen hook with: hook S338: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b38631885d68a419c8bc7ec",
+      "status": "scheduled",
+      "dueAt": "2027-01-02T09:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b3863194ded4d9c9148df4c",
+      "status": "scheduled",
+      "dueAt": "2027-01-02T09:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

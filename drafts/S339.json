@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2027-01-02T11:00:00+01:00",
   "credit": "NolzWanted",
@@ -118,5 +118,24 @@
       }
     }
   },
-  "notes": "quality 8/10. A streamer attempts a massive motorcycle jump on a sky ramp in GTA 6, landing the first part but failing the second. Source: https://www.twitch.tv/nolzwanted/clip/HyperSilkyMagpieJebaited-BDlc9LJw6XXMDW6C (343 views). Change the on-screen hook with: hook S339: NEW TEXT"
+  "notes": "quality 8/10. A streamer attempts a massive motorcycle jump on a sky ramp in GTA 6, landing the first part but failing the second. Source: https://www.twitch.tv/nolzwanted/clip/HyperSilkyMagpieJebaited-BDlc9LJw6XXMDW6C (343 views). Change the on-screen hook with: hook S339: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b3863196f411e80c7d11b99",
+      "status": "scheduled",
+      "dueAt": "2027-01-02T10:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b38631a6f411e80c7d11b9c",
+      "status": "scheduled",
+      "dueAt": "2027-01-02T10:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

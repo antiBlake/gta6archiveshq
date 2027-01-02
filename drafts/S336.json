@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2027-01-02T08:00:00+01:00",
   "credit": "DarkViperAU",
@@ -113,5 +113,24 @@
       }
     }
   },
-  "notes": "quality 8/10. DarkViperAU rages when a random beach NPC catcalling Lucia instantly cancels an important phone call he waited thirty minutes to receive. Source: https://www.twitch.tv/darkviperau/clip/TalentedKindPrariedogOptimizePrime-VxhInhWLC0TrTYhS (392 views). Change the on-screen hook with: hook S336: NEW TEXT"
+  "notes": "quality 8/10. DarkViperAU rages when a random beach NPC catcalling Lucia instantly cancels an important phone call he waited thirty minutes to receive. Source: https://www.twitch.tv/darkviperau/clip/TalentedKindPrariedogOptimizePrime-VxhInhWLC0TrTYhS (392 views). Change the on-screen hook with: hook S336: NEW TEXT",
+  "publish_platforms": [
+    "tiktok",
+    "instagram"
+  ],
+  "buffer": {
+    "tiktok": {
+      "id": "6b386315392b2fb2d309e848",
+      "status": "scheduled",
+      "dueAt": "2027-01-02T07:00:00.000Z",
+      "mode": "at"
+    },
+    "instagram": {
+      "id": "6b38631657624d7ef71696cb",
+      "status": "scheduled",
+      "dueAt": "2027-01-02T07:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

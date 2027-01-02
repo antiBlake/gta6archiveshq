@@ -1,0 +1,66 @@
+{
+  "id": "S342",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2027-01-02T16:00:00+01:00",
+  "credit": "dorozea",
+  "category": "streamer",
+  "media": "media/edits/S342.mp4",
+  "media_x": "media/edits/S342_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-02_S342.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-02_S342_x.mp4",
+  "hook": "Flying low through Vice City never ends well",
+  "captions": {
+    "x": "dorozea attempted to fly through the city with a plane in GTA 6 and immediately regretted it. ✈️\n\n🎥 dorozea on Twitch",
+    "tiktok": "dorozea attempted to fly through the city with a plane in GTA 6 and immediately regretted it. ✈️ 🎥 dorozea on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "dorozea attempted to fly through the city with a plane in GTA 6 and immediately regretted it. ✈️ 🎥 dorozea on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "dorozea attempted to fly through the city with a plane in GTA 6 and immediately regretted it. ✈️\n\n🎥 dorozea on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "Dorozea Plane Crash in GTA 6",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Streamer dorozea attempts to fly a small airplane low between Vice City buildings in GTA 6 before crashing into a rooftop and exploding.",
+    "model": "gemini-3.6-flash",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 7,
+        "end": 9,
+        "text": "Roger, in the air."
+      },
+      {
+        "start": 9.1,
+        "end": 11.5,
+        "text": "Air support is en route."
+      },
+      {
+        "start": 26,
+        "end": 27,
+        "text": "Uh oh."
+      }
+    ],
+    "file": "media/raw/tw_DiligentPiercingFennelFrankerZ-Id9N-ZVQxiwt6Roh.mp4",
+    "start": 4.7,
+    "end": 27.8,
+    "credit": "twitch.tv/dorozea",
+    "caption": "She didn't see the building",
+    "url": "https://www.twitch.tv/dorozea/clip/DiligentPiercingFennelFrankerZ-Id9N-ZVQxiwt6Roh",
+    "twitch": "dorozea",
+    "views": 335,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 7/10. Streamer dorozea attempts to fly a small airplane low between Vice City buildings in GTA 6 before crashing into a rooftop and exploding. Source: https://www.twitch.tv/dorozea/clip/DiligentPiercingFennelFrankerZ-Id9N-ZVQxiwt6Roh (335 views). Change the on-screen hook with: hook S342: NEW TEXT"
+}

@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2027-01-02T13:00:00+01:00",
   "credit": "muvaellaivy",
@@ -87,5 +87,17 @@
       "layout": "full"
     }
   },
-  "notes": "quality 8/10. A streamer crashes her car during a storm in GTA 6 and jokingly tells her chat to find another streamer after the wipeout. Source: https://www.twitch.tv/muvaellaivy/clip/LazyAverageWaterOSsloth-LgkpCAM_713p3TUW (327 views). Change the on-screen hook with: hook S341: NEW TEXT"
+  "notes": "quality 8/10. A streamer crashes her car during a storm in GTA 6 and jokingly tells her chat to find another streamer after the wipeout. Source: https://www.twitch.tv/muvaellaivy/clip/LazyAverageWaterOSsloth-LgkpCAM_713p3TUW (327 views). Change the on-screen hook with: hook S341: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b38a4db5491fab35094adc3",
+      "status": "scheduled",
+      "dueAt": "2027-01-02T12:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

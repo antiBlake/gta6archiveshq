@@ -106,7 +106,8 @@
    "tire deflation",
    "gas tank explosion",
    "exiting moving car"
-  ]
+  ],
+  "bad": true
  },
  "BH_7L22cYJs": {
   "uses": 0,
@@ -192,5 +193,19 @@
   "uses": 0,
   "features": [],
   "bad": true
+ },
+ "DylneAxmBeY": {
+  "uses": 0,
+  "features": [],
+  "bad": true
+ },
+ "QswkrwiEf6Q": {
+  "uses": 0,
+  "features": [],
+  "bad": true
+ },
+ "wtd0Y9Sp9n4": {
+  "uses": 0,
+  "features": []
  }
 }

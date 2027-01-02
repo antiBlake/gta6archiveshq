@@ -1,0 +1,82 @@
+{
+  "id": "S340",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2027-01-02T12:00:00+01:00",
+  "credit": "Meicha",
+  "category": "streamer",
+  "media": "media/edits/S340.mp4",
+  "media_x": "media/edits/S340_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-02_S340.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-02_S340_x.mp4",
+  "hook": "Meicha thought she was a pro driver in GTA 6",
+  "captions": {
+    "x": "Meicha found out the hard way that the Dominator isn't invincible in GTA 6 🚗\n\n🎥 Meicha on Twitch",
+    "tiktok": "Meicha found out the hard way that the Dominator isn't invincible in GTA 6 🚗 🎥 Meicha on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Meicha found out the hard way that the Dominator isn't invincible in GTA 6 🚗 🎥 Meicha on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Meicha found out the hard way that the Dominator isn't invincible in GTA 6 🚗\n\n🎥 Meicha on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 car crash and engine damage physics",
+  "judge": {
+    "complete": true,
+    "quality": 7,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "Meicha weaves through dense highway traffic in a red car before crashing into a van and damaging her engine.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 14,
+        "end": 15.5,
+        "text": "Oh baby, oh baby,"
+      },
+      {
+        "start": 15.5,
+        "end": 17,
+        "text": "oh baby, oh baby,"
+      },
+      {
+        "start": 17,
+        "end": 18.5,
+        "text": "oh baby, oh baby."
+      },
+      {
+        "start": 26.1,
+        "end": 27.2,
+        "text": "Okay."
+      },
+      {
+        "start": 33.3,
+        "end": 34.8,
+        "text": "I don't give a damn!"
+      }
+    ],
+    "file": "media/raw/tw_AbnegateCharmingWrenFreakinStinkin-kX5YMRXM2FOoxWfW.mp4",
+    "start": 13.7,
+    "end": 38.8,
+    "credit": "twitch.tv/meicha",
+    "caption": "GTA 6 traffic is no joke",
+    "url": "https://www.twitch.tv/meicha/clip/AbnegateCharmingWrenFreakinStinkin-kX5YMRXM2FOoxWfW",
+    "twitch": "meicha",
+    "views": 331,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.306,
+        "w": 0.281,
+        "x": 0.706,
+        "y": 0.597
+      }
+    }
+  },
+  "notes": "quality 7/10. Meicha weaves through dense highway traffic in a red car before crashing into a van and damaging her engine. Source: https://www.twitch.tv/meicha/clip/AbnegateCharmingWrenFreakinStinkin-kX5YMRXM2FOoxWfW (331 views). Change the on-screen hook with: hook S340: NEW TEXT"
+}

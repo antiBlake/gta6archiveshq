@@ -1,0 +1,122 @@
+{
+  "id": "S339",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2027-01-02T11:00:00+01:00",
+  "credit": "NolzWanted",
+  "category": "streamer",
+  "media": "media/edits/S339.mp4",
+  "media_x": "media/edits/S339_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-02_S339.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-02_S339_x.mp4",
+  "hook": "NolzWanted tries the most insane sky ramp in GTA 6",
+  "captions": {
+    "x": "NolzWanted almost pulls off the craziest stunt in GTA 6 history 🏍️\n\n🎥 NolzWanted on Twitch",
+    "tiktok": "NolzWanted almost pulls off the craziest stunt in GTA 6 history 🏍️ 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "NolzWanted almost pulls off the craziest stunt in GTA 6 history 🏍️ 🎥 NolzWanted on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "NolzWanted almost pulls off the craziest stunt in GTA 6 history 🏍️\n\n🎥 NolzWanted on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 Lando-Corp sky ramp motorcycle stunt",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.9,
+    "reasons": [],
+    "what": "A streamer attempts a massive motorcycle jump on a sky ramp in GTA 6, landing the first part but failing the second.",
+    "model": "gemini-3-flash-preview",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 13,
+        "end": 15,
+        "text": "I'm probably the first person"
+      },
+      {
+        "start": 15,
+        "end": 17,
+        "text": "to do this in the world."
+      },
+      {
+        "start": 17.5,
+        "end": 19.5,
+        "text": "That was it."
+      },
+      {
+        "start": 19.5,
+        "end": 21.5,
+        "text": "Oh my gosh, here we go."
+      },
+      {
+        "start": 22,
+        "end": 24,
+        "text": "I'm flying."
+      },
+      {
+        "start": 24,
+        "end": 26.5,
+        "text": "Are we gonna make it over?"
+      },
+      {
+        "start": 27,
+        "end": 28.5,
+        "text": "Oh! We did!"
+      },
+      {
+        "start": 28.5,
+        "end": 30.5,
+        "text": "Oh my gosh! I made it."
+      },
+      {
+        "start": 31,
+        "end": 33.5,
+        "text": "Two times, come on, come on."
+      },
+      {
+        "start": 34.5,
+        "end": 37,
+        "text": "Oh... no we didn't."
+      },
+      {
+        "start": 38,
+        "end": 40.5,
+        "text": "Oh, do we land it though?"
+      },
+      {
+        "start": 40.5,
+        "end": 43,
+        "text": "We gonna land it? Oh damn."
+      },
+      {
+        "start": 43,
+        "end": 45,
+        "text": "I don't even care."
+      }
+    ],
+    "file": "media/raw/tw_HyperSilkyMagpieJebaited-BDlc9LJw6XXMDW6C.mp4",
+    "start": 12.7,
+    "end": 45,
+    "credit": "twitch.tv/nolzwanted",
+    "caption": "He almost pulled it off",
+    "url": "https://www.twitch.tv/nolzwanted/clip/HyperSilkyMagpieJebaited-BDlc9LJw6XXMDW6C",
+    "twitch": "nolzwanted",
+    "views": 343,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.3,
+        "w": 0.21,
+        "x": 0,
+        "y": 0.31
+      }
+    }
+  },
+  "notes": "quality 8/10. A streamer attempts a massive motorcycle jump on a sky ramp in GTA 6, landing the first part but failing the second. Source: https://www.twitch.tv/nolzwanted/clip/HyperSilkyMagpieJebaited-BDlc9LJw6XXMDW6C (343 views). Change the on-screen hook with: hook S339: NEW TEXT"
+}

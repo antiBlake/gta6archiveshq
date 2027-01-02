@@ -1,0 +1,91 @@
+{
+  "id": "S341",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2027-01-02T13:00:00+01:00",
+  "credit": "muvaellaivy",
+  "category": "streamer",
+  "media": "media/edits/S341.mp4",
+  "media_x": "media/edits/S341_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-02_S341.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-02_S341_x.mp4",
+  "hook": "She really said find another streamer after this",
+  "captions": {
+    "x": "muvaellaivy might need some driving lessons after that crash 🚗\n\n🎥 muvaellaivy on Twitch",
+    "tiktok": "muvaellaivy might need some driving lessons after that crash 🚗 🎥 muvaellaivy on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "muvaellaivy might need some driving lessons after that crash 🚗 🎥 muvaellaivy on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "muvaellaivy might need some driving lessons after that crash 🚗\n\n🎥 muvaellaivy on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 car crash and funny streamer reaction",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 1,
+    "reasons": [],
+    "what": "A streamer crashes her car during a storm in GTA 6 and jokingly tells her chat to find another streamer after the wipeout.",
+    "model": "gemini-3-flash-preview",
+    "layout": "full"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 0,
+        "end": 1.5,
+        "text": "You're a survivor to what?"
+      },
+      {
+        "start": 4.5,
+        "end": 6,
+        "text": "I'm done."
+      },
+      {
+        "start": 6,
+        "end": 7.5,
+        "text": "Chat, don't talk to me."
+      },
+      {
+        "start": 7.5,
+        "end": 8.5,
+        "text": "For real."
+      },
+      {
+        "start": 8.5,
+        "end": 10,
+        "text": "Find another streamer."
+      },
+      {
+        "start": 10,
+        "end": 11.5,
+        "text": "Yo!"
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "text": "Yeah, keep laughing."
+      },
+      {
+        "start": 18,
+        "end": 20,
+        "text": "That s*** is not funny, yo."
+      }
+    ],
+    "file": "media/raw/tw_LazyAverageWaterOSsloth-LgkpCAM_713p3TUW.mp4",
+    "start": 0,
+    "end": 20,
+    "credit": "twitch.tv/muvaellaivy",
+    "caption": "The GTA 6 physics are wild",
+    "url": "https://www.twitch.tv/muvaellaivy/clip/LazyAverageWaterOSsloth-LgkpCAM_713p3TUW",
+    "twitch": "muvaellaivy",
+    "views": 327,
+    "layout": {
+      "layout": "full"
+    }
+  },
+  "notes": "quality 8/10. A streamer crashes her car during a storm in GTA 6 and jokingly tells her chat to find another streamer after the wipeout. Source: https://www.twitch.tv/muvaellaivy/clip/LazyAverageWaterOSsloth-LgkpCAM_713p3TUW (327 views). Change the on-screen hook with: hook S341: NEW TEXT"
+}

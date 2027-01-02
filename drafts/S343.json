@@ -1,0 +1,77 @@
+{
+  "id": "S343",
+  "platforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "instagram"
+  ],
+  "status": "approved",
+  "auto_approved": true,
+  "slot": "2027-01-02T18:00:00+01:00",
+  "credit": "Zyro",
+  "category": "streamer",
+  "media": "media/edits/S343.mp4",
+  "media_x": "media/edits/S343_x.mp4",
+  "media_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-02_S343.mp4",
+  "media_x_url": "https://github.com/antiBlake/gta6archiveshq/releases/download/clips-2027-01/2027-01-02_S343_x.mp4",
+  "hook": "Zyro learned why towing in GTA 6 is dangerous",
+  "captions": {
+    "x": "Zyro found out the hard way how trailer physics work in GTA 6. 🚛\n\n🎥 Zyro on Twitch",
+    "tiktok": "Zyro found out the hard way how trailer physics work in GTA 6. 🚛 🎥 Zyro on Twitch #GTA6 #GTAVI #ViceCity",
+    "youtube": "Zyro found out the hard way how trailer physics work in GTA 6. 🚛 🎥 Zyro on Twitch #GTA6 #GTAVI #ViceCity",
+    "instagram": "Zyro found out the hard way how trailer physics work in GTA 6. 🚛\n\n🎥 Zyro on Twitch\n\n#GTA6 #GTAVI #ViceCity #Leonida #GrandTheftAuto"
+  },
+  "youtube_title": "GTA 6 Truck Trailer Crash Physics",
+  "judge": {
+    "complete": true,
+    "quality": 8,
+    "confidence": 0.95,
+    "reasons": [],
+    "what": "Zyro swings his truck trailer on the highway in GTA 6, causing a violent rollover crash and inspecting the wreckage.",
+    "model": "gemini-3.6-flash",
+    "layout": "stack"
+  },
+  "source": {
+    "subs": [
+      {
+        "start": 8.5,
+        "end": 10.5,
+        "text": "I love swinging it about though."
+      },
+      {
+        "start": 15.8,
+        "end": 17.5,
+        "text": "Oh no."
+      },
+      {
+        "start": 44.2,
+        "end": 45.8,
+        "text": "Is it f***ed?"
+      },
+      {
+        "start": 49.5,
+        "end": 51.5,
+        "text": "It's f***ed innit?"
+      }
+    ],
+    "file": "media/raw/tw_OptimisticCleverBaguetteAliens-QOYm5uvJoJftz1Zw.mp4",
+    "start": 7.7,
+    "end": 53.3,
+    "credit": "twitch.tv/zyro",
+    "caption": "That trailer is totally f***ed",
+    "url": "https://www.twitch.tv/zyro/clip/OptimisticCleverBaguetteAliens-QOYm5uvJoJftz1Zw",
+    "twitch": "zyro",
+    "views": 326,
+    "layout": {
+      "layout": "stack",
+      "cam": {
+        "h": 0.259,
+        "w": 0.179,
+        "x": 0.803,
+        "y": 0.084
+      }
+    }
+  },
+  "notes": "quality 8/10. Zyro swings his truck trailer on the highway in GTA 6, causing a violent rollover crash and inspecting the wreckage. Source: https://www.twitch.tv/zyro/clip/OptimisticCleverBaguetteAliens-QOYm5uvJoJftz1Zw (326 views). Change the on-screen hook with: hook S343: NEW TEXT"
+}

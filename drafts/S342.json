@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2027-01-02T16:00:00+01:00",
   "credit": "dorozea",
@@ -62,5 +62,17 @@
       "layout": "full"
     }
   },
-  "notes": "quality 7/10. Streamer dorozea attempts to fly a small airplane low between Vice City buildings in GTA 6 before crashing into a rooftop and exploding. Source: https://www.twitch.tv/dorozea/clip/DiligentPiercingFennelFrankerZ-Id9N-ZVQxiwt6Roh (335 views). Change the on-screen hook with: hook S342: NEW TEXT"
+  "notes": "quality 7/10. Streamer dorozea attempts to fly a small airplane low between Vice City buildings in GTA 6 before crashing into a rooftop and exploding. Source: https://www.twitch.tv/dorozea/clip/DiligentPiercingFennelFrankerZ-Id9N-ZVQxiwt6Roh (335 views). Change the on-screen hook with: hook S342: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b3904294ded4d9c918d79c0",
+      "status": "scheduled",
+      "dueAt": "2027-01-02T15:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }

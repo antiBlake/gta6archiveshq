@@ -6,7 +6,7 @@
     "youtube",
     "instagram"
   ],
-  "status": "approved",
+  "status": "published_buffer",
   "auto_approved": true,
   "slot": "2027-01-02T12:00:00+01:00",
   "credit": "Meicha",
@@ -78,5 +78,17 @@
       }
     }
   },
-  "notes": "quality 7/10. Meicha weaves through dense highway traffic in a red car before crashing into a van and damaging her engine. Source: https://www.twitch.tv/meicha/clip/AbnegateCharmingWrenFreakinStinkin-kX5YMRXM2FOoxWfW (331 views). Change the on-screen hook with: hook S340: NEW TEXT"
+  "notes": "quality 7/10. Meicha weaves through dense highway traffic in a red car before crashing into a van and damaging her engine. Source: https://www.twitch.tv/meicha/clip/AbnegateCharmingWrenFreakinStinkin-kX5YMRXM2FOoxWfW (331 views). Change the on-screen hook with: hook S340: NEW TEXT",
+  "publish_platforms": [
+    "instagram"
+  ],
+  "buffer": {
+    "instagram": {
+      "id": "6b389d4c57624d7ef72d8abe",
+      "status": "scheduled",
+      "dueAt": "2027-01-02T11:00:00.000Z",
+      "mode": "at"
+    }
+  },
+  "x_status": "pending"
 }
